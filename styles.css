@@ -4490,3 +4490,7 @@ html:root:root .frost-overlay h2 { padding-left: 0 !important; padding-inline: 0
 
 /* homepage scroll-down arrow: centered on the page, not on the 820px wrapper */
 html:root:root .hero-actions.hero-scroll-cue-wrap { left: 0 !important; right: 0 !important; width: 100% !important; max-width: none !important; margin-inline: 0 !important; }
+
+/* banner removed: collapse its offset so the nav and logo sit at the top edge */
+html:root:root { --banner-h: 0px; }
+.site-banner { display: none !important; }
