@@ -3126,3 +3126,6 @@ html:root:root .cs-more--inspo .cs-flipbook-card .cs-read__cap {
 /* banner removed: collapse its offset so the nav and logo sit at the top edge */
 html:root:root { --banner-h: 0px; }
 .site-banner { display: none !important; }
+/* banner gone: pull the project title bar up by the banner's old height */
+@media (min-width: 681px) { html:root:root .cs-hero__head { padding-top: 20px !important; } }
+@media (max-width: 680px) { html:root:root .cs-hero__head { padding-top: calc(40px + env(safe-area-inset-top, 0px)) !important; } }
