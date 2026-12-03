@@ -503,6 +503,7 @@ document.addEventListener('contextmenu', e => {
       ? (document.body.style.getPropertyValue('--contact-bg').trim() || '#b8f0e0')
       : DARK;
     document.documentElement.style.backgroundColor = c;
+    document.documentElement.style.setProperty('--edge-bg', c);
   };
   new MutationObserver(sync).observe(document.body, { attributes: true, attributeFilter: ['class', 'style'] });
   sync();
@@ -822,4 +823,20 @@ document.querySelector('[data-start-project]')?.addEventListener('click', (e) =>
   ta.form?.addEventListener('reset', () => setTimeout(fit, 0));
   ta.addEventListener('change', fit);
   fit();
+})();
+
+/* ── Edge fades: hide the top fade at the top of the page and the bottom fade at the end ── */
+(() => {
+  const root = document.documentElement;
+  let ticking = false;
+  const update = () => {
+    ticking = false;
+    const max = root.scrollHeight - innerHeight;
+    root.classList.toggle('edge-at-top', scrollY <= 8);
+    root.classList.toggle('edge-at-end', scrollY >= max - 8);
+  };
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  addEventListener('resize', update);
+  addEventListener('load', update);
+  update();
 })();
