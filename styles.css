@@ -4494,26 +4494,3 @@ html:root:root .hero-actions.hero-scroll-cue-wrap { left: 0 !important; right: 0
 /* banner removed: collapse its offset so the nav and logo sit at the top edge */
 html:root:root { --banner-h: 0px; }
 .site-banner { display: none !important; }
-
-/* ══ Edge fades: content slips under a soft, blurred top and bottom edge while scrolling ══ */
-html:root { --edge-bg: #050507; --edge-top: 64px; --edge-bottom: 96px; }
-@media (max-width: 680px) { html:root { --edge-top: 44px; --edge-bottom: calc(112px + env(safe-area-inset-bottom, 0px)); } }
-html:root body::before, html:root body::after {
-  content: ""; position: fixed; left: 0; right: 0; z-index: 49; pointer-events: none;
-  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
-  transition: opacity .35s ease;
-}
-html:root body::before {
-  top: var(--cs-head-live, 0px); height: var(--edge-top);
-  background: linear-gradient(to bottom, color-mix(in srgb, var(--edge-bg) var(--edge-start, 100%), transparent) 0, color-mix(in srgb, var(--edge-bg) calc(var(--edge-start, 100%) * .5), transparent) 45%, transparent 100%);
-  -webkit-mask-image: linear-gradient(to bottom, #000 0, transparent 100%);
-          mask-image: linear-gradient(to bottom, #000 0, transparent 100%);
-}
-html:root body::after {
-  bottom: 0; height: var(--edge-bottom);
-  background: linear-gradient(to top, var(--edge-bg) 0, color-mix(in srgb, var(--edge-bg) 55%, transparent) 45%, transparent 100%);
-  -webkit-mask-image: linear-gradient(to top, #000 0, transparent 100%);
-          mask-image: linear-gradient(to top, #000 0, transparent 100%);
-}
-/* resting at the very top or the very end: nothing is passing under that edge, so it steps aside */
-html.edge-at-top body::before, html.edge-at-end body::after { opacity: 0; }

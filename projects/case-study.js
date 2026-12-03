@@ -917,27 +917,3 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
     m.addEventListener('load', () => check(f)); m.addEventListener('loadedmetadata', () => check(f));
   });
 })();
-
-/* ── Edge fades: hide the top fade at the top of the page and the bottom fade at the end ── */
-(() => {
-  const root = document.documentElement;
-  let ticking = false;
-  const update = () => {
-    ticking = false;
-    const max = root.scrollHeight - innerHeight;
-    root.classList.toggle('edge-at-top', scrollY <= 8);
-    root.classList.toggle('edge-at-end', scrollY >= max - 8);
-  };
-  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
-  addEventListener('resize', update);
-  addEventListener('load', update);
-  update();
-})();
-
-/* ── Live height of the pinned title bar, so the top fade starts right under it ── */
-(() => {
-  const head = document.querySelector('.cs-hero__head');
-  if (!head || !window.ResizeObserver) return;
-  const set = () => document.documentElement.style.setProperty('--cs-head-live', head.offsetHeight + 'px');
-  new ResizeObserver(set).observe(head); set();
-})();
