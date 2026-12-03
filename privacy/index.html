@@ -57,5 +57,22 @@
   <footer class="site-footer">
     <p>Seattle, WA · © 2026 Filo Merid · flmno · <a href="/privacy/">Privacy</a></p>
   </footer>
+<script>
+/* ── Edge fades: hide the top fade at the top of the page and the bottom fade at the end ── */
+(() => {
+  const root = document.documentElement;
+  let ticking = false;
+  const update = () => {
+    ticking = false;
+    const max = root.scrollHeight - innerHeight;
+    root.classList.toggle('edge-at-top', scrollY <= 8);
+    root.classList.toggle('edge-at-end', scrollY >= max - 8);
+  };
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  addEventListener('resize', update);
+  addEventListener('load', update);
+  update();
+})();
+</script>
 </body>
 </html>
