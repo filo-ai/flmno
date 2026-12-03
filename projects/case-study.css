@@ -3131,52 +3131,7 @@ html:root:root { --banner-h: 0px; }
 /* phone: starts 28px down, and slides up to 12px as the bar compacts and the breadcrumb tucks away */
 @media (max-width: 680px) { html:root:root .cs-hero__head { padding-top: calc(28px - 16px * var(--k, 0) + env(safe-area-inset-top, 0px)) !important; } }
 
-/* ══ Edge fades: content slips under a soft, blurred top and bottom edge while scrolling ══ */
-html:root { --edge-bg: #050507; --edge-top: 64px; --edge-bottom: 96px; }
-@media (max-width: 680px) { html:root { --edge-top: 44px; --edge-bottom: calc(112px + env(safe-area-inset-bottom, 0px)); } }
-html:root body::before, html:root body::after {
-  content: ""; position: fixed; left: 0; right: 0; z-index: 49; pointer-events: none;
-  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
-  transition: opacity .35s ease;
-}
-html:root body::before {
-  top: var(--cs-head-live, 0px); height: var(--edge-top);
-  background: linear-gradient(to bottom, color-mix(in srgb, var(--edge-bg) var(--edge-start, 100%), transparent) 0, color-mix(in srgb, var(--edge-bg) calc(var(--edge-start, 100%) * .5), transparent) 45%, transparent 100%);
-  -webkit-mask-image: linear-gradient(to bottom, #000 0, transparent 100%);
-          mask-image: linear-gradient(to bottom, #000 0, transparent 100%);
-}
-html:root body::after {
-  bottom: 0; height: var(--edge-bottom);
-  background: linear-gradient(to top, var(--edge-bg) 0, color-mix(in srgb, var(--edge-bg) 55%, transparent) 45%, transparent 100%);
-  -webkit-mask-image: linear-gradient(to top, #000 0, transparent 100%);
-          mask-image: linear-gradient(to top, #000 0, transparent 100%);
-}
-/* resting at the very top or the very end: nothing is passing under that edge, so it steps aside */
-html.edge-at-top body::before, html.edge-at-end body::after { opacity: 0; }
-/* under the glassy title bar the fade picks up at the bar's own see-through strength */
-html:root { --edge-start: 60%; }
 
-/* ══ One seamless top edge on project pages: no glass slab behind the title bar.
-      Content scrolls all the way up to the top of the screen (under the notch) and
-      fades out beneath the title through a single eased gradient. ══ */
+/* Project pages: no glass slab behind the title bar; content scrolls straight up under it to the top edge */
 html:root:root .cs-hero__head { background: transparent !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
 html:root:root .cs-topglass { display: none !important; }
-/* The title bar lives inside the sticky hero, its own stacking layer, so the fade is drawn inside
-   that same layer: above the scrolling content, beneath the title. */
-html:root:root body::before { display: none !important; }
-html:root:root .cs-hero::before {
-  content: ""; position: fixed; left: 0; right: 0; z-index: 54; pointer-events: none;
-  top: 0; height: calc(var(--cs-head-live, 0px) + var(--edge-top));
-  background: linear-gradient(to bottom,
-    color-mix(in srgb, var(--edge-bg) 72%, transparent) 0,
-    color-mix(in srgb, var(--edge-bg) 58%, transparent) calc(var(--cs-head-live, 0px) * .55),
-    color-mix(in srgb, var(--edge-bg) 44%, transparent) var(--cs-head-live, 0px),
-    color-mix(in srgb, var(--edge-bg) 20%, transparent) calc(var(--cs-head-live, 0px) + var(--edge-top) * .45),
-    color-mix(in srgb, var(--edge-bg) 6%, transparent) calc(var(--cs-head-live, 0px) + var(--edge-top) * .75),
-    transparent 100%) !important;
-  -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 var(--cs-head-live, 0px), transparent 100%) !important;
-          mask-image: linear-gradient(to bottom, #000 0, #000 var(--cs-head-live, 0px), transparent 100%) !important;
-  -webkit-backdrop-filter: blur(10px) !important; backdrop-filter: blur(10px) !important;
-}
-/* the title bar is always over content once you scroll, so this edge never steps aside mid-page */
-
