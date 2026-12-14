@@ -1,5 +1,61 @@
 {
   "projects": {
+    "bird-radio": {
+      "title": "Bird Radio",
+      "teaser": "A little radio that tunes into birdsong from national parks across the U.S.",
+      "story": [
+        "A little radio that tunes into birdsong from national parks across the U.S.",
+        "I've been enjoying birding lately. Apparently I'm not the only one: [millennials are taking up birdwatching](https://stylist.co.uk/fitness-health/wellbeing/millennials-gen-z-birdwatching-trend/889936), and I'm happy to be a cliché about it.",
+        "Bird Radio is a radio for those birds. Turn the dial across the parks, west to east, and hear who lives there. Skip ahead to the next bird, pause, or scroll over the knob to turn it up.",
+        "I designed and coded it. The songs and calls are my own recordings and recordings from friends, made with the Merlin app in parks across the U.S.",
+        {
+          "links": [
+            [
+              "Visit bird-radio.flmno.com",
+              "https://bird-radio.flmno.com/"
+            ]
+          ]
+        }
+      ],
+      "meta": {
+        "Client": "Self-initiated",
+        "Year": "2026",
+        "Role": "Design and code. Solo.",
+        "Skills & Tools": "web design, interaction design, sound"
+      },
+      "embed": {
+        "url": "https://bird-radio.flmno.com/",
+        "title": "Bird Radio, live"
+      },
+      "gallery": [
+        "/assets/images/bird-radio--radio.webp"
+      ],
+      "alts": {
+        "/assets/images/bird-radio--radio.webp": "Bird Radio: Radio Playing a Sooty Grouse from Mount Rainier"
+      },
+      "related": [
+        {
+          "title": "Mount Rainier Social Media",
+          "href": "../mount-rainier-social-media/",
+          "image": "/media/4d1bdb_4f0b824da12846c193008790f11bc0af~mv2.jpg"
+        },
+        {
+          "title": "Game of Cones",
+          "href": "../game-of-cones/",
+          "image": "/assets/images/goc--cone-action-shot-goc.webp"
+        },
+        {
+          "title": "Wild Berry Guide",
+          "href": "../wild-berry-guide/",
+          "image": "/media/4d1bdb_986849fe1085410aa86b86780a61f30c~mv2.png"
+        },
+        {
+          "title": "JR.com",
+          "href": "../jackraisanen-com/",
+          "image": "/assets/images/jr-com--jr-com-mobile.gif"
+        }
+      ]
+    },
     "atmospheric-images": {
       "title": "Atmospheric Images",
       "teaser": "",
