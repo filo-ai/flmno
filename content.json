@@ -5,9 +5,22 @@
       "teaser": "A little radio that tunes into birdsong from national parks across the U.S.",
       "story": [
         "A little radio that tunes into birdsong from national parks across the U.S.",
-        "I've been enjoying birding lately. Apparently I'm not the only one: [millennials are taking up birdwatching](https://www.theatlantic.com/health/2026/07/birding-millennials-genz/687910/), and I'm happy to be a cliché about it.",
-        "Bird Radio is a radio for those birds. Turn the dial across the parks, west to east, and hear who lives there. Skip ahead to the next bird, pause, or scroll over the knob to turn it up.",
-        "I designed and coded it. The songs and calls are my own recordings and recordings from friends, made with the Merlin app in parks across the U.S.",
+        {
+          "h": "Tune In"
+        },
+        "I didn't set out to become a birder. I was walking through Silver Lake with my boyfriend, Troy, at l'heure bleue, slightly maladroit from cocktails, when a car alarm went off. Then another. Then a third, each a different make and model of panic.",
+        "The sound was coming from a tree.",
+        "Troy was bemused, but wanted to move along. His hand tried to tug me along. I let go to pull out my phone. I had to record this. \"Wtf???\" I asked. \"It's probably defending its nest,\" he said, in the voice of a man hoping we'd move on.",
+        "I couldn't believe my ears. I could have sworn it was a speaker set up as a joke. It must've been a fake bird cam. (To be clear, not in the [birds aren't real](https://www.audubon.org/magazine/are-birds-actually-government-issued-drones-so-says-new-conspiracy-theory-making-waves-and) sense. That's a different conspiracy altogether.) It was a mockingbird, I learned later, doing what mockingbirds do. The alarms stopped that night. They just kept going off in my head.",
+        "The mockingbird sparked my curiosity, but a western meadowlark had gotten there first. I'd heard one years before on a spring geology field trip, standing in the Carrizo Plain among poppies and lupine, when I was supposed to be looking at rocks. Later came a winter in Yosemite among a flock of legendary birders, which had me fine-tuning my antennae to birdsong. The rangers among them were expert mockingbird-ers themselves. Yosemite rangers are built different. [Exhibit A.](https://www.instagram.com/share/FbOd2XRFU)",
+        "Since then, I've recorded birds wherever I go. Apparently [I'm not alone](https://www.theatlantic.com/health/2026/07/birding-millennials-genz/687910/): millennials have taken up birding in droves. Birds of a feathered generation really do flock together.",
+        "Then I traded a life at Mount Rainier for the Mississippi River. I was crushed, tortured by the idea of leaving the coolest job, place and people (especially the wildlife) for somewhere far removed from my life at the time.",
+        "After several winters on the West Coast, I can confirm a Minnesota winter is not hyperbole. I was miserable. I wrote a haiku about it: \"Birds do not sing here.\"",
+        "I had to admit how much I'd failed to appreciate the beauty and interest of what was too often around me. National parks, I realized, are a mechanism for restoring that beauty and interest to things we often neglect elsewhere. We shouldn't have to go to a national park to appreciate nature. Instead, we should take home its general lesson: its power to reanimate our relationship to the world. Birds are about as wild as animals get, yet they were easy to overlook where I grew up. Even in a city, there's plenty of nature, albeit sometimes confined to a pot or weeds growing out of a crack in the concrete.",
+        "So I listened for birds when I could to offset long days in a highly sterile, if architecturally stunning, environment. Even walking the skyways was soul-crushing, far removed from the outdoors. Not to mention this shiny glass box was deadly. Birds tend to drop like flies upon impact. Truly soul-crushing.",
+        "So I made a radio for the days I'm far from the outdoors and still want to feel immersed. Ten national parks, west to east. Turn the dial. Tune in. Enjoy.",
+        "Got recordings of your own? Help me build out the radio. Send them my way!",
+        "I designed and coded Bird Radio. The songs and calls are my own recordings and recordings from friends, made with the Merlin app in parks across the U.S.",
         {
           "links": [
             [
