@@ -1,13 +1,10 @@
 {
   "projects": {
     "bird-radio": {
-      "title": "Bird Radio",
-      "teaser": "A little radio that tunes into birdsong from national parks across the U.S.",
+      "title": "Birds of a Frequency",
+      "teaser": "Tuning into nature all around me.",
       "story": [
-        "A little radio that tunes into birdsong from national parks across the U.S.",
-        {
-          "h": "Birds of a Frequency"
-        },
+        "Tuning into nature all around me.",
         {
           "epigraph": [
             "From car alarms to a radio dial"
@@ -76,7 +73,8 @@
           "href": "../jackraisanen-com/",
           "image": "/assets/images/jr-com--jr-com-mobile.gif"
         }
-      ]
+      ],
+      "lede": "Tuning into nature all around me."
     },
     "atmospheric-images": {
       "title": "Atmospheric Images",
