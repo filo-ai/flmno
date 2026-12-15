@@ -180,11 +180,16 @@ function renderMeta(meta) {
   return `      <dl class="cs-meta">\n${rows}\n      </dl>`;
 }
 
-function renderStory(fill, hasFullStory) {
+function renderStory(fill, hasFullStory, visit) {
   const text = fill ? `        <h1 class="cs-story__text">${esc(fill)}</h1>` : "";
-  const btn  = hasFullStory
+  let btn  = hasFullStory
     ? `        <button class="cs-pill" type="button" data-open="story">Read the full story ${EXPAND}</button>`
     : "";
+  // optional second pill: a link out to the live site (content.json "visit": {"url","label"})
+  if (visit?.url) {
+    const out = `        <a class="cs-pill" href="${esc(visit.url)}" target="_blank" rel="noopener">${esc(visit.label || "Visit the site")} <span aria-hidden="true">↗</span></a>`;
+    btn = `        <div class="cs-pills">\n${btn}\n${out}\n        </div>`;
+  }
   return `      <section class="cs-story">\n${text}\n${btn}\n      </section>`;
 }
 
@@ -501,7 +506,7 @@ function buildPage(slug, project) {
         ${crumbsFor(slug)}
         <h1 class="cs-hero__title">${esc(title)}</h1>
       </div>
-${renderStory(fillText, hasStory)}
+${renderStory(fillText, hasStory, project.visit)}
     </section>${fillText ? `\n      <div class="cs-hero-spacer" aria-hidden="true"></div>` : ""}
     </div>
 ${project.grid ? renderGrid(gallery) : renderCarousel(gallery)}
