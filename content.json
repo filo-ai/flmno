@@ -29,11 +29,13 @@
       },
       "gallery": [
         "/assets/images/bird-radio--tv.webp",
-        "/assets/images/bird-radio--radio.webp"
+        "/assets/images/bird-radio--radio.webp",
+        "/assets/images/bird-radio--iphone.webp"
       ],
       "alts": {
         "/assets/images/bird-radio--radio.webp": "Bird Radio: Radio Playing a Sooty Grouse from Mount Rainier",
-        "/assets/images/bird-radio--tv.webp": "Bird Radio: Playing a Varied Thrush, on a Retro TV"
+        "/assets/images/bird-radio--tv.webp": "Bird Radio: Playing a Varied Thrush, on a Retro TV",
+        "/assets/images/bird-radio--iphone.webp": "Bird Radio: Varied Thrush on iPhone"
       },
       "related": [
         {
