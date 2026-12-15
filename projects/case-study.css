@@ -3135,3 +3135,7 @@ html:root:root { --banner-h: 0px; }
 /* Project pages: no glass slab behind the title bar; content scrolls straight up under it to the top edge */
 html:root:root .cs-hero__head { background: transparent !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
 html:root:root .cs-topglass { display: none !important; }
+
+/* Read the full story + a link out to the live site, side by side */
+.cs-pills { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.cs-pills a.cs-pill { text-decoration: none; }

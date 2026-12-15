@@ -38,10 +38,6 @@
         "Role": "Design and code. Solo.",
         "Skills & Tools": "web design, interaction design, sound"
       },
-      "embed": {
-        "url": "https://bird-radio.flmno.com/",
-        "title": "Bird Radio, live"
-      },
       "gallery": [
         "/assets/images/bird-radio--tv.webp",
         "/assets/images/bird-radio--radio.webp",
@@ -74,7 +70,11 @@
           "image": "/assets/images/jr-com--jr-com-mobile.gif"
         }
       ],
-      "lede": "Tuning into nature all around me."
+      "lede": "Tuning into nature all around me.",
+      "visit": {
+        "url": "https://bird-radio.flmno.com/",
+        "label": "Tune in"
+      }
     },
     "atmospheric-images": {
       "title": "Atmospheric Images",
