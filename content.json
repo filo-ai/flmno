@@ -2918,6 +2918,7 @@
       "teaser": "Photos from wherever I happen to be.",
       "meta": {
         "Client": "Self-initiated",
+        "Year": "2019–2026",
         "Skills & Tools": "photography"
       },
       "gallery": [
@@ -2926,9 +2927,9 @@
         "/assets/images/personal--saguaro-sunset.webp"
       ],
       "alts": {
-        "/assets/images/personal--los-angeles.webp": "Personal Photography: Los Angeles",
-        "/assets/images/personal--boats-on-bde-maka-ska.webp": "Personal Photography: Boats on Bde Maka Ska",
-        "/assets/images/personal--saguaro-sunset.webp": "Personal Photography: Saguaro Sunset"
+        "/assets/images/personal--los-angeles.webp": "Personal Photography: Palm Tree, Los Angeles, 2019",
+        "/assets/images/personal--boats-on-bde-maka-ska.webp": "Personal Photography: Boats on Bde Maka Ska, Minneapolis, 2026",
+        "/assets/images/personal--saguaro-sunset.webp": "Personal Photography: Saguaro Sunset, Saguaro National Park, 2022"
       },
       "related": [
         {
