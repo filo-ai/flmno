@@ -39,14 +39,14 @@
         "Skills & Tools": "web design, interaction design, sound"
       },
       "gallery": [
-        "/assets/images/bird-radio--tv2.webp",
+        "/assets/images/bird-radio--tv-loop.mp4",
         "/assets/images/bird-radio--radio.webp",
         "/assets/images/bird-radio--iphone.webp"
       ],
       "alts": {
         "/assets/images/bird-radio--radio.webp": "Bird Radio: Radio Playing a Sooty Grouse from Mount Rainier",
         "/assets/images/bird-radio--iphone.webp": "Bird Radio: Varied Thrush on iPhone",
-        "/assets/images/bird-radio--tv2.webp": "Birds of a Frequency: Bird Radio Playing a Spotted Towhee, on a Retro TV"
+        "/assets/images/bird-radio--tv-loop.mp4": "Birds of a Frequency: Bird Radio Playing on a Retro TV"
       },
       "related": [
         {
