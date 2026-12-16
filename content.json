@@ -2912,6 +2912,47 @@
         "/assets/images/bwm--lupine-meadow.webp": "Peak Season: Lupine and Aster Meadow",
         "/assets/images/bwm--myrtle-falls.webp": "Peak Season: Myrtle Falls"
       }
+    },
+    "personal-photography": {
+      "title": "Personal Photography",
+      "teaser": "Photos from wherever I happen to be.",
+      "meta": {
+        "Client": "Self-initiated",
+        "Skills & Tools": "photography"
+      },
+      "gallery": [
+        "/assets/images/personal--los-angeles.webp",
+        "/assets/images/personal--boats-on-bde-maka-ska.webp",
+        "/assets/images/personal--saguaro-sunset.webp"
+      ],
+      "alts": {
+        "/assets/images/personal--los-angeles.webp": "Personal Photography: Los Angeles",
+        "/assets/images/personal--boats-on-bde-maka-ska.webp": "Personal Photography: Boats on Bde Maka Ska",
+        "/assets/images/personal--saguaro-sunset.webp": "Personal Photography: Saguaro Sunset"
+      },
+      "related": [
+        {
+          "title": "Peak Season",
+          "href": "../peak-season/",
+          "image": "/assets/images/bwm--myrtle-falls.webp"
+        },
+        {
+          "title": "Mountain as a Muse",
+          "href": "../mountain-as-a-muse/",
+          "image": "/media/4d1bdb_4f0b824da12846c193008790f11bc0af~mv2.jpg"
+        },
+        {
+          "title": "Yosemite National Park",
+          "href": "../yosemite-national-park/",
+          "image": "/assets/images/yose--yosemite-dark-sky.webp"
+        },
+        {
+          "title": "Cathedral of the Cascades",
+          "href": "../cathedral-of-the-cascades/",
+          "image": "/media/4d1bdb_e991e031885646219d562ac5ef78aa7a~mv2.jpeg"
+        }
+      ],
+      "lede": "Photos from wherever I happen to be."
     }
   }
 }
