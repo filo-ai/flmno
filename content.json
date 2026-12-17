@@ -1696,7 +1696,8 @@
         "/assets/images/muse--paradise.webp",
         "/assets/images/muse--tipsoo.webp",
         "/assets/images/muse--paradise-snow-day.webp",
-        "/assets/images/bwm--fall-color-study.webp"
+        "/assets/images/bwm--fall-color-study.webp",
+        "/assets/images/bwm--milky-way-rainier.webp"
       ],
       "related": [
         {
@@ -1743,7 +1744,8 @@
         "/assets/images/muse--paradise.webp": "Mountain as a Muse: Paradise, Black and White",
         "/assets/images/muse--tipsoo.webp": "Mountain as a Muse: Tipsoo Lake",
         "/assets/images/muse--paradise-snow-day.webp": "Mountain as a Muse: Paradise Snow Day",
-        "/assets/images/bwm--fall-color-study.webp": "Mountain as a Muse: A sea of huckleberry plants setting a blaze to Paradise meadows"
+        "/assets/images/bwm--fall-color-study.webp": "Mountain as a Muse: A sea of huckleberry plants setting a blaze to Paradise meadows",
+        "/assets/images/bwm--milky-way-rainier.webp": "Mountain as a Muse: Milky Way over Rainier"
       }
     },
     "park-protest": {
@@ -2891,7 +2893,6 @@
         "/assets/images/bwm--myrtle-falls.webp",
         "/media/4d1bdb_f6f8750631044897af219f8f7d73deda~mv2.jpeg",
         "/assets/images/bwm--pastel-sky-tipsoo.webp",
-        "/assets/images/bwm--milky-way-rainier.webp",
         "/assets/images/bwm--golden-hour-tipsoo.webp",
         "/assets/images/bwm--garter-snake.webp",
         "/assets/images/bwm--crystal-lake-rainier.webp",
@@ -2901,7 +2902,6 @@
       "impact": [],
       "alts": {
         "/assets/images/bwm--pastel-sky-tipsoo.webp": "Peak Season: Pastel Sky over Tipsoo Lake",
-        "/assets/images/bwm--milky-way-rainier.webp": "Peak Season: Milky Way over Rainier",
         "/assets/images/bwm--golden-hour-tipsoo.webp": "Peak Season: Golden Hour over Tipsoo Lake",
         "/assets/images/bwm--garter-snake.webp": "Peak Season: Garter Snake",
         "/assets/images/bwm--crystal-lake-rainier.webp": "Peak Season: Rainier above Crystal Lake",
