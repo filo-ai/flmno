@@ -199,7 +199,10 @@
         "/media/4d1bdb_3cfa7850ad574bdbac138bc394475b27~mv2.jpg",
         "/media/4d1bdb_cd4682afcba548bf9c6dd8a256199637~mv2.jpg",
         "/media/4d1bdb_6e0cffafeda74e4f947b7ab3f39e82cb~mv2.jpg",
-        "/media/4d1bdb_021b5cf7661c4fa48ea15e49e6bdce00~mv2.jpg"
+        "/media/4d1bdb_021b5cf7661c4fa48ea15e49e6bdce00~mv2.jpg",
+        "/assets/images/bwm--bear-on-the-move.webp",
+        "/assets/images/bwm--two-cubs.webp",
+        "/assets/images/bwm--mama-and-cubs.webp"
       ],
       "related": [
         {
@@ -241,7 +244,12 @@
           "title": "Personal Connection",
           "body": "Visitors frequently cited the photography as part of what moved them to make the trip."
         }
-      ]
+      ],
+      "alts": {
+        "/assets/images/bwm--bear-on-the-move.webp": "Cathedral of the Cascades: Black Bear, On the Move",
+        "/assets/images/bwm--two-cubs.webp": "Cathedral of the Cascades: Two Cubs",
+        "/assets/images/bwm--mama-and-cubs.webp": "Cathedral of the Cascades: Mama Bear and Cubs"
+      }
     },
     "colorado-symphony-orchestra": {
       "title": "Colorado Symphony Orchestra",
@@ -1681,18 +1689,14 @@
         "Skills & Tools": "photography"
       },
       "gallery": [
-        "/media/4d1bdb_4f0b824da12846c193008790f11bc0af~mv2.jpg",
-        "/media/4d1bdb_f6f8750631044897af219f8f7d73deda~mv2.jpeg",
         "/media/4d1bdb_cee71eccfa624fbf9dc262bda3075207~mv2.jpeg",
         "/media/4d1bdb_dbb3044ce25d441d9b1f862c11f8c447~mv2.jpg",
         "/media/4d1bdb_45c3447b582a479e9f0bbbffd6c30ae3~mv2.jpeg",
-        "/media/4d1bdb_cbdc1b3aac794be28d1558f0b09aff18~mv2.jpg",
         "/media/4d1bdb_a8cb89f817af4eaa8b7a128e2719fafc~mv2.jpg",
-        "/media/4d1bdb_61d2503e86e54dc3a67f8fc649f2f28d~mv2.jpeg",
         "/assets/images/muse--paradise.webp",
         "/assets/images/muse--tipsoo.webp",
         "/assets/images/muse--paradise-snow-day.webp",
-        "/assets/images/muse--fox-in-snow.webp"
+        "/assets/images/bwm--fall-color-study.webp"
       ],
       "related": [
         {
@@ -1739,7 +1743,7 @@
         "/assets/images/muse--paradise.webp": "Mountain as a Muse: Paradise, Black and White",
         "/assets/images/muse--tipsoo.webp": "Mountain as a Muse: Tipsoo Lake",
         "/assets/images/muse--paradise-snow-day.webp": "Mountain as a Muse: Paradise Snow Day",
-        "/assets/images/muse--fox-in-snow.webp": "Mountain as a Muse: Fox in Snow"
+        "/assets/images/bwm--fall-color-study.webp": "Mountain as a Muse: A sea of huckleberry plants setting a blaze to Paradise meadows"
       }
     },
     "park-protest": {
@@ -2885,11 +2889,7 @@
       },
       "gallery": [
         "/assets/images/bwm--myrtle-falls.webp",
-        "/assets/images/bwm--fall-color-study.webp",
-        "/assets/images/bwm--bear-on-the-move.webp",
-        "/assets/images/bwm--two-cubs.webp",
-        "/assets/images/bwm--mama-and-cubs.webp",
-        "/assets/images/bwm--hiker-tipsoo.webp",
+        "/media/4d1bdb_f6f8750631044897af219f8f7d73deda~mv2.jpeg",
         "/assets/images/bwm--pastel-sky-tipsoo.webp",
         "/assets/images/bwm--milky-way-rainier.webp",
         "/assets/images/bwm--golden-hour-tipsoo.webp",
@@ -2900,11 +2900,6 @@
       "related": [],
       "impact": [],
       "alts": {
-        "/assets/images/bwm--bear-on-the-move.webp": "Peak Season: Black Bear, On the Move",
-        "/assets/images/bwm--two-cubs.webp": "Peak Season: Two Cubs",
-        "/assets/images/bwm--mama-and-cubs.webp": "Peak Season: Mama Bear and Cubs",
-        "/assets/images/bwm--hiker-tipsoo.webp": "Peak Season: Hiker at Tipsoo Lake",
-        "/assets/images/bwm--fall-color-study.webp": "Peak Season: A sea of huckleberry plants setting a blaze to Paradise meadows",
         "/assets/images/bwm--pastel-sky-tipsoo.webp": "Peak Season: Pastel Sky over Tipsoo Lake",
         "/assets/images/bwm--milky-way-rainier.webp": "Peak Season: Milky Way over Rainier",
         "/assets/images/bwm--golden-hour-tipsoo.webp": "Peak Season: Golden Hour over Tipsoo Lake",
