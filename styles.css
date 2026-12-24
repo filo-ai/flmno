@@ -4494,3 +4494,19 @@ html:root:root .hero-actions.hero-scroll-cue-wrap { left: 0 !important; right: 0
 /* banner removed: collapse its offset so the nav and logo sit at the top edge */
 html:root:root { --banner-h: 0px; }
 .site-banner { display: none !important; }
+
+/* ── Phones: the hero still paints under Safari's bottom bar, but the intro and arrow sit in the
+      part of the screen you can actually see, clear of the Work / About / Contact pills ── */
+@media (max-width: 680px) and (orientation: portrait) {
+  :root { --bar-gap: calc(100lvh - 100svh); }
+  .hero, .hero-pin-stage .hero, body.headline-complete .hero {
+    padding-top: calc(56px + env(safe-area-inset-top, 0px)) !important;
+    padding-bottom: calc(var(--bar-gap) + 124px + env(safe-area-inset-bottom, 0px)) !important;
+    justify-content: center !important;
+  }
+  :root .hero-actions.hero-scroll-cue-wrap { bottom: calc(var(--bar-gap) + 72px + env(safe-area-inset-bottom, 0px)) !important; }
+}
+@media (max-width: 680px) and (orientation: portrait) and (max-height: 620px) {
+  :root .scroll-headline { font-size: 30px !important; }
+  .hero, .hero-pin-stage .hero, body.headline-complete .hero { padding-top: calc(48px + env(safe-area-inset-top, 0px)) !important; }
+}
