@@ -2896,7 +2896,10 @@
         "/assets/images/bwm--golden-hour-tipsoo.webp",
         "/assets/images/bwm--garter-snake.webp",
         "/assets/images/bwm--crystal-lake-rainier.webp",
-        "/assets/images/bwm--lupine-meadow.webp"
+        "/assets/images/bwm--lupine-meadow.webp",
+        "/assets/images/bwm--tatoosh-stars.webp",
+        "/assets/images/bwm--paradise-fog.webp",
+        "/assets/images/bwm--black-tailed-deer-fawn.webp"
       ],
       "related": [],
       "impact": [],
@@ -2906,7 +2909,10 @@
         "/assets/images/bwm--garter-snake.webp": "Peak Season: Garter Snake",
         "/assets/images/bwm--crystal-lake-rainier.webp": "Peak Season: Rainier above Crystal Lake",
         "/assets/images/bwm--lupine-meadow.webp": "Peak Season: Lupine and Aster Meadow",
-        "/assets/images/bwm--myrtle-falls.webp": "Peak Season: Myrtle Falls"
+        "/assets/images/bwm--myrtle-falls.webp": "Peak Season: Myrtle Falls",
+        "/assets/images/bwm--tatoosh-stars.webp": "Peak Season: Tatoosh Range under the Stars",
+        "/assets/images/bwm--paradise-fog.webp": "Peak Season: Paradise Fog",
+        "/assets/images/bwm--black-tailed-deer-fawn.webp": "Peak Season: Black-tailed Deer Fawn"
       }
     },
     "personal-photography": {
@@ -2920,12 +2926,22 @@
       "gallery": [
         "/assets/images/personal--los-angeles.webp",
         "/assets/images/personal--boats-on-bde-maka-ska.webp",
-        "/assets/images/personal--saguaro-sunset.webp"
+        "/assets/images/personal--saguaro-sunset.webp",
+        "/assets/images/personal--enchantments-sunrise-2026.webp",
+        "/assets/images/personal--enchantments-golden-hour-peaks.webp",
+        "/assets/images/personal--enchantments-layered-ridges.webp",
+        "/assets/images/personal--enchantments-lookout-larches.webp",
+        "/assets/images/personal--alabama-hills-moonrise.webp"
       ],
       "alts": {
         "/assets/images/personal--los-angeles.webp": "Personal Photography: Palm Tree, Los Angeles, 2019",
         "/assets/images/personal--boats-on-bde-maka-ska.webp": "Personal Photography: Boats on Bde Maka Ska, Minneapolis, 2026",
-        "/assets/images/personal--saguaro-sunset.webp": "Personal Photography: Saguaro Sunset, Saguaro National Park, 2022"
+        "/assets/images/personal--saguaro-sunset.webp": "Personal Photography: Saguaro Sunset, Saguaro National Park, 2022",
+        "/assets/images/personal--enchantments-sunrise-2026.webp": "Personal Photography: Sunrise, The Enchantments, 2026",
+        "/assets/images/personal--enchantments-golden-hour-peaks.webp": "Personal Photography: Golden Hour Peaks, The Enchantments",
+        "/assets/images/personal--enchantments-layered-ridges.webp": "Personal Photography: Layered Ridges, The Enchantments",
+        "/assets/images/personal--enchantments-lookout-larches.webp": "Personal Photography: Lookout in the Larches, The Enchantments",
+        "/assets/images/personal--alabama-hills-moonrise.webp": "Personal Photography: Moonrise, Alabama Hills"
       },
       "related": [
         {
