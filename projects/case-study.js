@@ -931,10 +931,38 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
     const img = c.querySelector('.ig-card__media img');
     sheet.querySelector('.cs-sheet__title').textContent = c.querySelector('.ig-card__title').textContent;
     const rows = [['Posted', c.dataset.date], ['Format', c.dataset.format], ['Credit', c.dataset.credit]].filter(r => r[1]);
-    read.innerHTML = `<img class="ig-read__img" src="${esc(img.getAttribute('src'))}" alt="" style="object-position:${esc(img.style.objectPosition || '50% 50%')}">`
+    const media = c.dataset.video
+      ? `<video class="ig-read__img" src="${esc(c.dataset.video)}" poster="${esc(c.dataset.poster || img.getAttribute('src'))}" controls playsinline preload="metadata"></video>`
+      : `<img class="ig-read__img" src="${esc(img.getAttribute('src'))}" alt="" style="object-position:${esc(img.style.objectPosition || '50% 50%')}">`;
+    read.innerHTML = media
       + c.querySelector('.ig-card__full').innerHTML.replace('<p>', '<p class="first">')
-      + `<a class="cs-pill ig-read__link" href="${esc(c.dataset.url)}" target="_blank" rel="noopener">View on Instagram <span aria-hidden="true">↗</span></a>`
+      + (c.dataset.url ? `<a class="cs-pill ig-read__link" href="${esc(c.dataset.url)}" target="_blank" rel="noopener">View on Instagram <span aria-hidden="true">↗</span></a>` : '')
       + `<hr><dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`;
     sheet.querySelector('.cs-sheet__scroll').scrollTop = 0;
   });
+  // stop the video when the sheet closes
+  new MutationObserver(() => { if (!sheet.open) sheet.querySelectorAll('video').forEach(v => v.pause()); }).observe(sheet, { attributes: true, attributeFilter: ['open'] });
+
+  /* Mouse wheel over the row: glide sideways, slow and smooth; hands back to the page at either end */
+  const row = wall.querySelector('.ig-wall__row');
+  let target = row.scrollLeft, raf = 0;
+  const step = () => {
+    const d = target - row.scrollLeft;
+    if (Math.abs(d) < 0.5) { row.scrollLeft = target; raf = 0; return; }
+    row.scrollLeft += d * 0.09;
+    raf = requestAnimationFrame(step);
+  };
+  row.addEventListener('scroll', () => { if (!raf) target = row.scrollLeft; }, { passive: true });
+  row.addEventListener('wheel', e => {
+    if (e.ctrlKey) return;
+    const dx = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : 0;
+    if (dx) { target = row.scrollLeft; return; }            // trackpad sideways swipe: leave it native
+    let dy = e.deltaY * (e.deltaMode === 1 ? 40 : e.deltaMode === 2 ? row.clientWidth : 1);
+    const max = row.scrollWidth - row.clientWidth;
+    const base = raf ? target : row.scrollLeft;
+    if ((dy < 0 && base <= 0) || (dy > 0 && base >= max - 1)) return;   // at an end: let the page scroll
+    e.preventDefault();
+    target = Math.max(0, Math.min(max, base + dy * 0.7));
+    if (!raf) raf = requestAnimationFrame(step);
+  }, { passive: false });
 })();

@@ -3163,7 +3163,7 @@ html:root:root .cs-topglass { display: none !important; }
 .ig-card__body { display: flex; flex-direction: column; gap: 10px; padding: 16px 18px 20px; flex: 1; }
 .ig-wall .ig-card__title { font: 500 22px/1.1 "Reckless", serif !important; letter-spacing: 0 !important; color: #f7f7f2; margin: 0; }
 .ig-wall .ig-card__text {
-  font: 300 20px/30px "Apercu", sans-serif !important; letter-spacing: -0.2px !important; color: rgba(247, 247, 242, 0.78); margin: 0;
+  font: 300 15px/1.4 "Apercu", sans-serif !important; color: rgba(247, 247, 242, 0.78); margin: 0;
   display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
 }
 /* icon-only Read more: same 36px pill spec as the site's buttons, square */
@@ -3173,5 +3173,12 @@ html:root .ig-wall .ig-card__more svg { width: 16px !important; height: 16px !im
 @media (max-width: 760px) {
   .ig-card { flex-basis: 68vw; }
     }
+/* open post: body in Apercu Light 20/30, like the services text */
+html:root:root:root:root:root:root .cs-sheet .cs-read.ig-read p, html:root:root:root:root:root:root .cs-sheet .cs-read.ig-read p.first {
+  font-family: "Apercu", sans-serif !important; font-size: 20px !important; font-weight: 300 !important;
+  line-height: 30px !important; letter-spacing: -0.2px !important; color: rgba(247, 247, 242, 0.78) !important; margin: 0 0 20px !important;
+}
+.cs-read.ig-read video.ig-read__img { background: #000; aspect-ratio: 9 / 16; max-width: min(420px, 100%); max-height: 72vh; width: auto; object-fit: contain; }
+@media (min-width: 681px) { .ig-wall__row { scroll-snap-type: none; } }
 .cs-read.ig-read .ig-read__img { display: block; width: 100%; max-width: 420px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 14px; margin: 0 0 28px; }
 .cs-read.ig-read .ig-read__link { display: inline-flex; margin-top: 28px; text-decoration: none; }
