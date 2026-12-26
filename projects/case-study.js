@@ -745,11 +745,6 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
     if (k === 'printscreen') { try { navigator.clipboard.writeText(''); } catch (_) {} }
   }, true);
   addEventListener('keyup', (e) => { if ((e.key || '').toLowerCase() === 'printscreen') { on(3000); try { navigator.clipboard.writeText(''); } catch (_) {} } }, true);
-  // snipping tools and screen-capture apps take focus away from the page
-  if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
-    addEventListener('blur', () => on());
-    addEventListener('focus', () => setTimeout(off, 150));
-  }
   document.addEventListener('visibilitychange', () => { document.hidden ? on() : setTimeout(off, 150); });
   addEventListener('beforeprint', () => on());
   addEventListener('afterprint', () => off());
@@ -930,7 +925,7 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
     if (!e.target.closest('.ig-card__more')) { btn.click(); return; }
     const img = c.querySelector('.ig-card__media img');
     sheet.querySelector('.cs-sheet__title').textContent = c.querySelector('.ig-card__title').textContent;
-    const rows = [['Posted', c.dataset.date], ['Format', c.dataset.format], ['Credit', c.dataset.credit]].filter(r => r[1]);
+    const rows = [['Posted', c.dataset.date], ['Format', c.dataset.format], ['Made with', c.dataset.made], ['Credit', c.dataset.credit]].filter(r => r[1]);
     const media = c.dataset.video
       ? `<video class="ig-read__img" src="${esc(c.dataset.video)}" poster="${esc(c.dataset.poster || img.getAttribute('src'))}" controls controlslist="nodownload" disablepictureinpicture playsinline preload="metadata"></video>`
       : `<img class="ig-read__img" src="${esc(img.getAttribute('src'))}" alt="" style="object-position:${esc(img.style.objectPosition || '50% 50%')}">`;
