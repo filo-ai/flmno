@@ -176,8 +176,11 @@ function renderInstagramCards(cards) {
   const firstLine = c => {
     const lines = c.caption.split("\n").map(l => l.trim()).filter(Boolean);
     const t = c.title.toLowerCase();
-    if (lines.length > 1 && (lines[0].replace(/\.$/, "").toLowerCase() === t || lines[0].toLowerCase().startsWith(t.slice(0, 12)))) return lines[1];
-    return lines[0] || "";
+    const norm = x => x.toLowerCase().replace(/[^a-z0-9]/g, "");
+    if (lines.length > 1 && norm(lines[0]).startsWith(norm(t).slice(0, 10))) lines.shift();
+    let out = "";
+    for (const l of lines) { out = out ? out + " " + l : l; if (out.length >= 120) break; }
+    return out;
   };
   const paras = text => text.split(/\n\s*\n/).map(p => `<p>${esc(p.trim()).replace(/\n/g, "<br>")}</p>`).join("");
   const items = cards.map(c => `      <article class="ig-card" data-url="${esc(c.url || "")}"${c.video ? ` data-video="${esc(c.video)}"` : ""}${c.poster ? ` data-poster="${esc(c.poster)}"` : ""} data-date="${esc(c.date)}" data-format="${esc(c.format)}" data-credit="${esc(c.credit || "")}">
