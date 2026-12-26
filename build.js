@@ -180,12 +180,12 @@ function renderInstagramCards(cards) {
     return lines[0] || "";
   };
   const paras = text => text.split(/\n\s*\n/).map(p => `<p>${esc(p.trim()).replace(/\n/g, "<br>")}</p>`).join("");
-  const items = cards.map(c => `      <article class="ig-card" data-url="${esc(c.url)}" data-meta="${esc(c.date + " · " + c.format)}" data-credit="${esc(c.credit || "")}">
+  const items = cards.map(c => `      <article class="ig-card" data-url="${esc(c.url)}" data-date="${esc(c.date)}" data-format="${esc(c.format)}" data-credit="${esc(c.credit || "")}">
         <div class="ig-card__media"><img src="${esc(c.img)}" alt="" loading="lazy" decoding="async"${c.pos ? ` style="object-position:${esc(c.pos)}"` : ""}></div>
         <div class="ig-card__body">
           <h3 class="ig-card__title">${esc(c.title)}</h3>
           <p class="ig-card__text">${esc(firstLine(c))}</p>
-          <button class="cs-pill ig-card__more" type="button">Read more</button>
+          <button class="cs-pill ig-card__more" type="button" data-open="post">Read more</button>
         </div>
         <div class="ig-card__full" hidden>${paras(c.caption)}</div>
       </article>`).join("\n");
@@ -195,17 +195,14 @@ function renderInstagramCards(cards) {
 ${items}
       </div>
     </section>
-    <dialog class="ig-sheet" aria-label="Instagram post">
-      <button class="ig-sheet__close" type="button" aria-label="Close">&times;</button>
-      <div class="ig-sheet__inner">
-        <img class="ig-sheet__img" alt="">
-        <div class="ig-sheet__copy">
-          <p class="ig-sheet__meta"></p>
-          <h2 class="ig-sheet__title"></h2>
-          <div class="ig-sheet__caption"></div>
-          <p class="ig-sheet__credit"></p>
-          <a class="cs-pill ig-sheet__link" target="_blank" rel="noopener">View on Instagram <span aria-hidden="true">↗</span></a>
-        </div>
+    <dialog class="cs-sheet" data-key="post" aria-label="Instagram post">
+      <button class="cs-sheet__close" type="button" aria-label="Close">${CLOSE}</button>
+      <div class="cs-sheet__head">
+        <span class="cs-sheet__grab" aria-hidden="true"></span>
+        <h2 class="cs-sheet__title"></h2>
+      </div>
+      <div class="cs-sheet__scroll">
+        <article class="cs-read ig-read"></article>
       </div>
     </dialog>`;
 }

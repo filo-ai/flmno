@@ -918,21 +918,23 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
   });
 })();
 
-/* Instagram cards: Read more (or the card) opens the full caption */
+/* Instagram cards: Read more (or the card) opens the post in the same sheet as "Read the full story" */
 (() => {
-  const wall = document.querySelector('.ig-wall'), d = document.querySelector('.ig-sheet');
-  if (!wall || !d) return;
+  const wall = document.querySelector('.ig-wall'), sheet = document.querySelector('.cs-sheet[data-key="post"]');
+  if (!wall || !sheet) return;
+  const read = sheet.querySelector('.ig-read'), esc = s => s.replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
+  if (sheet.open && !read.innerHTML.trim()) sheet._close();
   wall.addEventListener('click', e => {
     const c = e.target.closest('.ig-card'); if (!c) return;
-    const src = c.querySelector('.ig-card__media img'), img = d.querySelector('.ig-sheet__img');
-    img.src = src.getAttribute('src'); img.style.objectPosition = src.style.objectPosition;
-    d.querySelector('.ig-sheet__meta').textContent = c.dataset.meta;
-    d.querySelector('.ig-sheet__title').textContent = c.querySelector('.ig-card__title').textContent;
-    d.querySelector('.ig-sheet__caption').innerHTML = c.querySelector('.ig-card__full').innerHTML;
-    d.querySelector('.ig-sheet__credit').textContent = c.dataset.credit;
-    d.querySelector('.ig-sheet__link').href = c.dataset.url;
-    d.showModal(); d.scrollTop = 0;
+    const btn = c.querySelector('.ig-card__more');
+    if (!e.target.closest('.ig-card__more')) { btn.click(); return; }
+    const img = c.querySelector('.ig-card__media img');
+    sheet.querySelector('.cs-sheet__title').textContent = c.querySelector('.ig-card__title').textContent;
+    const rows = [['Posted', c.dataset.date], ['Format', c.dataset.format], ['Credit', c.dataset.credit]].filter(r => r[1]);
+    read.innerHTML = `<img class="ig-read__img" src="${esc(img.getAttribute('src'))}" alt="" style="object-position:${esc(img.style.objectPosition || '50% 50%')}">`
+      + c.querySelector('.ig-card__full').innerHTML.replace('<p>', '<p class="first">')
+      + `<a class="cs-pill ig-read__link" href="${esc(c.dataset.url)}" target="_blank" rel="noopener">View on Instagram <span aria-hidden="true">↗</span></a>`
+      + `<hr><dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`;
+    sheet.querySelector('.cs-sheet__scroll').scrollTop = 0;
   });
-  d.querySelector('.ig-sheet__close').addEventListener('click', () => d.close());
-  d.addEventListener('click', e => { if (e.target === d) d.close(); });
 })();
