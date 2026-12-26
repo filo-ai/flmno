@@ -917,3 +917,22 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
     m.addEventListener('load', () => check(f)); m.addEventListener('loadedmetadata', () => check(f));
   });
 })();
+
+/* Instagram cards: Read more (or the card) opens the full caption */
+(() => {
+  const wall = document.querySelector('.ig-wall'), d = document.querySelector('.ig-sheet');
+  if (!wall || !d) return;
+  wall.addEventListener('click', e => {
+    const c = e.target.closest('.ig-card'); if (!c) return;
+    const src = c.querySelector('.ig-card__media img'), img = d.querySelector('.ig-sheet__img');
+    img.src = src.getAttribute('src'); img.style.objectPosition = src.style.objectPosition;
+    d.querySelector('.ig-sheet__meta').textContent = c.dataset.meta;
+    d.querySelector('.ig-sheet__title').textContent = c.querySelector('.ig-card__title').textContent;
+    d.querySelector('.ig-sheet__caption').innerHTML = c.querySelector('.ig-card__full').innerHTML;
+    d.querySelector('.ig-sheet__credit').textContent = c.dataset.credit;
+    d.querySelector('.ig-sheet__link').href = c.dataset.url;
+    d.showModal(); d.scrollTop = 0;
+  });
+  d.querySelector('.ig-sheet__close').addEventListener('click', () => d.close());
+  d.addEventListener('click', e => { if (e.target === d) d.close(); });
+})();

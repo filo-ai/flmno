@@ -3139,3 +3139,53 @@ html:root:root .cs-topglass { display: none !important; }
 /* Read the full story + a link out to the live site, side by side */
 .cs-pills { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .cs-pills a.cs-pill { text-decoration: none; }
+
+/* ══ Instagram cards (Mount Rainier Social Media): one row, 9:16 covers, Read more opens the caption ══ */
+.ig-wall { margin: 0 0 clamp(48px, 8vw, 96px); }
+.ig-wall__row {
+  display: flex; gap: 16px; align-items: stretch;
+  overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory;
+  scroll-padding-inline: max(var(--gutter, 20px), calc((100% - 960px) / 2));
+  padding: 4px max(var(--gutter, 20px), calc((100% - 960px) / 2)) 12px;
+  scrollbar-width: none;
+}
+.ig-wall__row::-webkit-scrollbar { display: none; }
+.ig-card {
+  flex: 0 0 clamp(240px, 24vw, 300px); scroll-snap-align: start; cursor: pointer;
+  display: flex; flex-direction: column; border-radius: 18px; overflow: hidden;
+  background: rgba(255, 255, 255, 0.05); box-shadow: inset 0 0 0 0.5px rgba(255, 255, 255, 0.14);
+  transition: background 0.35s;
+}
+.ig-card:hover { background: rgba(255, 255, 255, 0.08); }
+.ig-card__media { aspect-ratio: 9 / 16; overflow: hidden; background: rgba(255, 255, 255, 0.04); }
+.ig-card__media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.ig-card:hover .ig-card__media img { transform: scale(1.03); }
+.ig-card__body { display: flex; flex-direction: column; gap: 10px; padding: 16px 18px 20px; flex: 1; }
+.ig-wall .ig-card__title { font: 500 22px/1.1 "Reckless", serif !important; letter-spacing: 0 !important; color: #f7f7f2; margin: 0; }
+.ig-wall .ig-card__text {
+  font: 300 15px/1.4 "Apercu", sans-serif !important; color: rgba(247, 247, 242, 0.78); margin: 0;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
+.ig-wall .ig-card__more { align-self: flex-start; margin-top: auto; }
+.ig-sheet {
+  border: 0; padding: 0; width: min(940px, calc(100% - 32px)); max-height: calc(100dvh - 48px);
+  border-radius: 22px; background: #1c1d1b; color: #f7f7f2; overflow: auto;
+}
+.ig-sheet::backdrop { background: rgba(0, 0, 0, 0.6); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.ig-sheet__inner { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+.ig-sheet__img { width: 100%; aspect-ratio: 9 / 16; max-height: calc(100dvh - 48px); object-fit: cover; display: block; position: sticky; top: 0; }
+.ig-sheet__copy { padding: 32px 32px 36px; display: flex; flex-direction: column; gap: 14px; }
+.ig-sheet .ig-sheet__meta { font: 300 12px/1 "Apercu Mono", "Apercu", monospace !important; letter-spacing: 0.06em !important; text-transform: uppercase; color: rgba(247, 247, 242, 0.55); margin: 0; }
+.ig-sheet .ig-sheet__title { font: 500 34px/1.05 "Reckless", serif !important; margin: 0; }
+.ig-sheet .ig-sheet__caption p { font: 300 16px/1.5 "Apercu", sans-serif !important; color: rgba(247, 247, 242, 0.86); margin: 0 0 12px; }
+.ig-sheet .ig-sheet__credit { font: 300 13px/1.4 "Apercu", sans-serif !important; color: rgba(247, 247, 242, 0.55); margin: 0; }
+.ig-sheet__link { align-self: flex-start; text-decoration: none; }
+.ig-sheet__close {
+  position: absolute; top: 12px; right: 12px; width: 44px; height: 44px; border-radius: 50%; border: 0;
+  background: rgba(0, 0, 0, 0.45); color: #fff; font-size: 26px; line-height: 1; cursor: pointer; z-index: 2;
+}
+@media (max-width: 760px) {
+  .ig-card { flex-basis: 68vw; }
+  .ig-sheet__inner { grid-template-columns: 1fr; }
+  .ig-sheet__img { position: static; max-height: 70dvh; }
+}

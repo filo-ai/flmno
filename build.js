@@ -171,6 +171,45 @@ ${items}
     <script async src="https://www.instagram.com/embed.js"></script>`;
 }
 
+function renderInstagramCards(cards) {
+  // Native cards built from each post's own cover and caption, one row that scrolls
+  const firstLine = c => {
+    const lines = c.caption.split("\n").map(l => l.trim()).filter(Boolean);
+    const t = c.title.toLowerCase();
+    if (lines.length > 1 && (lines[0].replace(/\.$/, "").toLowerCase() === t || lines[0].toLowerCase().startsWith(t.slice(0, 12)))) return lines[1];
+    return lines[0] || "";
+  };
+  const paras = text => text.split(/\n\s*\n/).map(p => `<p>${esc(p.trim()).replace(/\n/g, "<br>")}</p>`).join("");
+  const items = cards.map(c => `      <article class="ig-card" data-url="${esc(c.url)}" data-meta="${esc(c.date + " · " + c.format)}" data-credit="${esc(c.credit || "")}">
+        <div class="ig-card__media"><img src="${esc(c.img)}" alt="" loading="lazy" decoding="async"${c.pos ? ` style="object-position:${esc(c.pos)}"` : ""}></div>
+        <div class="ig-card__body">
+          <h3 class="ig-card__title">${esc(c.title)}</h3>
+          <p class="ig-card__text">${esc(firstLine(c))}</p>
+          <button class="cs-pill ig-card__more" type="button">Read more</button>
+        </div>
+        <div class="ig-card__full" hidden>${paras(c.caption)}</div>
+      </article>`).join("\n");
+  return `
+    <section class="ig-wall" aria-label="Instagram posts">
+      <div class="ig-wall__row">
+${items}
+      </div>
+    </section>
+    <dialog class="ig-sheet" aria-label="Instagram post">
+      <button class="ig-sheet__close" type="button" aria-label="Close">&times;</button>
+      <div class="ig-sheet__inner">
+        <img class="ig-sheet__img" alt="">
+        <div class="ig-sheet__copy">
+          <p class="ig-sheet__meta"></p>
+          <h2 class="ig-sheet__title"></h2>
+          <div class="ig-sheet__caption"></div>
+          <p class="ig-sheet__credit"></p>
+          <a class="cs-pill ig-sheet__link" target="_blank" rel="noopener">View on Instagram <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </dialog>`;
+}
+
 function renderMeta(meta) {
   if (!meta || !Object.keys(meta).length) return "";
   const rows = Object.entries(meta)
@@ -512,7 +551,7 @@ ${renderStory(fillText, hasStory, project.visit)}
 ${project.grid ? renderGrid(gallery) : renderCarousel(gallery)}
 ${renderEmbed(project.embed)}
 ${renderStats(stats)}
-${hasIG ? renderInstagramFeed(instagram_posts) : ""}
+${project.instagram_cards?.length ? renderInstagramCards(project.instagram_cards) : hasIG ? renderInstagramFeed(instagram_posts) : ""}
 ${renderImpact(impact)}
 ${renderRelated(relatedByTags(slug, related))}
   </main>
