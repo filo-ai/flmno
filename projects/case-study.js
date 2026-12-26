@@ -932,6 +932,7 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
     read.innerHTML = `<div class="ig-read__media">${media}</div><div class="ig-read__text">`
       + c.querySelector('.ig-card__full').innerHTML.replace('<p>', '<p class="first">')
       + (c.dataset.url ? `<a class="cs-pill ig-read__link" href="${esc(c.dataset.url)}" target="_blank" rel="noopener">View on Instagram <span aria-hidden="true">↗</span></a>` : '')
+      + (c.querySelector('.ig-card__comments') ? `<section class="ig-quotes"><h3 class="ig-quotes__title">From the comments</h3>${c.querySelector('.ig-card__comments').innerHTML}</section>` : '')
       + `<hr><dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div>`;
     sheet.querySelector('.cs-sheet__scroll').scrollTop = 0;
   });
