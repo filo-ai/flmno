@@ -3182,3 +3182,17 @@ html:root:root:root:root:root:root .cs-sheet .cs-read.ig-read p, html:root:root:
 @media (min-width: 681px) { .ig-wall__row { scroll-snap-type: none; } }
 .cs-read.ig-read .ig-read__img { display: block; width: 100%; max-width: 420px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 14px; margin: 0 0 28px; }
 .cs-read.ig-read .ig-read__link { display: inline-flex; margin-top: 28px; text-decoration: none; }
+
+/* open post: video controls work (site-wide media rule turns pointer events off) */
+html:root .cs-read.ig-read video { pointer-events: auto !important; }
+/* open post: media on the left, text on the right on wider screens */
+html:root .cs-read.ig-read .ig-read__media .ig-read__img { margin: 0 0 28px; }
+@media (min-width: 900px) {
+  html:root .cs-sheet .cs-read.ig-read {
+    max-width: min(1120px, calc(100% - 64px)) !important; width: 100%;
+    display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 48px; align-items: start;
+  }
+  html:root .cs-read.ig-read .ig-read__media { position: sticky; top: 24px; display: flex; justify-content: flex-end; }
+  html:root .cs-read.ig-read .ig-read__media .ig-read__img { margin: 0; max-width: 100%; width: 100%; max-height: calc(100dvh - 160px); object-fit: contain; }
+  html:root .cs-read.ig-read .ig-read__media video.ig-read__img { width: auto; max-width: 100%; }
+}

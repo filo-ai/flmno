@@ -932,12 +932,12 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
     sheet.querySelector('.cs-sheet__title').textContent = c.querySelector('.ig-card__title').textContent;
     const rows = [['Posted', c.dataset.date], ['Format', c.dataset.format], ['Credit', c.dataset.credit]].filter(r => r[1]);
     const media = c.dataset.video
-      ? `<video class="ig-read__img" src="${esc(c.dataset.video)}" poster="${esc(c.dataset.poster || img.getAttribute('src'))}" controls playsinline preload="metadata"></video>`
+      ? `<video class="ig-read__img" src="${esc(c.dataset.video)}" poster="${esc(c.dataset.poster || img.getAttribute('src'))}" controls controlslist="nodownload" disablepictureinpicture playsinline preload="metadata"></video>`
       : `<img class="ig-read__img" src="${esc(img.getAttribute('src'))}" alt="" style="object-position:${esc(img.style.objectPosition || '50% 50%')}">`;
-    read.innerHTML = media
+    read.innerHTML = `<div class="ig-read__media">${media}</div><div class="ig-read__text">`
       + c.querySelector('.ig-card__full').innerHTML.replace('<p>', '<p class="first">')
       + (c.dataset.url ? `<a class="cs-pill ig-read__link" href="${esc(c.dataset.url)}" target="_blank" rel="noopener">View on Instagram <span aria-hidden="true">↗</span></a>` : '')
-      + `<hr><dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`;
+      + `<hr><dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div>`;
     sheet.querySelector('.cs-sheet__scroll').scrollTop = 0;
   });
   // stop the video when the sheet closes
