@@ -3163,10 +3163,13 @@ html:root:root .cs-topglass { display: none !important; }
 .ig-card__body { display: flex; flex-direction: column; gap: 10px; padding: 16px 18px 20px; flex: 1; }
 .ig-wall .ig-card__title { font: 500 22px/1.1 "Reckless", serif !important; letter-spacing: 0 !important; color: #f7f7f2; margin: 0; }
 .ig-wall .ig-card__text {
-  font: 300 15px/1.4 "Apercu", sans-serif !important; color: rgba(247, 247, 242, 0.78); margin: 0;
+  font: 300 20px/30px "Apercu", sans-serif !important; letter-spacing: -0.2px !important; color: rgba(247, 247, 242, 0.78); margin: 0;
   display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
 }
-.ig-wall .ig-card__more { align-self: flex-start; margin-top: auto; }
+/* icon-only Read more: same 36px pill spec as the site's buttons, square */
+html:root .ig-wall .ig-card__more { align-self: flex-start; margin-top: auto; width: 36px !important; min-width: 36px !important; padding: 0 !important; justify-content: center; display: inline-flex !important; }
+html:root .ig-wall .ig-card__more svg { width: 16px !important; height: 16px !important; margin: 0 !important; transition: transform 0.3s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.ig-card:hover .ig-card__more svg { transform: translate(1px, -1px); }
 @media (max-width: 760px) {
   .ig-card { flex-basis: 68vw; }
     }

@@ -185,7 +185,7 @@ function renderInstagramCards(cards) {
         <div class="ig-card__body">
           <h3 class="ig-card__title">${esc(c.title)}</h3>
           <p class="ig-card__text">${esc(firstLine(c))}</p>
-          <button class="cs-pill ig-card__more" type="button" data-open="post">Read more</button>
+          <button class="cs-pill ig-card__more" type="button" data-open="post" aria-label="Read more: ${esc(c.title)}"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5l7-7M6 4.5h5.5V10"/></svg></button>
         </div>
         <div class="ig-card__full" hidden>${paras(c.caption)}</div>
       </article>`).join("\n");
