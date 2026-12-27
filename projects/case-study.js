@@ -948,6 +948,7 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
   const scroller = sheet.querySelector('.cs-sheet__scroll');
   function pin() {
     const m = read.querySelector('.ig-read__media'); if (!m) return;
+    if (!matchMedia('(min-width: 900px)').matches) { read.style.removeProperty('--ig-top'); read.style.removeProperty('--ig-max'); return; }
     read.style.removeProperty('--ig-top'); read.style.removeProperty('--ig-max');
     const s = scroller.scrollTop; scroller.scrollTop = 0;
     const top = Math.round(m.getBoundingClientRect().top - scroller.getBoundingClientRect().top);
