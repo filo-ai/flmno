@@ -343,7 +343,7 @@ nav a:hover {
   position: fixed;
   left: 50%;
   top: 50%;
-  width: min(920px, calc(100vw - 32px));
+  width: min(920px, calc(var(--vw, 100vw) - 32px));
   max-height: calc(100vh - 48px);
   overflow: auto;
   border-radius: 40px;
@@ -2972,7 +2972,7 @@ body.contact-mode body.contact-mode hr {
 }
 .site-nav {
   max-width: none !important;
-  padding-left: max(clamp(24px, 6vw, 88px), var(--gutter), calc((100vw - 960px) / 2)) !important;
+  padding-left: max(clamp(24px, 6vw, 88px), var(--gutter), calc((var(--vw, 100vw) - 960px) / 2)) !important;
   padding-right: clamp(24px, 6vw, 88px) !important;
 }
 #site-logo,
@@ -3042,7 +3042,7 @@ body.contact-mode #site-logo-img {
 }
 @media (min-width: 681px) {
   .site-nav {
-    padding-right: max(clamp(24px, 6vw, 88px), var(--gutter), calc((100vw - 960px) / 2)) !important;
+    padding-right: max(clamp(24px, 6vw, 88px), var(--gutter), calc((var(--vw, 100vw) - 960px) / 2)) !important;
   }
 }
 .apple-card h3 {
@@ -3316,20 +3316,20 @@ h2[class] {
 /* ══ Desktop: one 960px column for header and content ══ */
 @media (min-width: 681px) {
   :root .site-nav {
-    padding-left: max(var(--gutter), calc((100vw - 960px) / 2)) !important;
-    padding-right: max(var(--gutter), calc((100vw - 960px) / 2)) !important;
+    padding-left: max(var(--gutter), calc((var(--vw, 100vw) - 960px) / 2)) !important;
+    padding-right: max(var(--gutter), calc((var(--vw, 100vw) - 960px) / 2)) !important;
   }
   :root main > .section,
   :root main > .contact {
     max-width: none !important;
     margin-inline: 0 !important;
-    padding-left: max(var(--gutter), calc((100vw - 960px) / 2)) !important;
-    padding-right: max(var(--gutter), calc((100vw - 960px) / 2)) !important;
+    padding-left: max(var(--gutter), calc((var(--vw, 100vw) - 960px) / 2)) !important;
+    padding-right: max(var(--gutter), calc((var(--vw, 100vw) - 960px) / 2)) !important;
   }
   :root main > .section::before,
   :root main > .contact::before {
-    left: max(var(--gutter), calc((100vw - 960px) / 2)) !important;
-    right: max(var(--gutter), calc((100vw - 960px) / 2)) !important;
+    left: max(var(--gutter), calc((var(--vw, 100vw) - 960px) / 2)) !important;
+    right: max(var(--gutter), calc((var(--vw, 100vw) - 960px) / 2)) !important;
     width: auto !important;
   }
 }
@@ -3575,7 +3575,7 @@ body.contact-mode .tile-soon { background: rgba(255, 255, 255, 0.42); color: #05
     right: auto !important;
     translate: -50% 0;
     width: max-content !important;
-    max-width: calc(100vw - 32px);
+    max-width: calc(var(--vw, 100vw) - 32px);
     height: 44px !important;
     bottom: calc(10px + env(safe-area-inset-bottom, 0px)) !important;
     padding: 0 !important;
@@ -4301,7 +4301,7 @@ html:root.nav-away .site-nav nav a { scale: none !important; }
 html:root.nav-away:not(.nav-compact) .site-nav nav, html:root.nav-away.nav-compact .site-nav nav { scale: 0.7 !important; transform-origin: 50% 50% !important; }
 @media (min-width: 681px) {
   html:root .site-nav, html:root .cs-header, html:root header.site-nav {
-    padding-left: max(var(--gutter), calc((100vw - 960px) / 2)) !important;
+    padding-left: max(var(--gutter), calc((var(--vw, 100vw) - 960px) / 2)) !important;
   }
 }
 .site-banner { font-size: 9px !important; }
@@ -4311,7 +4311,7 @@ html:root .site-banner .site-banner__dot { font-size: 7px !important; }
 /* ══ Desktop: logo lives in the left margin (never over content); bar sits higher ══ */
 @media (min-width: 681px) {
   html:root .site-nav, html:root .cs-header, html:root header.site-nav {
-    padding-left: max(var(--gutter), calc((100vw - 960px) / 2 - 76px)) !important;
+    padding-left: max(var(--gutter), calc((var(--vw, 100vw) - 960px) / 2 - 76px)) !important;
     top: calc(var(--banner-h) + 4px) !important;
     height: 48px !important;
   }
@@ -4327,7 +4327,7 @@ html:root #site-logo { width: auto !important; height: auto !important; display:
 @media (max-width: 680px) { html:root #mobile-logo { width: auto !important; height: auto !important; display: flex !important; align-items: center; color: #fff; text-decoration: none; } }
 @media (min-width: 681px) {
   html:root .site-nav, html:root .cs-header, html:root header.site-nav {
-    padding-left: max(var(--gutter), calc((100vw - 960px) / 2 - 100px)) !important;
+    padding-left: max(var(--gutter), calc((var(--vw, 100vw) - 960px) / 2 - 100px)) !important;
   }
 }
 @media (max-width: 680px) { html:root #site-logo { display: none !important; } }

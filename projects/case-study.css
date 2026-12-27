@@ -79,8 +79,8 @@
   --faint: rgba(247, 247, 242, 0.2);
   --serif: "Reckless", Georgia, serif;
   --sans: "Apercu", Helvetica, Arial, sans-serif;
-  --content: min(960px, calc(100vw - 2 * var(--gutter)));
-  --inset: calc((100vw - var(--content)) / 2);
+  --content: min(960px, calc(var(--vw, 100vw) - 2 * var(--gutter)));
+  --inset: calc((var(--vw, 100vw) - var(--content)) / 2);
   --col-gap: 16px;
   --radius: 16px;
   --spring: cubic-bezier(0.34, 1.45, 0.55, 1);
@@ -388,7 +388,7 @@ figure {
 }
 
 .cs-read {
-  width: min(720px, calc(100vw - 48px));
+  width: min(720px, calc(var(--vw, 100vw) - 48px));
   margin: 0 auto;
   padding: 96px 0 120px;
 }
@@ -2238,7 +2238,7 @@ img, video { -webkit-user-select: none; user-select: none; -webkit-user-drag: no
     right: auto !important;
     translate: -50% 0;
     width: max-content !important;
-    max-width: calc(100vw - 32px);
+    max-width: calc(var(--vw, 100vw) - 32px);
     height: 44px !important;
     bottom: calc(10px + env(safe-area-inset-bottom, 0px)) !important;
     padding: 0 !important;
@@ -2702,7 +2702,7 @@ html:root.nav-away .site-nav nav a { scale: none !important; }
 html:root.nav-away:not(.nav-compact) .site-nav nav, html:root.nav-away.nav-compact .site-nav nav { scale: 0.7 !important; transform-origin: 50% 50% !important; }
 @media (min-width: 681px) {
   html:root .site-nav, html:root .cs-header, html:root header.site-nav {
-    padding-left: max(var(--gutter), calc((100vw - 960px) / 2)) !important;
+    padding-left: max(var(--gutter), calc((var(--vw, 100vw) - 960px) / 2)) !important;
   }
 }
 .site-banner { font-size: 9px !important; }
@@ -2735,7 +2735,7 @@ html:root .cs-read dl.cs-read__terms > div:last-child { border-bottom: 1px solid
 html:root .cs-read dl.cs-read__terms dt { font-size: 12px; letter-spacing: 0.16em; color: rgba(247, 247, 242, 0.92); padding-top: 4px; }
 html:root .cs-read dl.cs-read__terms dd { margin: 0; color: rgba(247, 247, 242, 0.72); }
 html:root .cs-read figure.cs-read__fig {
-  width: min(760px, calc(100vw - 32px)); margin: 44px 0 52px; position: relative; left: 50%; translate: -50% 0;
+  width: min(760px, calc(var(--vw, 100vw) - 32px)); margin: 44px 0 52px; position: relative; left: 50%; translate: -50% 0;
   border-radius: 16px; overflow: hidden;
 }
 html:root .cs-read figure.cs-read__fig img { display: block; width: 100%; height: auto; }
@@ -2753,7 +2753,7 @@ html:root .cs-read figure.cs-read__fig figcaption { font-size: 12.5px !important
 /* ══ Desktop: logo lives in the left margin (never over content); bar sits higher ══ */
 @media (min-width: 681px) {
   html:root .site-nav, html:root .cs-header, html:root header.site-nav {
-    padding-left: max(var(--gutter), calc((100vw - 960px) / 2 - 76px)) !important;
+    padding-left: max(var(--gutter), calc((var(--vw, 100vw) - 960px) / 2 - 76px)) !important;
     top: calc(var(--banner-h) + 4px) !important;
     height: 48px !important;
   }
@@ -2775,7 +2775,7 @@ html:root #site-logo { width: auto !important; height: auto !important; display:
 @media (max-width: 680px) { html:root #mobile-logo { width: auto !important; height: auto !important; display: flex !important; align-items: center; color: #fff; text-decoration: none; } }
 @media (min-width: 681px) {
   html:root .site-nav, html:root .cs-header, html:root header.site-nav {
-    padding-left: max(var(--gutter), calc((100vw - 960px) / 2 - 100px)) !important;
+    padding-left: max(var(--gutter), calc((var(--vw, 100vw) - 960px) / 2 - 100px)) !important;
   }
 }
 @media (max-width: 680px) { html:root #site-logo { display: none !important; } }
@@ -2837,7 +2837,7 @@ html:root .cs-read figure.cs-read__fig img { display: block; }
 
 /* story: inspiration images in rows of two or three; all-caps captions */
 html:root .cs-read .cs-read__row {
-  display: grid; gap: 10px; width: min(760px, calc(100vw - 32px)); margin: 44px 0 52px; position: relative; left: 50%; translate: -50% 0;
+  display: grid; gap: 10px; width: min(760px, calc(var(--vw, 100vw) - 32px)); margin: 44px 0 52px; position: relative; left: 50%; translate: -50% 0;
   grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr));
 }
 html:root .cs-read .cs-read__row--2 { --n: 2; }

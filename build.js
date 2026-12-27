@@ -504,6 +504,7 @@ function buildPage(slug, project) {
   return `<!doctype html>
 <html lang="en">
 <head>
+  <script>(function(){var d=document.documentElement;function s(){d.style.setProperty("--vw",d.clientWidth+"px")}s();addEventListener("resize",s);if(window.ResizeObserver)new ResizeObserver(s).observe(d)})();</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noai, noimageai" />
