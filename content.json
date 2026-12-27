@@ -2882,18 +2882,18 @@
         },
         {
           "url": "",
-          "title": "New Color of the Year Just Dropped",
+          "title": "New COTY Just Dropped",
           "format": "Carousel (photos)",
           "date": "Dec 1, 2026",
           "caption": "What you must know: it's not just cyan. It's not turquoise. It's not teal. It's Aqua Splash.\n\nSo we're nominating Mount Rainier's glacial flour tarns and pristine snowmelt-fed rivers and lakes for their outstanding contributions to the color palette.\n\nIs it Aqua Splash? We'll let you be the judge. Where might you have seen this color?",
           "credit": "NPS Photos / Filo Merid",
           "img": "/assets/images/ig/color-of-the-year.webp",
           "images": [
+            "/assets/images/ig/coty-mowich-lake-full.webp",
             "/assets/images/ig/coty-summerland-full.webp",
             "/assets/images/ig/coty-tarn-full.webp",
             "/assets/images/ig/coty-silver-falls-full.webp",
-            "/assets/images/ig/coty-snow-lake-full.webp",
-            "/assets/images/ig/coty-mowich-lake-full.webp"
+            "/assets/images/ig/coty-snow-lake-full.webp"
           ],
           "made": "Photography, Illustrator",
           "audio": "Original content"
@@ -2931,7 +2931,7 @@
               "text": "100/10 👏👏👏"
             }
           ],
-          "audio": "Original content"
+          "audio": "Eat It, \"Weird Al\" Yankovic"
         },
         {
           "url": "https://www.instagram.com/p/Df2y1XPSjE1/",
@@ -3291,11 +3291,11 @@
         },
         {
           "url": "",
-          "title": "By Order of His Majesty, King Jimothy",
+          "title": "By Order of His Majesty",
           "format": "Photo graphic",
           "date": "Not posted",
           "unreleased": true,
-          "caption": "In partnership with the Raccoon Affairs, both urban and forest, His Majesty extends his gratitude to all loyal subjects who pack out what they pack in, fully secure their food and trash, and leave no trace while visiting Mount Rainier.\n\nA tidy kingdom is a healthy kingdom.\n\nLong may he reign.",
+          "caption": "In partnership with the Raccoon Affairs, both urban and forest, His Majesty, King Jimothy, extends his gratitude to all loyal subjects who pack out what they pack in, fully secure their food and trash, and leave no trace while visiting Mount Rainier.\n\nA tidy kingdom is a healthy kingdom.\n\nLong may he reign.",
           "credit": "NPS Photo Graphic / Filo Merid",
           "img": "/assets/images/ig/king-jimothy.webp",
           "full": "/assets/images/ig/king-jimothy-full.webp",
