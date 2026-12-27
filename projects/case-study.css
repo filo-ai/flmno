@@ -274,7 +274,7 @@ figure {
   white-space: nowrap;
 }
 .cs-story__text .c {
-  color: var(--faint);
+  color: var(--fg);
   transition: color 0.28s ease;
 }
 .cs-story__text .c.on {
