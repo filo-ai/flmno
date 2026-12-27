@@ -1030,3 +1030,10 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
     if (!raf) raf = requestAnimationFrame(step);
   }, { passive: false });
 })();
+
+/* title-bar fade: only after the visitor scrolls (so it never covers the intro at load) */
+(function(){
+  var root=document.documentElement;
+  function f(){root.classList.toggle('cs-scrolled',(window.scrollY||0)>4)}
+  addEventListener('scroll',f,{passive:true}); f();
+})();
