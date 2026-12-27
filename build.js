@@ -191,7 +191,7 @@ function renderInstagramCards(cards) {
           <button class="cs-pill ig-card__more" type="button" data-open="post" aria-label="Read more: ${esc(c.title)}"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5l7-7M6 4.5h5.5V10"/></svg></button>
         </div>
         <div class="ig-card__full" hidden>${paras(c.caption)}</div>${c.comments?.length ? `
-        <div class="ig-card__comments" hidden>${c.comments.map(m => `<figure class="ig-quote"><blockquote>${esc(m.text)}</blockquote><figcaption>${m.handle ? `<strong>@${esc(m.handle)}</strong>${m.name ? ` · ${esc(m.name)}` : ""}` : "Instagram comment"}</figcaption></figure>`).join("")}</div>` : ""}
+        <div class="ig-card__comments" hidden>${c.comments.map(m => `<figure class="ig-quote"><blockquote>${esc(m.text)}</blockquote><figcaption>${m.handle ? `<strong>@${esc(m.handle)}</strong>${m.name ? ` · ${esc(m.name)}` : ""}` : m.by ? esc(m.by) : "Instagram comment"}</figcaption></figure>`).join("")}</div>` : ""}
       </article>`).join("\n");
   return `
     <section class="ig-wall" aria-label="Instagram posts">
