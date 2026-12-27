@@ -4510,3 +4510,6 @@ html:root:root { --banner-h: 0px; }
   :root .scroll-headline { font-size: 30px !important; }
   .hero, .hero-pin-stage .hero, body.headline-complete .hero { padding-top: calc(48px + env(safe-area-inset-top, 0px)) !important; }
 }
+
+/* footer: usage note under the copyright line */
+.site-footer .site-footer__rights { margin-top: 4px; font-size: 14px !important; opacity: .8; }
