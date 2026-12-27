@@ -233,14 +233,18 @@ function renderStory(fill, hasFullStory, visit) {
   return `      <section class="cs-story">\n${text}\n${btn}\n      </section>`;
 }
 
-function renderImpact(cards) {
-  if (!cards?.length) return "";
-  const items = cards.map(c => `        <div class="cs-impact__card is-placeholder">
+function renderImpact(cards, quotes = []) {
+  if (!cards?.length && !quotes?.length) return "";
+  const said = (quotes || []).map(q => `        <figure class="cs-impact__card cs-impact__card--quote">
+          <blockquote>“${esc(q.text)}”</blockquote>
+          <figcaption>${esc(q.role)}</figcaption>
+        </figure>`);
+  const items = said.concat((cards || []).map(c => `        <div class="cs-impact__card is-placeholder">
           <div class="cs-impact__card__body">
             <h3>${esc(c.title)}</h3>
             <p>${esc(c.body)}</p>
           </div>
-        </div>`).join("\n");
+        </div>`)).join("\n");
   return `
     <section class="cs-impact">
       <div class="cs-impact__head"><h2>Highlights</h2></div>
@@ -472,7 +476,7 @@ function workSchema(slug, title, desc, meta, image) {
 function buildPage(slug, project) {
   const {
     title, teaser, story = [], meta = {}, gallery = [],
-    instagram_posts, related = [], impact = [], stats,
+    instagram_posts, related = [], impact = [], testimonials = [], stats,
   } = project;
   PAGE = { slug, title, alts: project.alts || {}, pdfs: project.pdfs || {}, gallery: project.gallery || [], light: project.light || [], notes: project.notes || {}, carousel: project.carousel || [], triples: project.triples || 0, fulls: project.fulls || [], quads: project.quads || [], scrollshots: !!project.scrollshots };
 
@@ -554,7 +558,7 @@ ${project.grid ? renderGrid(gallery) : renderCarousel(gallery)}
 ${renderEmbed(project.embed)}
 ${renderStats(stats)}
 ${project.instagram_cards?.length ? renderInstagramCards(project.instagram_cards) : hasIG ? renderInstagramFeed(instagram_posts) : ""}
-${renderImpact(impact)}
+${renderImpact(impact, testimonials)}
 ${renderRelated(relatedByTags(slug, related))}
   </main>
 ${project.grid ? "" : renderGallerySheet(title, gallery)}
