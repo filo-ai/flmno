@@ -1629,6 +1629,7 @@
         "Skills & Tools": "photography, design, exhibit, wayfinding, cartography, mapping, arcgis pro, GIS, content development"
       },
       "gallery": [
+        "/assets/images/jvc-panels--in-the-visitor-center.webp",
         "/media/4d1bdb_eb1052fc503644618c930aace77ee373~mv2.jpg",
         "/media/4d1bdb_68a8b96180294f6d8daa0e603db63fa6~mv2.jpg",
         "/media/4d1bdb_45c3447b582a479e9f0bbbffd6c30ae3~mv2.jpeg",
@@ -1675,7 +1676,10 @@
           "title": "Reduction in SARs",
           "body": "Though causation is not correlation, the number of search and rescue operations declined over the season."
         }
-      ]
+      ],
+      "alts": {
+        "/assets/images/jvc-panels--in-the-visitor-center.webp": "Plan Your Route, Winter Survival and Spring Safety panels on the wall of the Paradise Jackson Visitor Center, with visitors reading them"
+      }
     },
     "mountain-as-a-muse": {
       "title": "Mountain as a Muse",
