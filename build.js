@@ -234,24 +234,24 @@ function renderStory(fill, hasFullStory, visit) {
 }
 
 function renderImpact(cards, quotes = []) {
-  if (!cards?.length && !quotes?.length) return "";
+  const row = (title, items, mod = "") => `
+    <section class="cs-impact${mod}">
+      <div class="cs-impact__head"><h2>${title}</h2></div>
+      <div class="cs-impact__track">
+${items.join("\n")}
+      </div>
+    </section>`;
   const said = (quotes || []).map(q => `        <figure class="cs-impact__card cs-impact__card--quote">
           <blockquote>“${esc(q.text)}”</blockquote>
-          <figcaption>${esc(q.role)}</figcaption>
+          <figcaption>${q.name ? `<strong>${esc(q.name)}</strong>` : ""}${esc(q.role)}</figcaption>
         </figure>`);
-  const items = said.concat((cards || []).map(c => `        <div class="cs-impact__card is-placeholder">
+  const facts = (cards || []).map(c => `        <div class="cs-impact__card is-placeholder">
           <div class="cs-impact__card__body">
             <h3>${esc(c.title)}</h3>
             <p>${esc(c.body)}</p>
           </div>
-        </div>`)).join("\n");
-  return `
-    <section class="cs-impact">
-      <div class="cs-impact__head"><h2>Highlights</h2></div>
-      <div class="cs-impact__track">
-${items}
-      </div>
-    </section>`;
+        </div>`);
+  return (said.length ? row("Testimonials", said, " cs-impact--quotes") : "") + (facts.length ? row("Highlights", facts) : "");
 }
 
 function renderRelated(related, opts = {}) {

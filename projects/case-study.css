@@ -3251,3 +3251,6 @@ html:root:root .ig-read__media .ig-stack__card { width: auto; max-width: 100%; m
 .cs-impact__card.cs-impact__card--quote { margin: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 32px; }
 html:root:root .cs-impact__card--quote blockquote { margin: 0; padding: 0; border: 0; font: 500 24px/1.22 "Reckless", var(--serif), serif !important; letter-spacing: -0.01em; color: var(--fg); }
 html:root:root .cs-impact__card--quote figcaption { font: 300 14px/1.35 "Apercu", sans-serif !important; color: var(--muted); }
+html:root:root .cs-impact__card--quote figcaption strong { display: block; font-weight: 400; color: var(--fg); margin-bottom: 2px; }
+.cs-impact.cs-impact--quotes { padding-bottom: 24px; }
+html:root:root .cs-impact__card--quote figcaption { margin-top: 24px; }
