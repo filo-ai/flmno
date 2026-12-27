@@ -242,7 +242,7 @@ ${items.join("\n")}
       </div>
     </section>`;
   const said = (quotes || []).map(q => `        <figure class="cs-impact__card cs-impact__card--quote">
-          <blockquote>“${esc(q.text)}”</blockquote>
+          <blockquote>${esc(q.text)}</blockquote>
           <figcaption>${q.name ? `<strong>${esc(q.name)}</strong>` : ""}${esc(q.role)}</figcaption>
         </figure>`);
   const facts = (cards || []).map(c => `        <div class="cs-impact__card is-placeholder">

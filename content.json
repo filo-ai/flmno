@@ -3618,12 +3618,17 @@
       ],
       "testimonials": [
         {
+          "text": "Filo is a star! 10 out of 10! I was cracking up!",
+          "name": "D. Robinson",
+          "role": "Park Ranger"
+        },
+        {
           "text": "Your creativity knows no bounds! I enjoy it so much and I know lots of folks do as well!!!!",
           "role": "Chief of Interpretation, Education, and Volunteers",
           "name": "T. Wildy"
         },
         {
-          "text": "[Filo] is the OG social media. Even the Department of Interior and the National Park Service accounts stole his work and posted it!",
+          "text": "Filo is the social media OG. Even the Department of Interior and the National Park Service accounts stole his work and posted it!",
           "name": "P. Wold",
           "role": "Media Specialist Park Ranger"
         },
@@ -3643,11 +3648,6 @@
           "name": "T. Wildy"
         },
         {
-          "text": "Filo is a star! 10 out of 10! I was cracking up!",
-          "name": "D. Robinson",
-          "role": "Park Ranger"
-        },
-        {
           "text": "I love the style of photography in your posts.",
           "name": "L. Shenk",
           "role": "Park Ranger"
@@ -3658,7 +3658,7 @@
           "role": "Biologist"
         },
         {
-          "text": "FILO. I'M DYING. This is incredible.",
+          "text": "FILO. I'M DYING. [Your videos] are incredible.",
           "name": "H. Galloway",
           "role": "Science Communicator, Park Ranger"
         },
@@ -3668,7 +3668,7 @@
           "role": "Law Enforcement Park Ranger"
         },
         {
-          "text": "…a masterpiece!",
+          "text": "Very funny… a masterpiece!",
           "role": "Visual Information Specialist Park Ranger",
           "name": "K. Loving"
         }
