@@ -190,6 +190,7 @@
         "Skills & Tools": "Photography"
       },
       "gallery": [
+        "/assets/images/coc--tipsoo-sunset-framed.webp",
         "/media/4d1bdb_e991e031885646219d562ac5ef78aa7a~mv2.jpeg",
         "/media/4d1bdb_ca34afe1d5b74262b867e89f2581773c~mv2.jpg",
         "/media/4d1bdb_ccdc9b6505824a8099a98b6fde4ca221~mv2.jpg",
@@ -248,7 +249,8 @@
       "alts": {
         "/assets/images/bwm--bear-on-the-move.webp": "Cathedral of the Cascades: Black Bear, On the Move",
         "/assets/images/bwm--two-cubs.webp": "Cathedral of the Cascades: Two Cubs",
-        "/assets/images/bwm--mama-and-cubs.webp": "Cathedral of the Cascades: Mama Bear and Cubs"
+        "/assets/images/bwm--mama-and-cubs.webp": "Cathedral of the Cascades: Mama Bear and Cubs",
+        "/assets/images/coc--tipsoo-sunset-framed.webp": "Tipsoo Lake sunset print of Mount Rainier in a black frame on a wood floor"
       }
     },
     "colorado-symphony-orchestra": {
@@ -3996,6 +3998,7 @@
         "Skills & Tools": "photography"
       },
       "gallery": [
+        "/assets/images/bwm--myrtle-falls-framed.webp",
         "/assets/images/bwm--myrtle-falls.webp",
         "/media/4d1bdb_f6f8750631044897af219f8f7d73deda~mv2.jpeg",
         "/assets/images/bwm--pastel-sky-tipsoo.webp",
@@ -4018,7 +4021,8 @@
         "/assets/images/bwm--myrtle-falls.webp": "Peak Season: Myrtle Falls",
         "/assets/images/bwm--tatoosh-stars.webp": "Peak Season: Tatoosh Range under the Stars",
         "/assets/images/bwm--paradise-fog.webp": "Peak Season: Paradise Fog",
-        "/assets/images/bwm--black-tailed-deer-fawn.webp": "Peak Season: Black-tailed Deer Fawn"
+        "/assets/images/bwm--black-tailed-deer-fawn.webp": "Peak Season: Black-tailed Deer Fawn",
+        "/assets/images/bwm--myrtle-falls-framed.webp": "Myrtle Falls print in a silver frame leaning against a sideboard in window light"
       }
     },
     "personal-photography": {
@@ -4030,6 +4034,7 @@
         "Skills & Tools": "photography"
       },
       "gallery": [
+        "/assets/images/personal--enchantments-framed.webp",
         "/assets/images/personal--los-angeles.webp",
         "/assets/images/personal--boats-on-bde-maka-ska.webp",
         "/assets/images/personal--saguaro-sunset.webp",
@@ -4047,7 +4052,8 @@
         "/assets/images/personal--enchantments-golden-hour-peaks.webp": "Personal Photography: Golden Hour Peaks, The Enchantments",
         "/assets/images/personal--enchantments-layered-ridges.webp": "Personal Photography: Layered Ridges, The Enchantments",
         "/assets/images/personal--enchantments-lookout-larches.webp": "Personal Photography: Lookout in the Larches, The Enchantments",
-        "/assets/images/personal--alabama-hills-moonrise.webp": "Personal Photography: Moonrise, Alabama Hills"
+        "/assets/images/personal--alabama-hills-moonrise.webp": "Personal Photography: Moonrise, Alabama Hills",
+        "/assets/images/personal--enchantments-framed.webp": "The Enchantments print in a black frame leaning against a warm wood wall in evening sun"
       },
       "related": [
         {
