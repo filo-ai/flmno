@@ -818,3 +818,15 @@ document.querySelector('[data-start-project]')?.addEventListener('click', (e) =>
   ta.addEventListener('change', fit);
   fit();
 })();
+
+/* ── Tile videos: autoplay when visible; retry on first touch if the browser blocked it ── */
+(() => {
+  const vids = [...document.querySelectorAll('video.tile-video')];
+  if (!vids.length) return;
+  const go = (v) => { v.muted = true; v.defaultMuted = true; v.setAttribute('playsinline', ''); const p = v.play(); if (p && p.catch) p.catch(() => {}); };
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver((es) => es.forEach((e) => { e.isIntersecting ? go(e.target) : e.target.pause(); }), { threshold: 0.2 }) : null;
+  vids.forEach((v) => { go(v); io && io.observe(v); });
+  const retry = () => vids.forEach(go);
+  ['touchstart', 'pointerdown', 'scroll', 'keydown'].forEach((ev) => addEventListener(ev, retry, { once: true, passive: true }));
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) retry(); });
+})();
