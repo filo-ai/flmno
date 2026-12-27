@@ -184,7 +184,7 @@ function renderInstagramCards(cards) {
   };
   const paras = text => text.split(/\n\s*\n/).map(p => `<p>${esc(p.trim()).replace(/\n/g, "<br>")}</p>`).join("");
   const items = cards.map(c => `      <article class="ig-card" data-url="${esc(c.url || "")}"${c.video ? ` data-video="${esc(c.video)}"` : ""}${c.poster ? ` data-poster="${esc(c.poster)}"` : ""}${c.made ? ` data-made="${esc(c.made)}"` : ""}${c.audio ? ` data-audio="${esc(c.audio)}"` : ""}${c.full ? ` data-full="${esc(c.full)}"` : ""}${c.images?.length ? ` data-images="${esc(c.images.join(" "))}"` : ""} data-date="${esc(c.date)}" data-format="${esc(c.format)}" data-credit="${esc(c.credit || "")}">
-        <div class="ig-card__media"><img src="${esc(c.img)}" alt="" loading="lazy" decoding="async"${c.pos ? ` style="object-position:${esc(c.pos)}"` : ""}></div>
+        <div class="ig-card__media"><img src="${esc(c.img)}" alt="" loading="lazy" decoding="async"${c.pos ? ` style="object-position:${esc(c.pos)}"` : ""}>${c.unreleased ? `<span class="ig-card__flag">Unreleased</span>` : ""}</div>
         <div class="ig-card__body">
           <h3 class="ig-card__title">${esc(c.title)}</h3>
           <p class="ig-card__text">${esc(firstLine(c))}</p>
