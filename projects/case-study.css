@@ -3221,3 +3221,28 @@ html:root .ig-read__img--full { object-fit: contain !important; aspect-ratio: au
 @media (prefers-reduced-motion: reduce) { html:root .ig-stack__card { transition: none; } }
 html:root .ig-read__media .ig-stack { margin-bottom: 28px; }
 @media (min-width: 900px) { html:root .ig-read__media .ig-stack { margin-bottom: 0; } }
+
+/* open post: the media is locked in place while the text scrolls */
+html:root .cs-read.ig-read .ig-read__media { position: sticky; top: var(--ig-top, 24px); z-index: 2; }
+html:root:root .cs-read.ig-read .ig-read__media .ig-read__img { max-height: var(--ig-max, 72vh); }
+html:root:root .cs-read.ig-read .ig-read__media video.ig-read__img { width: auto; max-width: 100%; }
+html:root:root .ig-read__media .ig-stack__card { width: auto; max-width: 100%; max-height: calc(var(--ig-max, 72vh) - 54px); }
+@media (min-width: 900px) {
+  html:root:root .cs-sheet .cs-read.ig-read { padding-bottom: 0 !important; }
+  html:root .cs-read.ig-read .ig-read__text { padding-bottom: 120px; }
+}
+@media (max-width: 899px) {
+  /* phones and tablets: media pinned at the top, the text slides up under frosted glass */
+  html:root .cs-read.ig-read .ig-read__media {
+    display: flex; flex-direction: column; align-items: center; margin: 0 -24px 24px; padding: 0 24px 16px;
+    background: color-mix(in srgb, var(--surface) 72%, transparent);
+    -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
+  }
+  html:root .cs-read.ig-read .ig-read__media::before {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: var(--ig-top, 0px);
+    background: inherit; -webkit-backdrop-filter: inherit; backdrop-filter: inherit; pointer-events: none;
+  }
+  html:root:root .cs-read.ig-read .ig-read__media .ig-read__img { margin: 0; width: auto; max-width: 100%; object-fit: contain; aspect-ratio: auto; }
+  html:root .ig-read__media .ig-stack { margin-bottom: 0; }
+  html:root .ig-read__media .ig-stack__nav { margin-top: 12px; }
+}

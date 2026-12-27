@@ -941,7 +941,31 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
       + `<hr><dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div>`;
     sheet.querySelector('.cs-sheet__scroll').scrollTop = 0;
     const st = read.querySelector('.ig-stack'); if (st) initStack(st);
+    pin();
   });
+
+  /* Lock the media where it opens: it stays put while the text scrolls past */
+  const scroller = sheet.querySelector('.cs-sheet__scroll');
+  function pin() {
+    const m = read.querySelector('.ig-read__media'); if (!m) return;
+    read.style.removeProperty('--ig-top'); read.style.removeProperty('--ig-max');
+    const s = scroller.scrollTop; scroller.scrollTop = 0;
+    const top = Math.round(m.getBoundingClientRect().top - scroller.getBoundingClientRect().top);
+    const wide = matchMedia('(min-width: 900px)').matches;
+    // measured against where the sheet comes to rest, not where it is mid-slide
+    const rest = (parseFloat(getComputedStyle(sheet).top) || 0) + (scroller.getBoundingClientRect().top - sheet.getBoundingClientRect().top);
+    const max = Math.round(wide ? window.innerHeight - rest - top - 32 : Math.min(window.innerHeight * 0.42, 420));
+    read.style.setProperty('--ig-top', top + 'px');
+    read.style.setProperty('--ig-max', Math.max(220, max) + 'px');
+    if (wide) {   // at the very end of the text the media must still fit, or it gets nudged up
+      scroller.scrollTop = scroller.scrollHeight;
+      const t = read.querySelector('.ig-read__text').getBoundingClientRect().bottom;
+      const over = scroller.getBoundingClientRect().top + top + m.offsetHeight - t;
+      if (over > 0) read.style.setProperty('--ig-max', Math.max(220, max - over - 16) + 'px');
+    }
+    scroller.scrollTop = s;
+  }
+  window.addEventListener('resize', () => { if (sheet.open) pin(); });
 
   /* Carousel posts: the slides sit in a pile like the related-projects stack; arrows, tap, swipe or arrow keys move through it */
   function initStack(st) {
