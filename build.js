@@ -502,6 +502,7 @@ function buildPage(slug, project) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noai, noimageai" />
   <title>${esc(title)} | flmno</title>
   <meta name="description" content="${esc(project.desc || teaser || fillText || "")}">
   <link rel="canonical" href="https://flmno.com/projects/${slug}/">
@@ -599,6 +600,8 @@ ${urls.map((u) => `  <url><loc>${u}</loc><lastmod>${today}</lastmod></url>`).joi
 </urlset>
 `;
   fs.writeFileSync(path.join(__dirname, "sitemap.xml"), xml);
-  fs.writeFileSync(path.join(__dirname, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
+  // AI training and AI assistant crawlers are turned away; ordinary search engines are still welcome
+  const AI_BOTS = ["GPTBot", "ChatGPT-User", "OAI-SearchBot", "ClaudeBot", "Claude-User", "Claude-SearchBot", "anthropic-ai", "Claude-Web", "CCBot", "Google-Extended", "GoogleOther", "Applebot-Extended", "PerplexityBot", "Perplexity-User", "Bytespider", "Amazonbot", "Meta-ExternalAgent", "Meta-ExternalFetcher", "FacebookBot", "cohere-ai", "cohere-training-data-crawler", "Diffbot", "omgili", "omgilibot", "ImagesiftBot", "Timpibot", "YouBot", "AI2Bot", "Ai2Bot-Dolma", "DuckAssistBot", "MistralAI-User", "Kangaroo Bot", "img2dataset", "Webzio-Extended", "PanguBot", "TikTokSpider", "Brightbot", "Novellum"];
+  fs.writeFileSync(path.join(__dirname, "robots.txt"), `# No AI training, scraping or AI answers from this site's work.\n${AI_BOTS.map(n => `User-agent: ${n}`).join("\n")}\nDisallow: /\n\nUser-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
   console.log(`✓ sitemap.xml (${urls.length} URLs) + robots.txt`);
 }
