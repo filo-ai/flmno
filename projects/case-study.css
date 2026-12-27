@@ -3315,3 +3315,4 @@ html:root:root .cs-stats__label { margin: 0; font: 300 15px/1.4 "Apercu", sans-s
   html:root:root:root .ig-read__media .ig-stack__card { max-height: none !important; width: 100% !important; }
   html:root:root .ig-read__media .ig-stack__stage { padding: 0 !important; }
 }
+html:root:root .cs-read.ig-read a.ig-read__repost { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
