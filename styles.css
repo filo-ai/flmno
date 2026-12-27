@@ -4522,7 +4522,7 @@ html:root:root { --banner-h: 0px; }
 @media (prefers-reduced-motion: reduce){.tile-image video.tile-video{display:none}}
 
 /* Bird Radio tile: the hand is its own layer and drifts a few pixels toward the screen */
-.tile-image .tile-hand{position:absolute;top:0;bottom:0;left:-5%;width:105%;pointer-events:none;animation:hand-drift 5.5s ease-in-out infinite alternate;will-change:transform}
+.tile-image .tile-hand{position:absolute;top:0;bottom:0;left:-5%;width:105%;pointer-events:none;animation:hand-drift 4s ease-in-out infinite alternate;will-change:transform}
 .tile-image .tile-hand img{position:static;width:100%;height:100%;object-fit:fill}
-@keyframes hand-drift{from{transform:translate3d(0,0,0)}to{transform:translate3d(1.9%,-.5%,0)}}
+@keyframes hand-drift{from{transform:translate3d(0,0,0)}to{transform:translate3d(5%,-1.2%,0)}}
 @media (prefers-reduced-motion: reduce){.tile-image .tile-hand{animation:none}}
