@@ -830,3 +830,32 @@ document.querySelector('[data-start-project]')?.addEventListener('click', (e) =>
   ['touchstart', 'pointerdown', 'scroll', 'keydown'].forEach((ev) => addEventListener(ev, retry, { once: true, passive: true }));
   document.addEventListener('visibilitychange', () => { if (!document.hidden) retry(); });
 })();
+
+/* Bird Radio tile: scroll-linked hand parallax (down or up, the hand follows the scroll position) */
+(function(){
+  var hands=document.querySelectorAll('.tile-hand');
+  if(!hands.length||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))return;
+  var cur=[],tgt=[],raf=0;
+  hands.forEach(function(){cur.push(0);tgt.push(0)});
+  function measure(){
+    var vh=window.innerHeight||1;
+    hands.forEach(function(h,i){
+      var r=h.parentNode.getBoundingClientRect();
+      var c=(r.top+r.height/2)/vh;
+      tgt[i]=Math.max(0,Math.min(1,(1-c-0.1)/0.8));
+    });
+  }
+  function tick(){
+    raf=0;var busy=false;
+    hands.forEach(function(h,i){
+      var d=tgt[i]-cur[i];
+      if(Math.abs(d)>0.001){cur[i]+=d*0.14;busy=true}else cur[i]=tgt[i];
+      h.style.setProperty('--hp',cur[i].toFixed(4));
+    });
+    if(busy)raf=requestAnimationFrame(tick);
+  }
+  function onScroll(){measure();if(!raf)raf=requestAnimationFrame(tick)}
+  addEventListener('scroll',onScroll,{passive:true});
+  addEventListener('resize',onScroll);
+  onScroll();
+})();
