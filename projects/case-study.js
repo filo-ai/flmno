@@ -925,7 +925,7 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
     if (!e.target.closest('.ig-card__more')) { btn.click(); return; }
     const img = c.querySelector('.ig-card__media img');
     sheet.querySelector('.cs-sheet__title').textContent = c.querySelector('.ig-card__title').textContent;
-    const rows = [['Posted', c.dataset.date], ['Format', c.dataset.format], ['Made with', c.dataset.made], ['Credit', c.dataset.credit]].filter(r => r[1]);
+    const rows = [['Posted', c.dataset.date], ['Format', c.dataset.format], ['Made with', c.dataset.made], ['Audio', c.dataset.audio], ['Credit', c.dataset.credit]].filter(r => r[1]);
     const stack = (c.dataset.images || '').split(' ').filter(Boolean);
     const media = stack.length > 1
       ? `<div class="ig-stack" tabindex="0" aria-label="${stack.length} images"><div class="ig-stack__stage">${stack.map((s, i) => `<img class="ig-stack__card" src="${esc(s)}" alt="" draggable="false"${i ? ' loading="lazy"' : ''}>`).join('')}</div><div class="ig-stack__nav"><button type="button" class="cs-pill ig-stack__btn" data-d="-1" aria-label="Previous image"><span aria-hidden="true">←</span></button><span class="ig-stack__count">1 / ${stack.length}</span><button type="button" class="cs-pill ig-stack__btn" data-d="1" aria-label="Next image"><span aria-hidden="true">→</span></button></div></div>`
