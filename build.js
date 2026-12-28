@@ -234,7 +234,7 @@ function renderMeta(meta) {
 }
 
 // Back-to-back photo groups share one wrapper (invisible on wide screens, one swipe row on phones)
-const joinPhotoRows = (html) => html.replace(/(?:^ *<div class="cs-g cs-g--(?:grid|wide|pages)[^\n]*<\/div>(?:\n|$))+/gm, (run) => `        <div class="cs-g-run">\n${run.replace(/\n$/, "")}\n        </div>\n`);
+const joinPhotoRows = (html) => html.replace(/(?:^ *<div class="cs-g cs-g--(?:grid|wide|pages)[^\n]*<\/div>(?:\n|$))+/gm, (run) => run.split("<figure").length < 3 ? run : `        <div class="cs-g-run">\n${run.replace(/\n$/, "")}\n        </div>\n`);
 
 const downloadPill = (d) => `<a class="cs-pill" href="${esc(d.url)}" download>${esc(d.label)} <span aria-hidden="true">↓</span></a>`;
 
