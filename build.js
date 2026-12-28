@@ -233,6 +233,9 @@ function renderMeta(meta) {
   return `      <dl class="cs-meta">\n${rows}\n      </dl>`;
 }
 
+// Back-to-back photo groups share one wrapper (invisible on wide screens, one swipe row on phones)
+const joinPhotoRows = (html) => html.replace(/(?:^ *<div class="cs-g cs-g--(?:grid|wide|pages)[^\n]*<\/div>(?:\n|$))+/gm, (run) => `        <div class="cs-g-run">\n${run.replace(/\n$/, "")}\n        </div>\n`);
+
 const downloadPill = (d) => `<a class="cs-pill" href="${esc(d.url)}" download>${esc(d.label)} <span aria-hidden="true">↓</span></a>`;
 
 function renderStory(fill, hasFullStory, visit, downloads = []) {
@@ -362,7 +365,7 @@ function renderStorySheet(title, story, meta, inspo = [], key = "story") {
     if (it.pull) return `        <p class="cs-read__pull">${it.pull.map(esc).join("<br>")}</p>`;
     if (it.links) return `        <p class="cs-read__links">${it.links.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} <span aria-hidden="true">↗</span></a>`).join("")}</p>`;
     if (it.download) return it.next
-      ? `        <div class="cs-g-actions">${downloadPill(it.download)}<button type="button" class="cs-pill" data-next="${esc(it.next)}">Next guide <span aria-hidden="true">→</span></button></div>`
+      ? `        <div class="cs-g-actions">${downloadPill(it.download)}<button type="button" class="cs-pill" data-next="${esc(it.next)}">${it.next === "close" ? "Back to all guides" : `Next guide <span aria-hidden="true">→</span>`}</button></div>`
       : `        <p>${downloadPill(it.download)}</p>`;
     if (it.quote) return `        <blockquote class="cs-read__quote">${esc(it.quote)}</blockquote>`;
     if (it.terms) return `        <dl class="cs-read__terms">${it.terms.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join("")}</dl>`;
@@ -422,7 +425,7 @@ ${zoomCount ? `    <div class="cs-zoom" hidden role="dialog" aria-label="Image v
     </div>
 ` : ""}    <div class="cs-sheet__scroll">
       <article class="cs-read">
-${paras}${inspoUsed ? "" : inspoHtml}${hr}
+${joinPhotoRows(paras)}${inspoUsed ? "" : inspoHtml}${hr}
       </article>
     </div>
   </dialog>`;

@@ -8,7 +8,7 @@
       "meta": {
         "Client": "Mount Rainier National Park",
         "Year": "2026",
-        "Role": "Design, writing, editing, photography, storytelling and research. Solo."
+        "Role": "Design, writing, editing, photography, storytelling and research. Solo. Made with image contributions from fellow rangers."
       },
       "downloads": [],
       "gallery": [
@@ -101,7 +101,6 @@
                 "/assets/images/npsb--guide-back.webp"
               ]
             },
-            "Designed and produced by me, with photo contributions from fellow rangers. Reviewed by subject matter experts, including biologists and tribal liaisons. My work, photos included, is in the public domain as a product of federal employment.",
             {
               "download": {
                 "label": "Download Guide",
@@ -139,7 +138,6 @@
                 "/assets/images/npsb--lichen--guide-back.webp"
               ]
             },
-            "Designed and produced by me, with photo contributions from fellow rangers. Draft pending review by subject matter experts, including biologists and tribal liaisons. My work, photos included, is in the public domain as a product of federal employment.",
             {
               "download": {
                 "label": "Download Guide",
@@ -203,13 +201,12 @@
                 "/assets/images/npsb--mushroom--guide-back.webp"
               ]
             },
-            "Designed and produced by me, with photo contributions from fellow rangers. Draft pending review by subject matter experts, including biologists and tribal liaisons. Not for use in deciding what to eat. My work, photos included, is in the public domain as a product of federal employment.",
             {
               "download": {
                 "label": "Download Guide",
                 "url": "/assets/pdfs/mushroom-fungi-guide.pdf"
               },
-              "next": "wild-berry"
+              "next": "close"
             }
           ],
           "pill": "Coming soon"

@@ -48,7 +48,8 @@ const __RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       const url = new URL(location.href);
       url.searchParams.delete(from.dataset.key);
       history.replaceState(null, "", url);
-      open(el.dataset.next);
+      if (el.dataset.next === "close") document.documentElement.style.overflow = "";
+      else open(el.dataset.next);
     })
   );
 
