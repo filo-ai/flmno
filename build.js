@@ -220,7 +220,9 @@ function renderMeta(meta) {
   return `      <dl class="cs-meta">\n${rows}\n      </dl>`;
 }
 
-function renderStory(fill, hasFullStory, visit) {
+const downloadPill = (d) => `<a class="cs-pill" href="${esc(d.url)}" download>${esc(d.label)} <span aria-hidden="true">↓</span></a>`;
+
+function renderStory(fill, hasFullStory, visit, downloads = []) {
   const text = fill ? `        <h1 class="cs-story__text">${esc(fill)}</h1>` : "";
   let btn  = hasFullStory
     ? `        <button class="cs-pill" type="button" data-open="story">Read the full story ${EXPAND}</button>`
@@ -230,6 +232,8 @@ function renderStory(fill, hasFullStory, visit) {
     const out = `        <a class="cs-pill" href="${esc(visit.url)}" target="_blank" rel="noopener">${esc(visit.label || "Visit the site")} <span aria-hidden="true">↗</span></a>`;
     btn = `        <div class="cs-pills">\n${btn}\n${out}\n        </div>`;
   }
+  // optional download pills (content.json "downloads": [{"label","url"}])
+  if (downloads.length) btn = `        <div class="cs-pills">\n${btn}\n${downloads.map(d => `        ${downloadPill(d)}`).join("\n")}\n        </div>`;
   return `      <section class="cs-story">\n${text}\n${btn}\n      </section>`;
 }
 
@@ -343,6 +347,7 @@ function renderStorySheet(title, story, meta, inspo = []) {
     if (it.lines) return `        <p class="cs-read__lines">${it.lines.map(esc).join("<br>")}</p>`;
     if (it.pull) return `        <p class="cs-read__pull">${it.pull.map(esc).join("<br>")}</p>`;
     if (it.links) return `        <p class="cs-read__links">${it.links.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} <span aria-hidden="true">↗</span></a>`).join("")}</p>`;
+    if (it.download) return `        <p>${downloadPill(it.download)}</p>`;
     if (it.quote) return `        <blockquote class="cs-read__quote">${esc(it.quote)}</blockquote>`;
     if (it.terms) return `        <dl class="cs-read__terms">${it.terms.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join("")}</dl>`;
     if (it.img) {
@@ -552,7 +557,7 @@ function buildPage(slug, project) {
         ${crumbsFor(slug)}
         <h1 class="cs-hero__title">${esc(title)}</h1>
       </div>
-${renderStory(fillText, hasStory, project.visit)}
+${renderStory(fillText, hasStory, project.visit, project.downloads)}
     </section>${fillText ? `\n      <div class="cs-hero-spacer" aria-hidden="true"></div>` : ""}
     </div>
 ${project.grid ? renderGrid(gallery) : renderCarousel(gallery)}
