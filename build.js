@@ -134,7 +134,7 @@ ${tiles}
 function renderGuides(guides) {
   const cards = guides.map((g, n) =>
     `      <figure class="cs-guides__card">
-        <button class="cs-guides__img" type="button" data-open="${esc(g.key)}" aria-label="${esc(g.name)}: read the full story" style="background-color:${ph(g.image)}">${media(g.image, g.image, ` draggable="false"${n === 0 ? ` style="view-transition-name: p-${PAGE.slug}"` : ""}`, altFor(g.image, n), "(max-width: 680px) 82vw, 34vw")}<span class="cs-pill cs-guides__cta" aria-hidden="true">Read the full story ${EXPAND}</span></button>
+        <button class="cs-guides__img" type="button" data-open="${esc(g.key)}" aria-label="${esc(g.name)}${g.pill ? ` (${esc(g.pill)})` : ""}: read the full story" style="background-color:${ph(g.image)}">${g.pill ? `<span class="cs-guides__pill">${esc(g.pill)}</span>` : ""}${media(g.image, g.image, ` draggable="false"${n === 0 ? ` style="view-transition-name: p-${PAGE.slug}"` : ""}`, altFor(g.image, n), "(max-width: 680px) 82vw, 34vw")}<span class="cs-pill cs-guides__cta" aria-hidden="true">Read the full story ${EXPAND}</span></button>
         <figcaption>${esc(g.name)}</figcaption>
       </figure>`).join("\n");
   return `
