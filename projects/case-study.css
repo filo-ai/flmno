@@ -3205,28 +3205,12 @@ html:root:root:root .cs-read.ig-read .ig-quote blockquote { margin: 0 0 10px; pa
 html:root:root:root .cs-read.ig-read .ig-quote figcaption { font: 300 14px/1.3 "Apercu", sans-serif !important; color: rgba(247, 247, 242, 0.55); }
 .cs-read.ig-read .ig-quote figcaption strong { font-weight: 400; color: rgba(247, 247, 242, 0.8); }
 
-/* Carousel posts: slides stacked like the related-projects pile */
-html:root .ig-stack { width: 100%; outline: none; }
-html:root .ig-stack__stage { display: grid; perspective: 1200px; perspective-origin: 50% 50%; transform-style: preserve-3d; cursor: pointer; padding: 0 8%; }
-html:root .ig-stack__card {
-  grid-area: 1 / 1; width: 100%; height: auto; aspect-ratio: auto; border-radius: 12px; display: block;
-  transition: transform .5s cubic-bezier(.22,1,.36,1), opacity .35s ease;
-  transform: translateX(var(--tx,0)) translateZ(var(--tz,0px)) rotateY(var(--ry,0deg));
-  opacity: var(--op,1); align-self: center; justify-self: center;
-}
-html:root .ig-stack__nav { display: flex; align-items: center; justify-content: center; gap: 16px; margin-top: 18px; }
-html:root .ig-stack__count { font: 300 14px/1 'Apercu', sans-serif; color: rgba(247,247,242,.6); min-width: 44px; text-align: center; font-variant-numeric: tabular-nums; }
-html:root:root .ig-stack .ig-stack__btn { width: 36px; height: 36px; padding: 0; display: inline-flex; align-items: center; justify-content: center; border-radius: 9px; }
 html:root .ig-read__img--full { object-fit: contain !important; aspect-ratio: auto !important; height: auto !important; }
-@media (prefers-reduced-motion: reduce) { html:root .ig-stack__card { transition: none; } }
-html:root .ig-read__media .ig-stack { margin-bottom: 28px; }
-@media (min-width: 900px) { html:root .ig-read__media .ig-stack { margin-bottom: 0; } }
 
 /* open post: the media is locked in place while the text scrolls */
 html:root .cs-read.ig-read .ig-read__media { position: sticky; top: var(--ig-top, 24px); z-index: 2; }
 html:root:root .cs-read.ig-read .ig-read__media .ig-read__img { max-height: var(--ig-max, 72vh); }
 html:root:root .cs-read.ig-read .ig-read__media video.ig-read__img { width: auto; max-width: 100%; }
-html:root:root .ig-read__media .ig-stack__card { width: auto; max-width: 100%; max-height: calc(var(--ig-max, 72vh) - 54px); }
 @media (min-width: 900px) {
   html:root:root .cs-sheet .cs-read.ig-read { padding-bottom: 0 !important; }
   html:root .cs-read.ig-read .ig-read__text { padding-bottom: 120px; }
@@ -3243,8 +3227,6 @@ html:root:root .ig-read__media .ig-stack__card { width: auto; max-width: 100%; m
     background: inherit; -webkit-backdrop-filter: inherit; backdrop-filter: inherit; pointer-events: none;
   }
   html:root:root .cs-read.ig-read .ig-read__media .ig-read__img { margin: 0; width: auto; max-width: 100%; object-fit: contain; aspect-ratio: auto; }
-  html:root .ig-read__media .ig-stack { margin-bottom: 0; }
-  html:root .ig-read__media .ig-stack__nav { margin-top: 12px; }
 }
 
 /* Highlights: things colleagues have said */
@@ -3315,8 +3297,6 @@ html:root:root .cs-stats__label { margin: 0; font: 300 15px/1.4 "Apercu", sans-s
   html:root:root .cs-read.ig-read .ig-read__media::before { display: none !important; }
   html:root:root:root .cs-read.ig-read .ig-read__media .ig-read__img,
   html:root:root:root .cs-read.ig-read .ig-read__media video.ig-read__img { width: 100% !important; max-width: 100% !important; max-height: none !important; height: auto !important; border-radius: 12px; }
-  html:root:root:root .ig-read__media .ig-stack__card { max-height: none !important; width: 100% !important; }
-  html:root:root .ig-read__media .ig-stack__stage { padding: 0 !important; }
 }
 html:root:root .cs-read.ig-read a.ig-read__repost { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 
@@ -3422,3 +3402,12 @@ html:root:root:root:root .cs-sheet--guide .cs-read figure.cs-g__fig:focus-visibl
 html:root:root:root:root .cs-sheet--guide .cs-read .cs-g--grid { gap: 14px; }
 html:root:root:root:root .cs-sheet--guide .cs-read .cs-g--grid:has(+ .cs-g--grid) { margin-bottom: 14px; }
 html:root:root:root:root .cs-sheet--guide .cs-read .cs-g--grid + .cs-g--grid { margin-top: 0; }
+
+/* ══ Carousel post: the related-work flipbook, in a fixed 4:5 frame so nothing moves between images ══ */
+html:root:root .cs-read.ig-read .ig-read__media .ig-flip { margin: 0 !important; width: 100%; outline: none; overflow: hidden; }
+html:root:root:root .ig-read__media .ig-flip .cs-flipbook-wrap { margin: 0 !important; padding: 0 !important; width: 100% !important; overflow: hidden !important; }
+html:root:root:root .ig-read__media .ig-flip .cs-flipbook-stage { width: 100% !important; max-width: calc(var(--ig-max, 72vh) * 0.8 / 0.85); height: auto !important; aspect-ratio: 4 / 4.25 !important; }
+html:root:root:root .ig-read__media .ig-flip .cs-flipbook-card { width: 85% !important; height: auto !important; aspect-ratio: 4 / 5 !important; }
+html:root:root:root .ig-read__media .ig-flip .cs-flipbook-card img { width: 100%; height: 100%; object-fit: cover; }
+html:root:root:root .ig-read__media .ig-flip .cs-flipbook-scroller { cursor: grab; }
+html:root:root .cs-read.ig-read .ig-next { display: flex; width: max-content; margin: 28px 0 0 auto; }

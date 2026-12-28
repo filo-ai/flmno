@@ -72,12 +72,6 @@
               ],
               "cols": 3
             },
-            {
-              "pull": [
-                "Botanical reconnaissance.",
-                "With snacks."
-              ]
-            },
             "I eventually found a respectable justification for all this: botanical reconnaissance. With snacks. And so, a brochure was born.",
             "Wild berries are among the mountain's quieter signatures: flashes of red, purple, and blue tucked beneath old-growth forests and scattered across sunny meadows. You can look at Mount Rainier. You can smell it. Turns out you can taste it, too.",
             "Come autumn, huckleberry leaves help set Paradise's meadows ablaze with brilliant reds and oranges. They're pulling double duty: feeding visitors in summer and decorating Paradise in fall.",
@@ -113,8 +107,7 @@
                 "url": "/assets/pdfs/wild-berry-guide.pdf"
               }
             },
-            "This was entirely my project, with contributions from others, mainly photos from fellow rangers, who willingly took part in these brochures. This guide has been verified by subject matter experts, including biologists, tribal liaisons and more.",
-            "All of my work here, photos included, is in the public domain because I made it as a federal employee."
+            "Designed and produced by me, with photo contributions from fellow rangers. Reviewed by subject matter experts, including biologists and tribal liaisons. My work, photos included, is in the public domain as a product of federal employment."
           ],
           "pill": "New"
         },
@@ -134,12 +127,6 @@
             {
               "wide": "/assets/images/npsb--lichen--tree-coral.webp"
             },
-            {
-              "pull": [
-                "Let the forest keep",
-                "its furnishings."
-              ]
-            },
             "For the record, lichens have rather more going for them than their decorative potential. They're not moss or plants, but partnerships between fungi and photosynthetic organisms, usually algae or cyanobacteria. They come in an astonishing range of shapes, colors, and textures, and play important roles in the ecosystems where they grow.",
             "I wanted visitors to recognize lichens for what they are, rather than mistake them for moss, salad, or something to put in a wreath. A field guide, certainly, but also a case for letting the forest keep its furnishings. As for me, there's still a lot to learn about a forest as dense as the ones at Mount Rainier National Park.",
             {
@@ -157,8 +144,7 @@
                 "url": "/assets/pdfs/lichen-guide.pdf"
               }
             },
-            "This was entirely my project, with contributions from others, mainly photos from fellow rangers, who willingly took part in these brochures. This guide is still being verified by subject matter experts, including biologists, tribal liaisons and more, so treat it as a draft for now.",
-            "All of my work here, photos included, is in the public domain because I made it as a federal employee."
+            "Designed and produced by me, with photo contributions from fellow rangers. Draft pending review by subject matter experts, including biologists and tribal liaisons. My work, photos included, is in the public domain as a product of federal employment."
           ],
           "pill": "Under development"
         },
@@ -189,12 +175,6 @@
                 "/assets/images/npsb--mushroom--hand-lens.webp"
               ],
               "cols": 2
-            },
-            {
-              "pull": [
-                "Before the soup,",
-                "and after the soup."
-              ]
             },
             "As it turns out, I have some excellent friends (shout out to Sandra and Carly). They know their mushrooms, what to look for, what to leave alone, and, crucially, what to do with the ones worth bringing home. Hungarian mushroom soup was one of the discoveries. My life is organized into two categories: before the soup, and after the soup.",
             "I'm shocked I've been hiking past expensive specialty food this whole time. Some of the best mushrooms at the grocery store go for $30 a pound. Thirty dollars! And here I was, walking past them in the forest.",
@@ -227,8 +207,7 @@
                 "url": "/assets/pdfs/mushroom-fungi-guide.pdf"
               }
             },
-            "This was entirely my project, with contributions from others, mainly photos from fellow rangers, who willingly took part in these brochures. This guide is still being verified by subject matter experts, including biologists, tribal liaisons and more, so treat it as a draft for now. Please don't use it to decide what to eat.",
-            "All of my work here, photos included, is in the public domain because I made it as a federal employee."
+            "Designed and produced by me, with photo contributions from fellow rangers. Draft pending review by subject matter experts, including biologists and tribal liaisons. Not for use in deciding what to eat. My work, photos included, is in the public domain as a product of federal employment."
           ],
           "pill": "Under development"
         }
@@ -3074,7 +3053,7 @@
           "date": "Unreleased",
           "caption": "BREAKING: The Sun has begun extending its daylight services, effective immediately. \n\nRecent reductions in sunshine may have caused some inconvenience. This was due to Earth's 23.5° axial tilt, which is not expected to be corrected at this time. The Sun is currently operating at a reduced altitude of about 20° at noon. December 21 marked the longest night of the year and the lowest point of the reduction.\nPatience is appreciated as the Sun ramps up to full capacity. Estimated completion is late June. No further action is required.\n\nDespite the footage, marmots are hibernating throughout the holidays. What will you do with the gift of light as days grow longer?\n\nMerry Christmas from our slightly brighter corner of the Earth!",
           "credit": "NPS Video / Filo Merid. NPS and NASA/JPL Eyes on the Solar System Footage.",
-          "img": "/assets/images/ig/winter-solstice.webp",
+          "img": "/assets/images/ig/winter-solstice-cover.webp",
           "video": "/assets/images/ig/winter-solstice.mp4",
           "poster": "/assets/images/ig/winter-solstice-poster.webp",
           "made": "Videography, Premiere Pro",
@@ -3133,7 +3112,7 @@
         {
           "url": "",
           "title": "Peak Peeping",
-          "date": "Dec 3, 2026",
+          "date": "Unreleased",
           "format": "Video",
           "caption": "One last look at fall. Vine maple, cottonwood and salal leaves, green to brown.",
           "credit": "Video / Filo Merid.",

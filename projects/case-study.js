@@ -371,7 +371,7 @@ const __RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ══ COLLINS flipbook — scroll-driven ══ */
 (() => {
-  document.querySelectorAll('.cs-flipbook-wrap').forEach(wrap => {
+  const init = wrap => {
     const scroller = wrap.querySelector('.cs-flipbook-scroller');
     const slides   = [...wrap.querySelectorAll('.cs-flipbook-slide')];
     const cards    = [...wrap.querySelectorAll('.cs-flipbook-card')];
@@ -455,7 +455,9 @@ const __RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     measure();
     render();
-  });
+  };
+  window.csFlipbook = init;
+  document.querySelectorAll('.cs-flipbook-wrap').forEach(init);
 })();
 
 /* ══ Cycling logo on project pages ══ */
@@ -930,12 +932,23 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
     const c = e.target.closest('.ig-card'); if (!c) return;
     const btn = c.querySelector('.ig-card__more');
     if (!e.target.closest('.ig-card__more')) { btn.click(); return; }
+    openPost(c);
+  });
+  read.addEventListener('click', e => {
+    if (!e.target.closest('.ig-next')) return;
+    const cards = [...wall.querySelectorAll('.ig-card')];
+    openPost(cards[(cards.indexOf(current) + 1) % cards.length]);
+    read.setAttribute('tabindex', '-1'); read.focus({ preventScroll: true });
+  });
+  let current;
+  function openPost(c) {
+    current = c;
     const img = c.querySelector('.ig-card__media img');
     sheet.querySelector('.cs-sheet__title').textContent = c.querySelector('.ig-card__title').textContent;
     const rows = [['Posted', c.dataset.date], ['Format', c.dataset.format], ['Made with', c.dataset.made], ['Audio', c.dataset.audio], ['Credit', c.dataset.credit]].filter(r => r[1]);
     const stack = (c.dataset.images || '').split(' ').filter(Boolean);
     const media = stack.length > 1
-      ? `<div class="ig-stack" tabindex="0" aria-label="${stack.length} images"><div class="ig-stack__stage">${stack.map((s, i) => `<img class="ig-stack__card" src="${esc(s)}" alt="" draggable="false"${i ? ' loading="lazy"' : ''}>`).join('')}</div><div class="ig-stack__nav"><button type="button" class="cs-pill ig-stack__btn" data-d="-1" aria-label="Previous image"><span aria-hidden="true">←</span></button><span class="ig-stack__count">1 / ${stack.length}</span><button type="button" class="cs-pill ig-stack__btn" data-d="1" aria-label="Next image"><span aria-hidden="true">→</span></button></div></div>`
+      ? `<div class="ig-flip cs-more cs-more--inspo" tabindex="0" aria-label="${stack.length} images, swipe to browse"><div class="cs-flipbook-wrap"><div class="cs-flipbook-stage"><div class="cs-flipbook-stack">${stack.map((s, i) => `<div class="cs-flipbook-card"><img src="${esc(s)}" alt="" draggable="false"${i > 1 ? ' loading="lazy"' : ''}></div>`).join('')}</div></div><div class="cs-flipbook-scroller">${stack.map((s, i) => `<span class="cs-flipbook-slide" role="img" aria-label="Image ${i + 1} of ${stack.length}"></span>`).join('')}</div></div></div>`
       : c.dataset.video
       ? `<video class="ig-read__img" src="${esc(c.dataset.video)}" poster="${esc(c.dataset.poster || img.getAttribute('src'))}" controls controlslist="nodownload" disablepictureinpicture playsinline preload="metadata"></video>`
       : c.dataset.full
@@ -945,11 +958,11 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
       + c.querySelector('.ig-card__full').innerHTML.replace('<p>', '<p class="first">')
       + (c.dataset.url ? `<a class="cs-pill ig-read__link" href="${esc(c.dataset.url)}" target="_blank" rel="noopener">View on Instagram <span aria-hidden="true">↗</span></a>` : '')
       + (c.querySelector('.ig-card__comments') ? `<section class="ig-quotes"><h3 class="ig-quotes__title">From the comments</h3>${c.querySelector('.ig-card__comments').innerHTML}</section>` : '')
-      + `<hr><dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}${c.dataset.repostUrl ? `<dt>Reposted by</dt><dd><a class="ig-read__repost" href="${esc(c.dataset.repostUrl)}" target="_blank" rel="noopener">${esc(c.dataset.repostBy)} ↗</a></dd>` : ''}</dl></div>`;
+      + `<hr><dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}${c.dataset.repostUrl ? `<dt>Reposted by</dt><dd><a class="ig-read__repost" href="${esc(c.dataset.repostUrl)}" target="_blank" rel="noopener">${esc(c.dataset.repostBy)} ↗</a></dd>` : ''}</dl><button type="button" class="cs-pill ig-next">Next post <span aria-hidden="true">→</span></button></div>`;
     sheet.querySelector('.cs-sheet__scroll').scrollTop = 0;
-    const st = read.querySelector('.ig-stack'); if (st) initStack(st);
     pin();
-  });
+    const flip = read.querySelector('.ig-flip'); if (flip) initFlip(flip);
+  }
 
   /* Lock the media where it opens: it stays put while the text scrolls past */
   const scroller = sheet.querySelector('.cs-sheet__scroll');
@@ -975,41 +988,17 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
   }
   window.addEventListener('resize', () => { if (sheet.open) pin(); });
 
-  /* Carousel posts: the slides sit in a pile like the related-projects stack; arrows, tap, swipe or arrow keys move through it */
-  function initStack(st) {
-    const cards = [...st.querySelectorAll('.ig-stack__card')], count = st.querySelector('.ig-stack__count');
-    let cur = 0;
-    const show = n => {
-      cur = (n + cards.length) % cards.length;
-      cards.forEach((card, i) => {
-        const d = i - cur, abs = Math.abs(d), dir = d < 0 ? -1 : 1, k = Math.min(abs, 1);
-        card.style.setProperty('--tx', `${dir * k * 14}%`);
-        card.style.setProperty('--tz', `${-Math.min(abs, 4) * 120}px`);
-        card.style.setProperty('--ry', `${-dir * k * 18}deg`);
-        card.style.setProperty('--op', String(Math.max(0, Math.min(1, 2 - abs))));
-        card.style.zIndex = String(100 - abs);
-        card.classList.toggle('is-active', !d);
-      });
-      count.textContent = `${cur + 1} / ${cards.length}`;
-    };
-    st.querySelectorAll('.ig-stack__btn').forEach(b => b.addEventListener('click', () => show(cur + +b.dataset.d)));
-    st.querySelector('.ig-stack__stage').addEventListener('click', e => {
-      const r = e.currentTarget.getBoundingClientRect();
-      show(cur + (e.clientX < r.left + r.width / 3 ? -1 : 1));
+  /* Carousel posts use the related-work flipbook: swipe, drag or arrow keys */
+  function initFlip(flip) {
+    const wrap = flip.querySelector('.cs-flipbook-wrap'), sc = flip.querySelector('.cs-flipbook-scroller');
+    // wait until the sheet has laid out, so the cards can be measured
+    requestAnimationFrame(() => window.csFlipbook(wrap));
+    flip.addEventListener('keydown', e => {
+      const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!d) return;
+      e.preventDefault();
+      sc.scrollBy({ left: d * sc.querySelector('.cs-flipbook-slide').offsetWidth, behavior: 'smooth' });
     });
-    st.addEventListener('keydown', e => {
-      if (e.key === 'ArrowRight') { e.preventDefault(); show(cur + 1); }
-      if (e.key === 'ArrowLeft') { e.preventDefault(); show(cur - 1); }
-    });
-    let sx = null;
-    st.addEventListener('touchstart', e => { sx = e.touches[0].clientX; }, { passive: true });
-    st.addEventListener('touchend', e => {
-      if (sx == null) return;
-      const dx = e.changedTouches[0].clientX - sx; sx = null;
-      if (Math.abs(dx) > 40) { show(cur + (dx < 0 ? 1 : -1)); st._swiped = Date.now(); }
-    });
-    st.querySelector('.ig-stack__stage').addEventListener('click', e => { if (Date.now() - (st._swiped || 0) < 400) e.stopImmediatePropagation(); }, true);
-    show(0);
   }
   // stop the video when the sheet closes
   new MutationObserver(() => { if (!sheet.open) sheet.querySelectorAll('video').forEach(v => v.pause()); }).observe(sheet, { attributes: true, attributeFilter: ['open'] });
