@@ -4,39 +4,7 @@
       "title": "NPS Brochures",
       "teaser": "Field guides to the mountain's smaller celebrities.",
       "lede": "Mount Rainier is full of things worth stopping for. Flowers, berries, lichens, mushrooms, and the occasional questionable snack. These field guides help visitors get to know what's growing around them, what's safe to eat, and what's better left to the birds, bears, and better-informed fungi enthusiasts.",
-      "story": [
-        {
-          "h": "Wild Berry Guide"
-        },
-        "Nobody asked me to make this one. It started with a walk around the park with my team. I'd spent enough time in cities to assume berries came in plastic clamshells, neatly stacked in a refrigerated aisle. Imagine my surprise when I discovered they also grew on bushes. And were free.",
-        "Huckleberries were my gateway berry. Soon, breaks became impromptu tasting sessions. We'd wander from bush to bush, debating sweetness, acidity, flavor, and texture. Some berries were better than others. Standards were established. Opinions were formed. Work was occasionally forgotten.",
-        "I eventually found a respectable justification for all this: botanical reconnaissance. With snacks. And so, a brochure was born.",
-        "Wild berries are among the mountain's quieter signatures: flashes of red, purple, and blue tucked beneath old-growth forests and scattered across sunny meadows. You can look at Mount Rainier. You can smell it. Turns out you can taste it, too.",
-        "Come autumn, huckleberry leaves help set Paradise's meadows ablaze with brilliant reds and oranges. They're pulling double duty: feeding visitors in summer and decorating Paradise in fall.",
-        "But those meadows have a much longer story. For generations, the Nisqually and other Indigenous peoples used cultural burning to maintain open meadows and encourage huckleberries and other important plants. I also wanted the brochure to recognize the Nisqually Indian Tribe's enduring relationship with these landscapes and its berry-harvesting traditions, which reach back millennia.",
-        "In the end, I wanted to make something for someone like me: curious about what was growing along the trail, but not necessarily equipped to identify it. The brochure helps visitors tell the difference between a worthy snack and a very bad idea.",
-        {
-          "download": {
-            "label": "Download the Wild Berry Guide (PDF)",
-            "url": "/assets/pdfs/wild-berry-guide.pdf"
-          }
-        },
-        {
-          "strip": [
-            "/assets/images/npsb--guide-front.webp",
-            "/assets/images/npsb--guide-back.webp",
-            "/assets/images/npsb--paradise-meadows.webp",
-            "/assets/images/npsb--black-bear-mountain-ash.webp",
-            "/assets/images/npsb--mountain-ash-fall.webp",
-            "/assets/images/npsb--mountain-ash-cluster.webp",
-            "/assets/images/npsb--red-elderberry.webp",
-            "/assets/images/npsb--oregon-grape.webp",
-            "/assets/images/npsb--blue-berries.webp",
-            "/assets/images/npsb--red-berries.webp",
-            "/assets/images/npsb--huckleberries.webp"
-          ]
-        }
-      ],
+      "story": [],
       "meta": {
         "Client": "Mount Rainier National Park",
         "Year": "2026",
@@ -54,7 +22,7 @@
       "related": [],
       "impact": [],
       "alts": {
-        "/assets/images/npsb--guide-on-moss.webp": "NPS Brochures: The Wild Berry Guide, unfolded on moss",
+        "/assets/images/npsb--guide-on-moss.webp": "NPS Brochures: Wild Berry Guide",
         "/assets/images/npsb--paradise-meadows.webp": "NPS Brochures: Paradise meadows ablaze in fall colors, courtesy of huckleberries. NPS / Filo Merid",
         "/assets/images/npsb--black-bear-mountain-ash.webp": "NPS Brochures: Black bear at the mountain ash buffet. NPS / Filo Merid",
         "/assets/images/npsb--mountain-ash-fall.webp": "NPS Brochures: Mountain ash in full fall color. NPS / Filo Merid",
@@ -66,7 +34,44 @@
         "/assets/images/npsb--huckleberries.webp": "NPS Brochures: Berries on the branch. NPS / Filo Merid",
         "/assets/images/npsb--guide-front.webp": "NPS Brochures: Wild Berry Guide, front",
         "/assets/images/npsb--guide-back.webp": "NPS Brochures: Wild Berry Guide, back"
-      }
+      },
+      "guides": [
+        {
+          "key": "wild-berry",
+          "name": "Wild Berry Guide",
+          "image": "/assets/images/npsb--guide-on-moss.webp",
+          "story": [
+            "Nobody asked me to make this one. It started with a walk around the park with my team. I'd spent enough time in cities to assume berries came in plastic clamshells, neatly stacked in a refrigerated aisle. Imagine my surprise when I discovered they also grew on bushes. And were free.",
+            "Huckleberries were my gateway berry. Soon, breaks became impromptu tasting sessions. We'd wander from bush to bush, debating sweetness, acidity, flavor, and texture. Some berries were better than others. Standards were established. Opinions were formed. Work was occasionally forgotten.",
+            "I eventually found a respectable justification for all this: botanical reconnaissance. With snacks. And so, a brochure was born.",
+            "Wild berries are among the mountain's quieter signatures: flashes of red, purple, and blue tucked beneath old-growth forests and scattered across sunny meadows. You can look at Mount Rainier. You can smell it. Turns out you can taste it, too.",
+            "Come autumn, huckleberry leaves help set Paradise's meadows ablaze with brilliant reds and oranges. They're pulling double duty: feeding visitors in summer and decorating Paradise in fall.",
+            "But those meadows have a much longer story. For generations, the Nisqually and other Indigenous peoples used cultural burning to maintain open meadows and encourage huckleberries and other important plants. I also wanted the brochure to recognize the Nisqually Indian Tribe's enduring relationship with these landscapes and its berry-harvesting traditions, which reach back millennia.",
+            "In the end, I wanted to make something for someone like me: curious about what was growing along the trail, but not necessarily equipped to identify it. The brochure helps visitors tell the difference between a worthy snack and a very bad idea.",
+            {
+              "download": {
+                "label": "Download the Wild Berry Guide (PDF)",
+                "url": "/assets/pdfs/wild-berry-guide.pdf"
+              }
+            },
+            {
+              "strip": [
+                "/assets/images/npsb--guide-front.webp",
+                "/assets/images/npsb--guide-back.webp",
+                "/assets/images/npsb--paradise-meadows.webp",
+                "/assets/images/npsb--black-bear-mountain-ash.webp",
+                "/assets/images/npsb--mountain-ash-fall.webp",
+                "/assets/images/npsb--mountain-ash-cluster.webp",
+                "/assets/images/npsb--red-elderberry.webp",
+                "/assets/images/npsb--oregon-grape.webp",
+                "/assets/images/npsb--blue-berries.webp",
+                "/assets/images/npsb--red-berries.webp",
+                "/assets/images/npsb--huckleberries.webp"
+              ]
+            }
+          ]
+        }
+      ]
     },
     "bird-radio": {
       "title": "Birds of a Frequency",

@@ -130,6 +130,20 @@ ${tiles}
     </section>`;
 }
 
+// One card per brochure (content.json "guides"): tap the picture or the button for that guide's own story
+function renderGuides(guides) {
+  const cards = guides.map((g, n) =>
+    `      <figure class="cs-guides__card">
+        <button class="cs-guides__img" type="button" data-open="${esc(g.key)}" aria-label="${esc(g.name)}: read the full story" style="background-color:${ph(g.image)}">${media(g.image, g.image, ` draggable="false"${n === 0 ? ` style="view-transition-name: p-${PAGE.slug}"` : ""}`, altFor(g.image, n), "(max-width: 680px) 82vw, 360px")}</button>
+        <figcaption>${esc(g.name)}</figcaption>
+        <button class="cs-pill" type="button" data-open="${esc(g.key)}">Read the full story ${EXPAND}</button>
+      </figure>`).join("\n");
+  return `
+    <section class="cs-guides" aria-label="Brochures">
+${cards}
+    </section>`;
+}
+
 function renderCarousel(gallery) {
   if (!gallery?.length) return "";
   const lead = (PAGE.carousel && PAGE.carousel.length ? PAGE.carousel : gallery).slice(0, 3);
@@ -148,12 +162,12 @@ function renderCarousel(gallery) {
   return `
     <section class="cs-carousel"${PAGE.scrollshots ? " data-shots" : ""} aria-label="Project images">
 ${slides}
-${PAGE.slug === "nps-brochures" && PAGE.gallery.length < 2 ? "" : `      <button class="cs-explore" type="button" data-open="gallery">
+      <button class="cs-explore" type="button" data-open="gallery">
         <span class="cs-explore__stack" aria-hidden="true">
 ${thumbHtml}
         </span>
         <span class="cs-explore__label"><span>Explore the gallery</span>${EXPAND}</span>
-      </button>`}
+      </button>
     </section>`;
 }
 
@@ -332,7 +346,7 @@ ${figs}
   </dialog>`;
 }
 
-function renderStorySheet(title, story, meta, inspo = []) {
+function renderStorySheet(title, story, meta, inspo = [], key = "story") {
   if (!story?.length) return "";
   let firstDone = false, inspoUsed = false;
   const inspoHtml = inspo.length ? `\n        <h3 class="cs-read__h">Inspiration</h3>\n${renderRelated(inspo, { linked: false, bare: true, cls: "cs-more--inspo" })}` : "";
@@ -376,7 +390,7 @@ function renderStorySheet(title, story, meta, inspo = []) {
     : "";
   const hr = credits ? `\n      <hr>\n      <dl>\n${credits}\n      </dl>` : "";
   return `
-  <dialog class="cs-sheet" data-key="story" aria-label="${esc(title)}: the full story">
+  <dialog class="cs-sheet${key === "story" ? "" : " cs-sheet--guide"}" data-key="${esc(key)}" aria-label="${esc(title)}: the full story">
     <button class="cs-sheet__close" type="button" aria-label="Close">${CLOSE}</button>
     <div class="cs-sheet__head">
       <span class="cs-sheet__grab" aria-hidden="true"></span>
@@ -565,15 +579,15 @@ function buildPage(slug, project) {
 ${renderStory(fillText, hasStory, project.visit, project.downloads)}
     </section>${fillText ? `\n      <div class="cs-hero-spacer" aria-hidden="true"></div>` : ""}
     </div>
-${project.grid ? renderGrid(gallery) : renderCarousel(gallery)}
+${project.guides ? renderGuides(project.guides) : project.grid ? renderGrid(gallery) : renderCarousel(gallery)}
 ${renderEmbed(project.embed)}
 ${renderStats(stats)}
 ${project.instagram_cards?.length ? renderInstagramCards(project.instagram_cards) : hasIG ? renderInstagramFeed(instagram_posts) : ""}
 ${renderImpact(impact, testimonials)}
 ${renderRelated(relatedByTags(slug, related))}
   </main>
-${project.grid ? "" : renderGallerySheet(title, gallery)}
-${renderStorySheet(title, story, meta, (project.inspiration || []).map(n => ({ title: n.title, eyebrow: n.source, image: n.image })))}
+${project.grid || project.guides ? "" : renderGallerySheet(title, gallery)}
+${renderStorySheet(title, story, meta, (project.inspiration || []).map(n => ({ title: n.title, eyebrow: n.source, image: n.image })))}${(project.guides || []).map(g => renderStorySheet(g.name, g.story, meta, [], g.key)).join("")}
   <script src="../case-study.js"></script>
 </body>
 </html>

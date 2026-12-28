@@ -53,7 +53,7 @@
       <section class="cs-story">
         <h1 class="cs-story__text">Mount Rainier is full of things worth stopping for. Flowers, berries, lichens, mushrooms, and the occasional questionable snack. These field guides help visitors get to know what's growing around them, what's safe to eat, and what's better left to the birds, bears, and better-informed fungi enthusiasts.</h1>
         <div class="cs-pills">
-        <button class="cs-pill" type="button" data-open="story">Read the full story <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 1h5v5M6 13H1V8"/></svg></button>
+
         <a class="cs-pill" href="/assets/pdfs/wild-berry-guide.pdf" download>Download the Wild Berry Guide (PDF) <span aria-hidden="true">↓</span></a>
         </div>
       </section>
@@ -61,9 +61,12 @@
       <div class="cs-hero-spacer" aria-hidden="true"></div>
     </div>
 
-    <section class="cs-carousel" aria-label="Project images">
-      <button class="cs-carousel__item" type="button" data-open="gallery" aria-label="Open gallery" style="background-color:#76784c"><img src="/assets/images/npsb--guide-on-moss.webp" alt="NPS Brochures: The Wild Berry Guide, unfolded on moss" class="fade-img" onload="this.classList.add('is-loaded')" onerror="this.classList.add('is-loaded')" width="1500" height="2000" srcset="/assets/images/npsb--guide-on-moss-800.webp 800w, /assets/images/npsb--guide-on-moss-1400.webp 1400w, /assets/images/npsb--guide-on-moss.webp 1500w" sizes="(max-width: 680px) 85vw, 480px" loading="eager" draggable="false" style="view-transition-name: p-nps-brochures"><span class="img-label" aria-hidden="true"><span class="img-label__title">The Wild Berry Guide, unfolded on moss</span></span></button>
-
+    <section class="cs-guides" aria-label="Brochures">
+      <figure class="cs-guides__card">
+        <button class="cs-guides__img" type="button" data-open="wild-berry" aria-label="Wild Berry Guide: read the full story" style="background-color:#76784c"><img src="/assets/images/npsb--guide-on-moss.webp" alt="NPS Brochures: Wild Berry Guide" class="fade-img" onload="this.classList.add('is-loaded')" onerror="this.classList.add('is-loaded')" width="1500" height="2000" srcset="/assets/images/npsb--guide-on-moss-800.webp 800w, /assets/images/npsb--guide-on-moss-1400.webp 1400w, /assets/images/npsb--guide-on-moss.webp 1500w" sizes="(max-width: 680px) 82vw, 360px" draggable="false" style="view-transition-name: p-nps-brochures"></button>
+        <figcaption>Wild Berry Guide</figcaption>
+        <button class="cs-pill" type="button" data-open="wild-berry">Read the full story <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 1h5v5M6 13H1V8"/></svg></button>
+      </figure>
     </section>
 
     <section class="cs-more">
@@ -112,30 +115,11 @@
     </section>
   </main>
 
-  <dialog class="cs-sheet" data-key="gallery" aria-label="NPS Brochures gallery">
+  <dialog class="cs-sheet cs-sheet--guide" data-key="wild-berry" aria-label="Wild Berry Guide: the full story">
     <button class="cs-sheet__close" type="button" aria-label="Close"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14"/></svg></button>
     <div class="cs-sheet__head">
       <span class="cs-sheet__grab" aria-hidden="true"></span>
-      <h2 class="cs-sheet__title">NPS Brochures</h2>
-    </div>
-    <div class="cs-zoom" hidden role="dialog" aria-label="Image viewer">
-      <p class="cs-zoom__count" aria-live="polite"><span class="cs-zoom__count-n">1</span> / 1</p>
-      <img class="cs-zoom__img" alt="" draggable="false">
-      <a class="cs-zoom__pdf" href="#" target="_blank" rel="noopener" hidden>View the full poster (PDF) <span aria-hidden="true">↗</span></a>
-      <button class="cs-sheet__close cs-zoom__close" type="button" aria-label="Close image"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14"/></svg></button>
-    </div>
-    <div class="cs-sheet__scroll">
-      <div class="cs-gallery">
-        <figure class="full" style="background-color:#76784c"><img src="/assets/images/npsb--guide-on-moss.webp" alt="NPS Brochures: The Wild Berry Guide, unfolded on moss" class="fade-img" onload="this.classList.add('is-loaded')" onerror="this.classList.add('is-loaded')" width="1500" height="2000" srcset="/assets/images/npsb--guide-on-moss-800.webp 800w, /assets/images/npsb--guide-on-moss-1400.webp 1400w, /assets/images/npsb--guide-on-moss.webp 1500w" sizes="(max-width: 680px) 100vw, 960px" loading="lazy"><figcaption class="img-label"><span class="img-label__title">The Wild Berry Guide, unfolded on moss</span></figcaption></figure>
-      </div>
-    </div>
-  </dialog>
-
-  <dialog class="cs-sheet" data-key="story" aria-label="NPS Brochures: the full story">
-    <button class="cs-sheet__close" type="button" aria-label="Close"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14"/></svg></button>
-    <div class="cs-sheet__head">
-      <span class="cs-sheet__grab" aria-hidden="true"></span>
-      <h2 class="cs-sheet__title">NPS Brochures</h2>
+      <h2 class="cs-sheet__title">Wild Berry Guide</h2>
     </div>
     <div class="cs-zoom" hidden role="dialog" aria-label="Image viewer">
       <p class="cs-zoom__count" aria-live="polite"><span class="cs-zoom__count-n">1</span> / 11</p>
@@ -144,7 +128,6 @@
     </div>
     <div class="cs-sheet__scroll">
       <article class="cs-read">
-        <h3 class="cs-read__h">Wild Berry Guide</h3>
         <p class="first">Nobody asked me to make this one. It started with a walk around the park with my team. I'd spent enough time in cities to assume berries came in plastic clamshells, neatly stacked in a refrigerated aisle. Imagine my surprise when I discovered they also grew on bushes. And were free.</p>
         <p>Huckleberries were my gateway berry. Soon, breaks became impromptu tasting sessions. We'd wander from bush to bush, debating sweetness, acidity, flavor, and texture. Some berries were better than others. Standards were established. Opinions were formed. Work was occasionally forgotten.</p>
         <p>I eventually found a respectable justification for all this: botanical reconnaissance. With snacks. And so, a brochure was born.</p>

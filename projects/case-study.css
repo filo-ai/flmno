@@ -3333,4 +3333,11 @@ html:root:root .cs-read .cs-read__strip figure.cs-read__fig img { width: 100%; h
 html:root:root .cs-read .cs-read__strip figure.is-page figcaption { display: none !important; }
 @media (max-width: 680px) { html:root:root .cs-read .cs-read__strip { --h: 340px; } }
 /* NPS Brochures: story body (after the opening paragraph) in Apercu */
-html:root:root:root:root:root:root .cs-sheet[aria-label^="NPS Brochures"] .cs-read p:not(.first):not(.cs-read__lines):not(.cs-read__pull) { font-family: "Apercu", Helvetica, Arial, sans-serif !important; font-weight: 400 !important; letter-spacing: 0 !important; }
+html:root:root:root:root:root:root .cs-sheet.cs-sheet--guide .cs-read p:not(.first):not(.cs-read__lines):not(.cs-read__pull) { font-family: "Apercu", Helvetica, Arial, sans-serif !important; font-weight: 400 !important; letter-spacing: 0 !important; }
+
+/* Brochure cards: one per guide, each opening its own story */
+.cs-guides { display: flex; flex-wrap: wrap; gap: 48px 24px; padding: 0 max(20px, calc((100% - 960px) / 2)); margin: 40px 0 80px; }
+.cs-guides__card { margin: 0; width: min(360px, 100%); display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+.cs-guides__img { display: block; width: 100%; aspect-ratio: 3 / 4; padding: 0; border: 0; border-radius: 16px; overflow: hidden; cursor: pointer; }
+.cs-guides__img img { display: block; width: 100%; height: 100%; object-fit: cover; }
+html:root .cs-guides figcaption { font-family: "Apercu Light", "Apercu", sans-serif; font-size: 14px; text-transform: uppercase; letter-spacing: 0.08em; color: rgba(247, 247, 242, 0.7); }
