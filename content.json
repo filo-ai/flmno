@@ -33,7 +33,13 @@
       "gallery": [
         "/assets/images/npsb--paradise-meadows.webp",
         "/assets/images/npsb--black-bear-mountain-ash.webp",
+        "/assets/images/npsb--mountain-ash-fall.webp",
+        "/assets/images/npsb--mountain-ash-cluster.webp",
+        "/assets/images/npsb--red-elderberry.webp",
         "/assets/images/npsb--oregon-grape.webp",
+        "/assets/images/npsb--blue-berries.webp",
+        "/assets/images/npsb--red-berries.webp",
+        "/assets/images/npsb--mountain-ash-branches.webp",
         "/assets/images/npsb--sitka-mountain-ash.webp",
         "/assets/images/npsb--huckleberries.webp"
       ],
@@ -44,7 +50,13 @@
         "/assets/images/npsb--black-bear-mountain-ash.webp": "NPS Brochures: A black bear at the mountain ash buffet, Paradise. NPS / Filo Merid",
         "/assets/images/npsb--oregon-grape.webp": "NPS Brochures: Oregon grape. NPS / Filo Merid",
         "/assets/images/npsb--sitka-mountain-ash.webp": "NPS Brochures: Sitka mountain ash on the Spray Park Trail. NPS / A. Wotton",
-        "/assets/images/npsb--huckleberries.webp": "NPS Brochures: Berries on the branch"
+        "/assets/images/npsb--huckleberries.webp": "NPS Brochures: Berries on the branch",
+        "/assets/images/npsb--mountain-ash-fall.webp": "NPS Brochures: Mountain ash in full fall color",
+        "/assets/images/npsb--mountain-ash-cluster.webp": "NPS Brochures: Mountain ash berries, up close",
+        "/assets/images/npsb--red-elderberry.webp": "NPS Brochures: Red elderberry, Carbon Glacier Trail",
+        "/assets/images/npsb--blue-berries.webp": "NPS Brochures: Deep blue berries on the forest floor",
+        "/assets/images/npsb--red-berries.webp": "NPS Brochures: Red berries in dappled light",
+        "/assets/images/npsb--mountain-ash-branches.webp": "NPS Brochures: Mountain ash, turning"
       }
     },
     "bird-radio": {
