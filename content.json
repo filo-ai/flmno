@@ -3,7 +3,7 @@
     "nps-brochures": {
       "title": "NPS Brochures",
       "teaser": "Field guides to the mountain's smaller celebrities.",
-      "lede": "There's a whole lot happening beneath the mountain's shadow. Wildflowers emerge in the meadows, berries ripen beneath the trees, mushrooms appear after a rain, and lichens quietly make themselves at home on rocks and bark. Much of it is easy to walk right past.\n\nI created this series of field guides to explore some of the park's overlooked corners. Each combines species identification with a closer look at the natural history and ecological significance of these organisms. They're not meant to tell the whole story, but to offer a starting point: a few clues, a little context, and an invitation to explore beyond what's immediately visible.\n\nThere's a lot more to the mountain than what's on the skyline.",
+      "lede": "There's a whole lot happening in the mountain's shadow. Berries ripen beneath the trees, mushrooms appear after a rain, and lichens make themselves at home on rocks and bark. Much of it is easy to walk right past.\n\nI created these field guides to explore some of the park's overlooked corners. Each pairs species identification with natural history and ecology: a few clues, a little context, and an invitation to look closer.",
       "story": [],
       "meta": {
         "Client": "Mount Rainier National Park",
@@ -101,13 +101,14 @@
                 "/assets/images/npsb--guide-back.webp"
               ]
             },
+            "Designed and produced by me, with photo contributions from fellow rangers. Reviewed by subject matter experts, including biologists and tribal liaisons. My work, photos included, is in the public domain as a product of federal employment.",
             {
               "download": {
-                "label": "Download the Wild Berry Guide (PDF)",
+                "label": "Download Guide",
                 "url": "/assets/pdfs/wild-berry-guide.pdf"
-              }
-            },
-            "Designed and produced by me, with photo contributions from fellow rangers. Reviewed by subject matter experts, including biologists and tribal liaisons. My work, photos included, is in the public domain as a product of federal employment."
+              },
+              "next": "lichen"
+            }
           ],
           "pill": "New"
         },
@@ -138,15 +139,16 @@
                 "/assets/images/npsb--lichen--guide-back.webp"
               ]
             },
+            "Designed and produced by me, with photo contributions from fellow rangers. Draft pending review by subject matter experts, including biologists and tribal liaisons. My work, photos included, is in the public domain as a product of federal employment.",
             {
               "download": {
-                "label": "Download the Lichen Guide (draft PDF)",
+                "label": "Download Guide",
                 "url": "/assets/pdfs/lichen-guide.pdf"
-              }
-            },
-            "Designed and produced by me, with photo contributions from fellow rangers. Draft pending review by subject matter experts, including biologists and tribal liaisons. My work, photos included, is in the public domain as a product of federal employment."
+              },
+              "next": "mushroom"
+            }
           ],
-          "pill": "Under development"
+          "pill": "Coming soon"
         },
         {
           "key": "mushroom",
@@ -201,15 +203,16 @@
                 "/assets/images/npsb--mushroom--guide-back.webp"
               ]
             },
+            "Designed and produced by me, with photo contributions from fellow rangers. Draft pending review by subject matter experts, including biologists and tribal liaisons. Not for use in deciding what to eat. My work, photos included, is in the public domain as a product of federal employment.",
             {
               "download": {
-                "label": "Download the Mushroom & Fungi Guide (draft PDF)",
+                "label": "Download Guide",
                 "url": "/assets/pdfs/mushroom-fungi-guide.pdf"
-              }
-            },
-            "Designed and produced by me, with photo contributions from fellow rangers. Draft pending review by subject matter experts, including biologists and tribal liaisons. Not for use in deciding what to eat. My work, photos included, is in the public domain as a product of federal employment."
+              },
+              "next": "wild-berry"
+            }
           ],
-          "pill": "Under development"
+          "pill": "Coming soon"
         }
       ]
     },

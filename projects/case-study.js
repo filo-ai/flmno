@@ -39,6 +39,19 @@ const __RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     el.addEventListener("click", () => open(el.dataset.open))
   );
 
+  /* "Next guide": swap straight from one brochure's story to the next */
+  document.querySelectorAll("[data-next]").forEach((el) =>
+    el.addEventListener("click", () => {
+      const from = el.closest(".cs-sheet");
+      from.classList.remove("is-open");
+      from.close();
+      const url = new URL(location.href);
+      url.searchParams.delete(from.dataset.key);
+      history.replaceState(null, "", url);
+      open(el.dataset.next);
+    })
+  );
+
   /* ── Gallery sheet: iOS-style drag — follows the finger, background lightens, flick or pull to dismiss ── */
   const IOS = "cubic-bezier(0.32, 0.72, 0, 1)";
   Object.values(sheets).filter((s) => s.querySelector(".cs-sheet__head")).forEach((sheet) => {
