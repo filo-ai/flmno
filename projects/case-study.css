@@ -3322,7 +3322,7 @@ html:root:root .cs-read.ig-read a.ig-read__repost { color: inherit; text-decorat
 
 /* Story sheet: one edge-to-edge row of brochure pages + photos (tap to enlarge) */
 html:root .cs-read__zoom { cursor: zoom-in; }
-html:root:root .cs-read .cs-read__strip { --h: 440px; --edge: max(20px, calc((var(--vw, 100vw) - 720px) / 2)); display: flex; gap: 12px; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: none;
+html:root:root .cs-read .cs-read__strip { --h: 440px; --edge: max(24px, calc((var(--vw, 100vw) - 720px) / 2)); display: flex; gap: 12px; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: none;
   width: var(--vw, 100vw); max-width: none; margin: 44px 0 52px; position: relative; left: 50%; translate: -50% 0; padding: 0 var(--edge); }
 html:root:root .cs-read .cs-read__strip::-webkit-scrollbar { display: none; }
 html:root:root .cs-read .cs-read__strip.is-dragging { cursor: grabbing; user-select: none; }
@@ -3336,7 +3336,7 @@ html:root:root .cs-read .cs-read__strip figure.is-page figcaption { display: non
 html:root:root:root:root:root:root .cs-sheet.cs-sheet--guide .cs-read p:not(.first):not(.cs-read__lines):not(.cs-read__pull) { font-family: "Apercu", Helvetica, Arial, sans-serif !important; font-weight: 400 !important; letter-spacing: 0 !important; }
 
 /* Brochure cards: one per guide, each opening its own story */
-.cs-guides { display: flex; flex-wrap: wrap; gap: 48px 24px; padding: 0 max(20px, calc((100% - 960px) / 2)); margin: 40px 0 80px; }
+.cs-guides { display: flex; flex-wrap: wrap; gap: 48px 24px; padding: 0 max(20px, 4vw, calc((100% - 960px) / 2)); margin: 40px 0 80px; }
 .cs-guides__card { margin: 0; width: min(360px, 100%); display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
 .cs-guides__img { display: block; width: 100%; aspect-ratio: 3 / 4; padding: 0; border: 0; border-radius: 16px; overflow: hidden; cursor: pointer; }
 .cs-guides__img img { display: block; width: 100%; height: 100%; object-fit: cover; }
