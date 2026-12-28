@@ -50,7 +50,7 @@
         "/assets/images/npsb--mushroom--young-fly-agaric.webp": "Fly agaric: A young fly agaric (Amanita muscaria) in the moss. NPS / Filo Merid",
         "/assets/images/npsb--mushroom--rangers.webp": "Rangers: Rangers checking their finds against a field guide. NPS Photo",
         "/assets/images/npsb--mushroom--hand-lens.webp": "Hand lens: Small orange and gray mushrooms among the roots, with a hand lens for a closer look. NPS Photo",
-        "/assets/images/npsb--mushroom--mockup-close.webp": "NPS Brochures: The Mushroom and Fungi Guide among forest plants"
+        "/assets/images/npsb--mushroom--mockup-clean.webp": "NPS Brochures: The Mushroom and Fungi Guide among forest plants"
       },
       "guides": [
         {
@@ -165,10 +165,10 @@
         {
           "key": "mushroom",
           "name": "Mushroom & Fungi Guide",
-          "image": "/assets/images/npsb--mushroom--mockup-close.webp",
+          "image": "/assets/images/npsb--mushroom--mockup-clean.webp",
           "story": [
             {
-              "hero": "/assets/images/npsb--mushroom--mockup-close.webp",
+              "hero": "/assets/images/npsb--mushroom--mockup-clean.webp",
               "pos": "30%"
             },
             "For a while, I took to calling the mushrooms around the park UFOs: Unidentified Fungal Objects. I even made an X-Files parody about it.",
