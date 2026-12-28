@@ -35,7 +35,14 @@
         "/assets/images/npsb--lichen--tree-coral.webp": "NPS Brochures: Tree coral lichen that fell in a windstorm. Look, then return it. NPS / K. Loving",
         "/assets/images/npsb--lichen--alpine.webp": "NPS Brochures: Three alpine lichens found in the park. NPS / Dave Kofranek",
         "/assets/images/npsb--mushroom--guide-front.webp": "NPS Brochures: Mushroom and Fungi Guide, front",
-        "/assets/images/npsb--mushroom--guide-back.webp": "NPS Brochures: Mushroom and Fungi Guide, back"
+        "/assets/images/npsb--mushroom--guide-back.webp": "NPS Brochures: Mushroom and Fungi Guide, back",
+        "/assets/images/npsb--mushroom--cover-amanita.webp": "NPS Brochures: Amanita, from the guide cover. NPS Photo",
+        "/assets/images/npsb--mushroom--bleeding-tooth.webp": "NPS Brochures: Bleeding tooth. NPS Photo",
+        "/assets/images/npsb--mushroom--lobster.webp": "NPS Brochures: Lobster mushroom. NPS Photo",
+        "/assets/images/npsb--mushroom--chicken-of-the-woods.webp": "NPS Brochures: Chicken of the woods. NPS Photo",
+        "/assets/images/npsb--mushroom--turkey-tail.webp": "NPS Brochures: Turkey tail. NPS Photo",
+        "/assets/images/npsb--mushroom--orange-jelly.webp": "NPS Brochures: Orange jelly. NPS Photo",
+        "/assets/images/npsb--mushroom--blister-rust.webp": "NPS Brochures: White pine blister rust on whitebark pine. NPS / B. Fallon"
       },
       "guides": [
         {
@@ -102,7 +109,14 @@
             {
               "strip": [
                 "/assets/images/npsb--mushroom--guide-front.webp",
-                "/assets/images/npsb--mushroom--guide-back.webp"
+                "/assets/images/npsb--mushroom--guide-back.webp",
+                "/assets/images/npsb--mushroom--cover-amanita.webp",
+                "/assets/images/npsb--mushroom--bleeding-tooth.webp",
+                "/assets/images/npsb--mushroom--lobster.webp",
+                "/assets/images/npsb--mushroom--chicken-of-the-woods.webp",
+                "/assets/images/npsb--mushroom--turkey-tail.webp",
+                "/assets/images/npsb--mushroom--orange-jelly.webp",
+                "/assets/images/npsb--mushroom--blister-rust.webp"
               ]
             }
           ]
