@@ -370,7 +370,7 @@ function renderStorySheet(title, story, meta, inspo = [], key = "story") {
     }
     if (it.strip) {
       const figs = it.strip.map((src) => `<figure class="cs-read__fig cs-read__zoom${/--guide-(front|back)\./.test(src) ? " is-page" : ""}" style="background-color:${ph(src)}">${media(src, src, ' loading="lazy" draggable="false"', altFor(src, -1), "360px")}<figcaption>${esc(descFor(src, -1))}</figcaption></figure>`).join("");
-      return `        <div class="cs-read__strip" tabindex="0" aria-label="Brochure and berry photos, scroll sideways">${figs}</div>`;
+      return `        <div class="cs-read__strip" tabindex="0" aria-label="Brochure pages and photos, scroll sideways">${figs}</div>`;
     }
     if (it.imgs) {
       const figs = it.imgs.map((src) => {

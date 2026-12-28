@@ -28,7 +28,9 @@
         "/assets/images/npsb--red-berries.webp": "NPS Brochures: Baneberry in dappled light. NPS / Filo Merid",
         "/assets/images/npsb--huckleberries.webp": "NPS Brochures: Berries on the branch. NPS / Filo Merid",
         "/assets/images/npsb--guide-front.webp": "NPS Brochures: Wild Berry Guide, front",
-        "/assets/images/npsb--guide-back.webp": "NPS Brochures: Wild Berry Guide, back"
+        "/assets/images/npsb--guide-back.webp": "NPS Brochures: Wild Berry Guide, back",
+        "/assets/images/npsb--lichen--guide-front.webp": "NPS Brochures: Lichen Guide, front",
+        "/assets/images/npsb--lichen--guide-back.webp": "NPS Brochures: Lichen Guide, back"
       },
       "guides": [
         {
@@ -62,6 +64,21 @@
                 "/assets/images/npsb--blue-berries.webp",
                 "/assets/images/npsb--red-berries.webp",
                 "/assets/images/npsb--huckleberries.webp"
+              ]
+            }
+          ]
+        },
+        {
+          "key": "lichen",
+          "name": "Lichen Guide",
+          "image": "/assets/images/npsb--lichen--guide-front.webp",
+          "story": [
+            "Lichens are easy to walk past. They sit on trunks, boulders and the undersides of branches, and most people take them for moss. They aren't. Each one is a fungus that has taken in an alga or a cyanobacterium as a partner, and Mount Rainier is home to more than 500 kinds.",
+            "This guide sorts a few of them by shape: shrubby, leafy and crusty. It also covers what they do for the forest (building soil, holding moisture, sheltering insects), how slowly they recover once they've been trampled, and why a clump dropped by a windstorm is better left where it fell.",
+            {
+              "strip": [
+                "/assets/images/npsb--lichen--guide-front.webp",
+                "/assets/images/npsb--lichen--guide-back.webp"
               ]
             }
           ]
