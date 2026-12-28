@@ -357,7 +357,7 @@ function renderStorySheet(title, story, meta, inspo = []) {
     }
     if (it.pages || it.strip) {
       const list = it.pages || it.strip;
-      const figs = list.map((src) => `<figure class="cs-read__fig cs-read__zoom" style="background-color:${ph(src)}">${media(src, src, ' loading="lazy"', altFor(src, -1), it.pages ? "(max-width: 792px) 100vw, 760px" : "300px")}<figcaption>${esc(descFor(src, -1))}</figcaption></figure>`).join("");
+      const figs = list.map((src) => `<figure class="cs-read__fig cs-read__zoom" style="background-color:${ph(src)}">${media(src, src, ' loading="lazy"', altFor(src, -1), it.pages ? "(max-width: 792px) 50vw, 374px" : "300px")}<figcaption>${esc(descFor(src, -1))}</figcaption></figure>`).join("");
       return it.pages ? `        <div class="cs-read__pages">${figs}</div>` : `        <div class="cs-read__strip" tabindex="0" aria-label="Berry photos, scroll sideways">${figs}</div>`;
     }
     if (it.imgs) {

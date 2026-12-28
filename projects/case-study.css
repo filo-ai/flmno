@@ -3328,3 +3328,6 @@ html:root .cs-read .cs-read__strip { display: flex; gap: 10px; overflow-x: auto;
 html:root .cs-read .cs-read__strip figure.cs-read__fig { flex: 0 0 min(300px, 72%); width: auto; margin: 0; left: 0; translate: none; scroll-snap-align: start; }
 html:root .cs-read .cs-read__strip figure.cs-read__fig img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
 html:root:root .cs-read .cs-read__pages figure.cs-read__fig figcaption { display: none !important; }
+/* brochure pages sit side by side */
+html:root:root .cs-read .cs-read__pages { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: start; width: min(760px, calc(var(--vw, 100vw) - 32px)); margin: 36px 0 44px; position: relative; left: 50%; translate: -50% 0; }
+html:root:root .cs-read .cs-read__pages figure.cs-read__fig { width: 100%; margin: 0; left: 0; translate: none; border-radius: 8px; }
