@@ -3353,3 +3353,12 @@ html:root .cs-hero-stage:has(.cs-story__text.is-lighting:not(.is-lit)) + .cs-gui
 html:root:root .cs-hero-stage:has(+ .cs-guides) .cs-hero { margin-bottom: 0 !important; padding-bottom: 0 !important; min-height: 0 !important; }
 html:root:root .cs-hero-stage:has(+ .cs-guides) .cs-story { margin-bottom: 0 !important; padding-bottom: 0 !important; min-height: 0 !important; }
 html:root:root .cs-hero-stage + .cs-guides { margin-top: 36px; }
+
+/* NPS Brochures: guides sit in one row that runs off the right edge, like the gallery rows on other pages */
+html:root:root .cs-guides {
+  flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; overscroll-behavior-x: contain;
+  padding: 0 var(--inset) !important; gap: 24px; scroll-snap-type: none;
+}
+html:root:root .cs-guides::-webkit-scrollbar { display: none; }
+html:root:root .cs-guides__card { flex: 0 0 clamp(300px, 34vw, 560px); width: auto; }
+@media (max-width: 680px) { html:root:root .cs-guides__card { flex-basis: 78vw; } }
