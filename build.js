@@ -349,7 +349,7 @@ function renderStorySheet(title, story, meta, inspo = [], key = "story") {
   if (!story?.length) return "";
   let firstDone = false, inspoUsed = false;
   const inspoHtml = inspo.length ? `\n        <h3 class="cs-read__h">Inspiration</h3>\n${renderRelated(inspo, { linked: false, bare: true, cls: "cs-more--inspo" })}` : "";
-  const zoomCount = story.reduce((n, it) => n + (it.strip || []).length, inspo.length);
+  const zoomCount = story.reduce((n, it) => n + (it.strip || []).filter((src) => !isVideo(src)).length, inspo.length);
   const paras = story.map((it) => {
     if (typeof it === "string") {
       const cls = firstDone ? "" : ' class="first"'; firstDone = true;
@@ -369,8 +369,8 @@ function renderStorySheet(title, story, meta, inspo = [], key = "story") {
       return `        <figure class="cs-read__fig" style="background-color:${ph(it.img)}">${media(it.img, imgFit(it.img, 900, 82), ' loading="lazy"', altFor(it.img, i), "(max-width: 680px) 100vw, 760px")}<figcaption>${esc(descFor(it.img, i))}</figcaption></figure>`;
     }
     if (it.strip) {
-      const figs = it.strip.map((src) => `<figure class="cs-read__fig cs-read__zoom${/--guide-(front|back)\./.test(src) ? " is-page" : ""}" style="background-color:${ph(src)}">${media(src, src, ' loading="lazy" draggable="false"', altFor(src, -1), "360px")}<figcaption>${esc(descFor(src, -1))}</figcaption></figure>`).join("");
-      return `        <div class="cs-read__strip" tabindex="0" aria-label="Brochure pages and photos, scroll sideways">${figs}</div>`;
+      const figs = it.strip.map((src) => { const d = SIZES[src], wide = it.parallax && d && d.w > d.h && !/--guide-(front|back)\./.test(src); return isVideo(src) ? `<figure class="cs-read__fig cs-read__clip" tabindex="0" style="background-color:${ph(src.replace(/\.mp4$/, "-poster.webp"))}"><video src="${src}" poster="${src.replace(/\.mp4$/, "-poster.webp")}" muted loop playsinline preload="none" aria-label="${esc(altFor(src, -1))}"></video><figcaption>${esc(descFor(src, -1))}</figcaption></figure>` : `<figure class="cs-read__fig cs-read__zoom${/--guide-(front|back)\./.test(src) ? " is-page" : ""}${wide ? " is-wide" : ""}" style="${wide ? `--ar:${(d.w / d.h).toFixed(3)};` : ""}background-color:${ph(src)}">${media(src, src, ' loading="lazy" draggable="false"', altFor(src, -1), "360px")}<figcaption>${esc(descFor(src, -1))}</figcaption></figure>`; }).join("");
+      return `        <div class="cs-read__strip${it.parallax ? " cs-read__strip--parallax" : ""}" tabindex="0" aria-label="Brochure pages and photos, scroll sideways">${figs}</div>`;
     }
     if (it.imgs) {
       const figs = it.imgs.map((src) => {

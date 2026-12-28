@@ -1110,3 +1110,49 @@ document.querySelectorAll('.cs-guides').forEach((row) => {
   addEventListener('pointerup', () => { x0 = null; });
   row.addEventListener('click', (e) => { if (dragged) { e.stopPropagation(); e.preventDefault(); dragged = false; } }, true);
 });
+
+/* Guide row clips: play on hover or keyboard focus; on touch screens, play while mostly in view */
+(() => {
+  const clips = document.querySelectorAll('.cs-read__clip');
+  if (!clips.length) return;
+  const hover = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const play = (v) => { v.play().catch(() => {}); };
+  const seen = hover || calm ? null : new IntersectionObserver((es) => es.forEach((e) => {
+    const v = e.target.querySelector('video');
+    if (e.intersectionRatio >= 0.6) play(v); else v.pause();
+  }), { threshold: [0, 0.6] });
+  clips.forEach((fig) => {
+    const v = fig.querySelector('video');
+    v.muted = true;
+    if (hover) {
+      fig.addEventListener('pointerenter', () => play(v));
+      fig.addEventListener('pointerleave', () => v.pause());
+      fig.addEventListener('focus', () => play(v));
+      fig.addEventListener('blur', () => v.pause());
+    } else if (seen) seen.observe(fig);
+    else fig.addEventListener('click', () => (v.paused ? play(v) : v.pause()));
+  });
+})();
+
+/* Guide row parallax: each photo drifts inside its frame as the row and the story scroll */
+(() => {
+  const figs = [...document.querySelectorAll('.cs-read__strip--parallax figure:not(.is-page):not(.cs-read__clip)')];
+  if (!figs.length || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let raf = 0;
+  const clamp = (n) => Math.max(-1, Math.min(1, n));
+  const update = () => {
+    raf = 0;
+    figs.forEach((f) => {
+      const r = f.getBoundingClientRect();
+      if (!r.width) return;
+      f.style.setProperty('--px', (-4.5 * clamp((r.left + r.width / 2 - innerWidth / 2) / (innerWidth / 2))).toFixed(2) + '%');
+      f.style.setProperty('--py', (-4.5 * clamp((r.top + r.height / 2 - innerHeight / 2) / (innerHeight / 2))).toFixed(2) + '%');
+    });
+  };
+  const queue = () => { if (!raf) raf = requestAnimationFrame(update); };
+  addEventListener('scroll', queue, { passive: true, capture: true });
+  addEventListener('resize', queue);
+  const seen = new IntersectionObserver(queue);
+  figs.forEach((f) => seen.observe(f));
+})();

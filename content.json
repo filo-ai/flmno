@@ -36,13 +36,23 @@
         "/assets/images/npsb--lichen--alpine.webp": "NPS Brochures: Three alpine lichens found in the park. NPS / Dave Kofranek",
         "/assets/images/npsb--mushroom--guide-front.webp": "NPS Brochures: Mushroom and Fungi Guide, front",
         "/assets/images/npsb--mushroom--guide-back.webp": "NPS Brochures: Mushroom and Fungi Guide, back",
-        "/assets/images/npsb--mushroom--cover-amanita.webp": "NPS Brochures: Amanita, from the guide cover. NPS Photo",
         "/assets/images/npsb--mushroom--bleeding-tooth.webp": "NPS Brochures: Bleeding tooth. NPS Photo",
         "/assets/images/npsb--mushroom--lobster.webp": "NPS Brochures: Lobster mushroom. NPS Photo",
-        "/assets/images/npsb--mushroom--chicken-of-the-woods.webp": "NPS Brochures: Chicken of the woods. NPS Photo",
-        "/assets/images/npsb--mushroom--turkey-tail.webp": "NPS Brochures: Turkey tail. NPS Photo",
         "/assets/images/npsb--mushroom--orange-jelly.webp": "NPS Brochures: Orange jelly. NPS Photo",
-        "/assets/images/npsb--mushroom--blister-rust.webp": "NPS Brochures: White pine blister rust on whitebark pine. NPS / B. Fallon"
+        "/assets/images/npsb--mushroom--blister-rust.webp": "NPS Brochures: White pine blister rust on whitebark pine. NPS / B. Fallon",
+        "/assets/images/npsb--mushroom--red-shelf.mp4": "Red shelf fungus: A velvety shelf on an old stump. NPS / Filo Merid",
+        "/assets/images/npsb--mushroom--fly-agaric.webp": "Fly agaric: Fly agaric (Amanita muscaria), pushing up through the duff. NPS / Filo Merid",
+        "/assets/images/npsb--mushroom--toothed-shelf.mp4": "Toothed shelf fungus: A toothed shelf fungus below bark beetle galleries. NPS / Filo Merid",
+        "/assets/images/npsb--mushroom--turkey-tail-bands.webp": "Turkey tail: Turkey tail, banded like growth rings. NPS / Filo Merid",
+        "/assets/images/npsb--mushroom--dark-conk.mp4": "Conk: A banded conk with a fresh white underside. NPS / Filo Merid",
+        "/assets/images/npsb--mushroom--dyers-polypore.webp": "Dyer's polypore: Dyer's polypore (Phaeolus schweinitzii). NPS / Filo Merid",
+        "/assets/images/npsb--mushroom--pink-cluster.webp": "Pink cluster: A crowd of small pink caps. NPS / Filo Merid",
+        "/assets/images/npsb--mushroom--red-belted-conk.webp": "Red-belted conk: A red-belted conk on a fallen log. NPS / Filo Merid",
+        "/assets/images/npsb--mushroom--dog-vomit-slime.webp": "Dog vomit slime mold: Dog vomit slime mold (Fuligo septica), not a fungus, despite appearances.",
+        "/assets/images/npsb--mushroom--chicken-shelves.webp": "Chicken of the woods: Chicken of the woods, still wet from the rain.",
+        "/assets/images/npsb--mushroom--puffballs.webp": "Puffballs: Puffballs, opened to let their spores out.",
+        "/assets/images/npsb--mushroom--orange-caps.webp": "Orange caps: A crowded troop of orange caps.",
+        "/assets/images/npsb--mushroom--white-slime.webp": "Slime mold: Stemonitopsis typhina, a slime mold on rotting wood."
       },
       "guides": [
         {
@@ -110,14 +120,25 @@
               "strip": [
                 "/assets/images/npsb--mushroom--guide-front.webp",
                 "/assets/images/npsb--mushroom--guide-back.webp",
-                "/assets/images/npsb--mushroom--cover-amanita.webp",
+                "/assets/images/npsb--mushroom--red-shelf.mp4",
+                "/assets/images/npsb--mushroom--red-belted-conk.webp",
+                "/assets/images/npsb--mushroom--fly-agaric.webp",
+                "/assets/images/npsb--mushroom--toothed-shelf.mp4",
+                "/assets/images/npsb--mushroom--chicken-shelves.webp",
+                "/assets/images/npsb--mushroom--turkey-tail-bands.webp",
+                "/assets/images/npsb--mushroom--puffballs.webp",
+                "/assets/images/npsb--mushroom--dark-conk.mp4",
+                "/assets/images/npsb--mushroom--dyers-polypore.webp",
+                "/assets/images/npsb--mushroom--orange-caps.webp",
+                "/assets/images/npsb--mushroom--pink-cluster.webp",
+                "/assets/images/npsb--mushroom--dog-vomit-slime.webp",
+                "/assets/images/npsb--mushroom--white-slime.webp",
                 "/assets/images/npsb--mushroom--bleeding-tooth.webp",
                 "/assets/images/npsb--mushroom--lobster.webp",
-                "/assets/images/npsb--mushroom--chicken-of-the-woods.webp",
-                "/assets/images/npsb--mushroom--turkey-tail.webp",
                 "/assets/images/npsb--mushroom--orange-jelly.webp",
                 "/assets/images/npsb--mushroom--blister-rust.webp"
-              ]
+              ],
+              "parallax": true
             }
           ]
         }
