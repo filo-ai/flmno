@@ -576,7 +576,7 @@ function buildPage(slug, project) {
         <h1 class="cs-hero__title">${esc(title)}</h1>
       </div>
 ${renderStory(fillText, hasStory, project.visit, project.downloads)}
-    </section>${fillText && !project.guides ? `\n      <div class="cs-hero-spacer" aria-hidden="true"></div>` : ""}
+    </section>${fillText ? `\n      <div class="cs-hero-spacer" aria-hidden="true"></div>` : ""}
     </div>
 ${project.guides ? renderGuides(project.guides) : project.grid ? renderGrid(gallery) : renderCarousel(gallery)}
 ${renderEmbed(project.embed)}
