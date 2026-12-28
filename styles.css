@@ -4524,3 +4524,5 @@ html:root:root { --banner-h: 0px; }
 /* Bird Radio tile: the hand is its own layer; scrolling the page slides it toward the screen (driven by script.js via --hp, 0 to 1) */
 .tile-image .tile-hand{position:absolute;top:0;bottom:0;left:-5%;width:105%;pointer-events:none;transform:translate3d(calc(var(--hp,0) * 5%),calc(var(--hp,0) * -1.2%),0);will-change:transform}
 .tile-image .tile-hand img{position:static;width:100%;height:100%;object-fit:fill}
+/* home grid: equal gaps both ways (the tile's old 10px bottom margin made rows sit further apart than columns) */
+:root .work-item > .logo-tile { margin-bottom: 0 !important; }
