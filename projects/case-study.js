@@ -1131,7 +1131,7 @@ document.querySelectorAll('.cs-guides').forEach((row) => {
 
 /* Guide row parallax: each photo drifts inside its frame as the row and the story scroll */
 (() => {
-  const figs = [...document.querySelectorAll('.cs-read__strip--parallax figure:not(.is-page):not(.cs-read__clip)')];
+  const figs = [...document.querySelectorAll('.cs-g--grid figure:not(.cs-read__clip), .cs-g--wide figure')];
   if (!figs.length || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   let raf = 0;
   const clamp = (n) => Math.max(-1, Math.min(1, n));

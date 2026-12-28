@@ -3373,3 +3373,29 @@ html:root:root:root .cs-read .cs-read__strip--parallax figcaption :is(em, .sp) {
 html:root:root:root .cs-read .cs-read__strip--parallax figure.cs-read__fig figcaption em { font-style: italic !important; }
 @font-face { font-family: "Apercu Caption"; src: url("/assets/fonts/ApercuPro-Italic.ttf") format("truetype"); font-style: italic; font-weight: 400; font-display: swap; }
 html:root:root:root .cs-read .cs-read__strip--parallax figure.cs-read__fig figcaption em { font-family: "Apercu Caption", sans-serif !important; font-weight: 400 !important; font-synthesis: none; }
+
+/* NPS guide stories: chapters, left-aligned text, photo grids, brochures last */
+html:root:root:root .cs-sheet--guide[data-key] .cs-sheet__head { justify-content: flex-start !important; padding-left: max(24px, calc((100% - 720px) / 2)) !important; padding-right: 24px !important; }
+html:root:root:root .cs-sheet--guide .cs-sheet__title { text-align: left; }
+html:root:root:root .cs-sheet--guide .cs-read h3.cs-read__h { font-family: "Reckless", serif !important; font-size: clamp(30px, 3.4vw, 44px) !important; font-weight: 400 !important; letter-spacing: 0 !important; text-transform: none !important; line-height: 1.1 !important; border: 0; padding: 0; margin: 72px 0 24px !important; text-align: left; }
+html:root:root:root .cs-sheet--guide .cs-read .cs-read__pull { font-size: clamp(34px, 4.6vw, 58px) !important; font-weight: 400 !important; line-height: 1.12 !important; margin: 72px 0 40px !important; text-align: left; }
+html:root:root:root .cs-sheet--guide .cs-read .cs-g { position: relative; left: 50%; translate: -50% 0; width: min(1040px, calc(var(--vw, 100vw) - 32px)); margin: 44px 0; display: grid; gap: 28px 14px; align-items: start; }
+html:root:root:root .cs-sheet--guide .cs-read .cs-g--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+html:root:root:root .cs-sheet--guide .cs-read .cs-g--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+html:root:root:root .cs-sheet--guide .cs-read .cs-g--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+html:root:root:root .cs-sheet--guide .cs-read .cs-g--hero { margin-top: 0; }
+html:root:root:root .cs-sheet--guide .cs-read .cs-g--pages { grid-template-columns: repeat(2, minmax(0, 1fr)); width: min(720px, calc(var(--vw, 100vw) - 32px)); }
+html:root:root:root .cs-sheet--guide .cs-read figure.cs-g__fig { margin: 0; min-width: 0; }
+html:root:root:root .cs-sheet--guide .cs-read .cs-g__img { overflow: hidden; border-radius: 12px; aspect-ratio: 4 / 5; }
+html:root:root:root .cs-sheet--guide .cs-read .cs-g--hero .cs-g__img { aspect-ratio: 3 / 2; }
+html:root:root:root .cs-sheet--guide .cs-read .cs-g--pages .cs-g__img { aspect-ratio: 1700 / 2800; border-radius: 6px; }
+html:root:root:root .cs-sheet--guide .cs-read .cs-g__img :is(img, video) { display: block; width: 100%; height: 100% !important; object-fit: cover; }
+html:root:root:root .cs-sheet--guide .cs-read .cs-g--hero img { object-position: 50% var(--pos, 50%); }
+html:root:root:root .cs-sheet--guide .cs-read .cs-g--grid img, html:root:root:root .cs-sheet--guide .cs-read .cs-g--wide img { scale: 1.12; translate: var(--px, 0%) var(--py, 0%); }
+html:root:root:root .cs-sheet--guide .cs-read figure.cs-g__fig figcaption { padding: 10px 0 0; text-align: left; text-transform: uppercase; letter-spacing: 0.08em; font-size: 11px; line-height: 1.45; color: rgba(247, 247, 242, 0.6); }
+html:root:root:root .cs-sheet--guide .cs-read figure.cs-g__fig figcaption em { font: italic 400 1em "Apercu Caption", sans-serif; text-transform: uppercase; }
+@media (max-width: 680px) {
+  html:root:root:root .cs-sheet--guide .cs-read .cs-g--2, html:root:root:root .cs-sheet--guide .cs-read .cs-g--3 { grid-template-columns: minmax(0, 1fr); }
+  html:root:root:root .cs-sheet--guide .cs-read .cs-g--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) { html:root:root:root .cs-sheet--guide .cs-read .cs-g img { scale: none !important; translate: none !important; } }

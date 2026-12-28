@@ -349,7 +349,7 @@ function renderStorySheet(title, story, meta, inspo = [], key = "story") {
   if (!story?.length) return "";
   let firstDone = false, inspoUsed = false;
   const inspoHtml = inspo.length ? `\n        <h3 class="cs-read__h">Inspiration</h3>\n${renderRelated(inspo, { linked: false, bare: true, cls: "cs-more--inspo" })}` : "";
-  const zoomCount = story.reduce((n, it) => n + (it.strip || []).filter((src) => !isVideo(src)).length, inspo.length);
+  const zoomCount = story.reduce((n, it) => n + [...(it.strip || []), ...(it.grid || []), ...(it.pages || []), it.hero, it.wide].filter((src) => src && !isVideo(src)).length, inspo.length);
   const paras = story.map((it) => {
     if (typeof it === "string") {
       const cls = firstDone ? "" : ' class="first"'; firstDone = true;
@@ -367,6 +367,22 @@ function renderStorySheet(title, story, meta, inspo = [], key = "story") {
     if (it.img) {
       const i = (PAGE.gallery || []).indexOf(it.img);
       return `        <figure class="cs-read__fig" style="background-color:${ph(it.img)}">${media(it.img, imgFit(it.img, 900, 82), ' loading="lazy"', altFor(it.img, i), "(max-width: 680px) 100vw, 760px")}<figcaption>${esc(descFor(it.img, i))}</figcaption></figure>`;
+    }
+    // NPS guide layout: hero, photo grids, a wide photo and the brochure pages
+    if (it.hero || it.grid || it.wide || it.pages) {
+      const one = (src, cls = "", style = "") => {
+        const cap = esc(descFor(src, -1)).replace(/\(([A-Z][a-z]+(?: (?!sp\.)[a-z]+)?)( sp\.)?\)/, (_, n, sp) => `(<em>${n}</em>${sp || ""})`);
+        const caption = cls.includes("cs-g__plain") ? "" : `<figcaption>${cap}</figcaption>`;
+        if (isVideo(src)) {
+          const poster = src.replace(/\.mp4$/, "-poster.webp");
+          return `<figure class="cs-g__fig cs-read__clip ${cls}" tabindex="0"><div class="cs-g__img" style="background-color:${ph(poster)}"><video src="${src}" poster="${poster}" muted loop playsinline preload="none" aria-label="${esc(altFor(src, -1))}"></video></div>${caption}</figure>`;
+        }
+        return `<figure class="cs-g__fig cs-read__zoom ${cls}"><div class="cs-g__img" style="background-color:${ph(src)}${style}">${media(src, src, ' loading="lazy" draggable="false"', altFor(src, -1), "(max-width: 680px) 100vw, 1040px")}</div>${caption}</figure>`;
+      };
+      if (it.hero) return `        <div class="cs-g cs-g--hero" style="--pos:${it.pos || "50%"}">${one(it.hero, "cs-g__plain")}</div>`;
+      if (it.wide) { const d = SIZES[it.wide] || { w: 3, h: 2 }; return `        <div class="cs-g cs-g--wide">${one(it.wide, "", `;aspect-ratio:${d.w}/${d.h}`)}</div>`; }
+      if (it.pages) return `        <div class="cs-g cs-g--pages">${it.pages.map((src) => one(src, "cs-g__plain")).join("")}</div>`;
+      return `        <div class="cs-g cs-g--grid cs-g--${it.cols}">${it.grid.map((src) => one(src)).join("")}</div>`;
     }
     if (it.strip) {
       // Guide rows with parallax set a bracketed scientific name in italics
