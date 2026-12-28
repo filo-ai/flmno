@@ -30,7 +30,10 @@
         "/assets/images/npsb--guide-front.webp": "NPS Brochures: Wild Berry Guide, front",
         "/assets/images/npsb--guide-back.webp": "NPS Brochures: Wild Berry Guide, back",
         "/assets/images/npsb--lichen--guide-front.webp": "NPS Brochures: Lichen Guide, front",
-        "/assets/images/npsb--lichen--guide-back.webp": "NPS Brochures: Lichen Guide, back"
+        "/assets/images/npsb--lichen--guide-back.webp": "NPS Brochures: Lichen Guide, back",
+        "/assets/images/npsb--lichen--candy.webp": "NPS Brochures: Candy lichen, also called fairy barf. NPS / Filo Merid",
+        "/assets/images/npsb--lichen--tree-coral.webp": "NPS Brochures: Tree coral lichen that fell in a windstorm. Look, then return it. NPS / K. Loving",
+        "/assets/images/npsb--lichen--alpine.webp": "NPS Brochures: Three alpine lichens found in the park. NPS / Dave Kofranek"
       },
       "guides": [
         {
@@ -78,7 +81,10 @@
             {
               "strip": [
                 "/assets/images/npsb--lichen--guide-front.webp",
-                "/assets/images/npsb--lichen--guide-back.webp"
+                "/assets/images/npsb--lichen--guide-back.webp",
+                "/assets/images/npsb--lichen--candy.webp",
+                "/assets/images/npsb--lichen--tree-coral.webp",
+                "/assets/images/npsb--lichen--alpine.webp"
               ]
             }
           ]
