@@ -41,7 +41,6 @@
         "/assets/images/npsb--mushroom--orange-jelly.webp": "NPS Brochures: Orange jelly (Dacrymyces chrysospermus). NPS Photo",
         "/assets/images/npsb--mushroom--blister-rust.webp": "NPS Brochures: White pine blister rust (Cronartium ribicola) on whitebark pine. NPS / B. Fallon",
         "/assets/images/npsb--mushroom--red-shelf.mp4": "Red shelf fungus: A velvety shelf fungus (Ganoderma sp.) on an old stump. NPS / Filo Merid",
-        "/assets/images/npsb--mushroom--fly-agaric.webp": "Fly agaric: Fly agaric (Amanita muscaria), pushing up through the duff. NPS / Filo Merid",
         "/assets/images/npsb--mushroom--toothed-shelf.mp4": "Toothed shelf fungus: Lion's mane (Hericium sp.) below bark beetle galleries. NPS / Filo Merid",
         "/assets/images/npsb--mushroom--turkey-tail-bands.webp": "Turkey tail: Turkey tail (Trametes versicolor), banded like growth rings. NPS / Filo Merid",
         "/assets/images/npsb--mushroom--dark-conk.mp4": "Conk: A banded conk with a fresh white underside. NPS / Filo Merid",
@@ -49,7 +48,10 @@
         "/assets/images/npsb--mushroom--red-belted-conk.webp": "Red-belted conk: A red-belted conk (Fomitopsis mounceae) on a fallen log. NPS / Filo Merid",
         "/assets/images/npsb--mushroom--chicken-shelves.webp": "Chicken of the woods: Chicken of the woods (Laetiporus conifericola), still wet from the rain. NPS / Filo Merid",
         "/assets/images/npsb--mushroom--puffballs.webp": "Puffballs: Puffballs (Lycoperdon sp.), opened to let their spores out. NPS / K. Loving",
-        "/assets/images/npsb--mushroom--orange-caps.webp": "Orange caps: A crowded troop of orange caps (Hypholoma sp.). NPS / K. Loving"
+        "/assets/images/npsb--mushroom--orange-caps.webp": "Orange caps: A crowded troop of orange caps (Hypholoma sp.). NPS / K. Loving",
+        "/assets/images/npsb--mushroom--young-fly-agaric.webp": "Fly agaric: A young fly agaric (Amanita muscaria) in the moss. NPS / Filo Merid",
+        "/assets/images/npsb--mushroom--rangers.webp": "Rangers: Rangers checking their finds against a field guide. NPS Photo",
+        "/assets/images/npsb--mushroom--hand-lens.webp": "Hand lens: Small orange and gray mushrooms among the roots, with a hand lens for a closer look. NPS Photo"
       },
       "guides": [
         {
@@ -119,7 +121,9 @@
                 "/assets/images/npsb--mushroom--guide-back.webp",
                 "/assets/images/npsb--mushroom--red-shelf.mp4",
                 "/assets/images/npsb--mushroom--red-belted-conk.webp",
-                "/assets/images/npsb--mushroom--fly-agaric.webp",
+                "/assets/images/npsb--mushroom--young-fly-agaric.webp",
+                "/assets/images/npsb--mushroom--rangers.webp",
+                "/assets/images/npsb--mushroom--hand-lens.webp",
                 "/assets/images/npsb--mushroom--toothed-shelf.mp4",
                 "/assets/images/npsb--mushroom--chicken-shelves.webp",
                 "/assets/images/npsb--mushroom--turkey-tail-bands.webp",
