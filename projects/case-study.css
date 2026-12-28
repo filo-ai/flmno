@@ -3369,5 +3369,5 @@ html:root:root .cs-read .cs-read__strip--parallax figure.cs-read__fig:not(.is-pa
 html:root:root .cs-read .cs-read__strip--parallax figure.cs-read__fig:not(.is-page) img { scale: 1.12; translate: var(--px, 0%) var(--py, 0%); }
 @media (prefers-reduced-motion: reduce) { html:root:root .cs-read .cs-read__strip--parallax figure.cs-read__fig:not(.is-page) img { scale: none; translate: none; } }
 html:root:root .cs-read .cs-read__strip figure.cs-read__fig.is-wide { width: min(calc(var(--h) * var(--ar)), 88vw); }
-html:root:root .cs-read .cs-read__strip--parallax figcaption em { font-style: italic; font-weight: inherit; text-transform: none; }
-html:root:root .cs-read .cs-read__strip--parallax figcaption .sp { text-transform: none; }
+html:root:root:root .cs-read .cs-read__strip--parallax figcaption :is(em, .sp) { font: inherit !important; letter-spacing: inherit !important; color: inherit !important; text-transform: none !important; }
+html:root:root:root .cs-read .cs-read__strip--parallax figcaption em { font-style: italic !important; }
