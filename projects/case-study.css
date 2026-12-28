@@ -3332,3 +3332,5 @@ html:root:root .cs-read .cs-read__strip figure.cs-read__fig.is-page { width: cal
 html:root:root .cs-read .cs-read__strip figure.cs-read__fig img { width: 100%; height: 100% !important; object-fit: cover; -webkit-user-drag: none; }
 html:root:root .cs-read .cs-read__strip figure.is-page figcaption { display: none !important; }
 @media (max-width: 680px) { html:root:root .cs-read .cs-read__strip { --h: 340px; } }
+/* NPS Brochures: story body (after the opening paragraph) in Apercu */
+html:root:root:root:root:root:root .cs-sheet[aria-label^="NPS Brochures"] .cs-read p:not(.first):not(.cs-read__lines):not(.cs-read__pull) { font-family: "Apercu", Helvetica, Arial, sans-serif !important; font-weight: 400 !important; letter-spacing: 0 !important; }
