@@ -3069,20 +3069,6 @@
       "instagram_cards": [
         {
           "url": "",
-          "title": "Peak Peeping",
-          "date": "Coming soon",
-          "format": "Video",
-          "caption": "One last look at fall. Vine maple, cottonwood and salal leaves, green to brown.",
-          "credit": "Video / Filo Merid.",
-          "img": "/assets/images/ig/peak-peeping.webp",
-          "video": "/assets/images/ig/peak-peeping.mp4",
-          "poster": "/assets/images/ig/peak-peeping-poster.webp",
-          "made": "Scanned leaves, Premiere Pro",
-          "audio": "Louve (chrysalis), L'Impératrice",
-          "flag": "Coming soon"
-        },
-        {
-          "url": "",
           "title": "Daylight Services Extended",
           "format": "Video",
           "date": "Unreleased",
@@ -3143,6 +3129,20 @@
             }
           ],
           "audio": "Original content"
+        },
+        {
+          "url": "",
+          "title": "Peak Peeping",
+          "date": "Dec 3, 2026",
+          "format": "Video",
+          "caption": "One last look at fall. Vine maple, cottonwood and salal leaves, green to brown.",
+          "credit": "Video / Filo Merid.",
+          "img": "/assets/images/ig/peak-peeping.webp",
+          "video": "/assets/images/ig/peak-peeping.mp4",
+          "poster": "/assets/images/ig/peak-peeping-poster.webp",
+          "made": "Scanned leaves, Premiere Pro",
+          "audio": "Louve (chrysalis), L'Impératrice",
+          "unreleased": true
         },
         {
           "url": "",
