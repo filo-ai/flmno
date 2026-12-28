@@ -3346,3 +3346,8 @@ html:root:root .cs-guides .cs-guides__cta { position: absolute; left: 50%; botto
 html:root:root .cs-guides .cs-guides__img:focus-visible .cs-guides__cta { opacity: 1; transform: none; }
 @media (hover: hover) { html:root:root .cs-guides .cs-guides__img:hover .cs-guides__cta { opacity: 1; transform: none; } }
 
+
+/* Brochure page: no scroll-lit pause, so the cards sit right under the blurb */
+html:root:root .cs-hero-stage:has(+ .cs-guides) .cs-hero { margin-bottom: 0 !important; padding-bottom: 0 !important; min-height: 0 !important; }
+html:root:root .cs-hero-stage:has(+ .cs-guides) .cs-story { margin-bottom: 0 !important; padding-bottom: 0 !important; min-height: 0 !important; }
+html:root:root .cs-hero-stage + .cs-guides { margin-top: 36px; }
