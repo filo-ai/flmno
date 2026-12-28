@@ -31,6 +31,7 @@
         }
       ],
       "gallery": [
+        "/assets/images/npsb--guide-on-moss.webp",
         "/assets/images/npsb--paradise-meadows.webp",
         "/assets/images/npsb--black-bear-mountain-ash.webp",
         "/assets/images/npsb--mountain-ash-fall.webp",
@@ -56,7 +57,8 @@
         "/assets/images/npsb--red-elderberry.webp": "NPS Brochures: Red elderberry, Carbon Glacier Trail",
         "/assets/images/npsb--blue-berries.webp": "NPS Brochures: Deep blue berries on the forest floor",
         "/assets/images/npsb--red-berries.webp": "NPS Brochures: Red berries in dappled light",
-        "/assets/images/npsb--mountain-ash-branches.webp": "NPS Brochures: Mountain ash, turning"
+        "/assets/images/npsb--mountain-ash-branches.webp": "NPS Brochures: Mountain ash, turning",
+        "/assets/images/npsb--guide-on-moss.webp": "NPS Brochures: The Wild Berry Guide, unfolded on moss"
       }
     },
     "bird-radio": {
