@@ -3371,3 +3371,5 @@ html:root:root .cs-read .cs-read__strip--parallax figure.cs-read__fig:not(.is-pa
 html:root:root .cs-read .cs-read__strip figure.cs-read__fig.is-wide { width: min(calc(var(--h) * var(--ar)), 88vw); }
 html:root:root:root .cs-read .cs-read__strip--parallax figcaption :is(em, .sp) { font: inherit !important; letter-spacing: inherit !important; color: inherit !important; text-transform: none !important; }
 html:root:root:root .cs-read .cs-read__strip--parallax figure.cs-read__fig figcaption em { font-style: italic !important; }
+@font-face { font-family: "Apercu Caption"; src: url("/assets/fonts/ApercuPro-Italic.ttf") format("truetype"); font-style: italic; font-weight: 400; font-display: swap; }
+html:root:root:root .cs-read .cs-read__strip--parallax figure.cs-read__fig figcaption em { font-family: "Apercu Caption", sans-serif !important; font-weight: 400 !important; font-synthesis: none; }
