@@ -533,7 +533,7 @@ function buildPage(slug, project) {
     return out || text.slice(0, limit).replace(/\W+$/, "") + "…";
   }
 
-  const fillText = project.lede || (story.length ? excerpt(story.filter(s => typeof s === "string").join(" ")) : teaser);
+  const fillText = (project.lede && project.lede.replace(/\s+/g, " ")) || (story.length ? excerpt(story.filter(s => typeof s === "string").join(" ")) : teaser);
   const hasGallery = gallery.length > 0;
   const hasStory   = story.length > 0;
   const hasIG      = instagram_posts?.length > 0;
@@ -593,7 +593,7 @@ function buildPage(slug, project) {
         ${crumbsFor(slug)}
         <h1 class="cs-hero__title">${esc(title)}</h1>
       </div>
-${renderStory(fillText, hasStory, project.visit, project.downloads)}
+${renderStory(project.lede || fillText, hasStory, project.visit, project.downloads)}
     </section>${fillText ? `\n      <div class="cs-hero-spacer" aria-hidden="true"></div>` : ""}
     </div>
 ${project.guides ? renderGuides(project.guides) : project.grid ? renderGrid(gallery) : renderCarousel(gallery)}

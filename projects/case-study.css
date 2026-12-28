@@ -3399,3 +3399,6 @@ html:root:root:root .cs-sheet--guide .cs-read figure.cs-g__fig figcaption em { f
   html:root:root:root .cs-sheet--guide .cs-read .cs-g--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (prefers-reduced-motion: reduce) { html:root:root:root .cs-sheet--guide .cs-read .cs-g img { scale: none !important; translate: none !important; } }
+
+/* paragraph breaks in a multi-paragraph intro */
+.cs-story__text .cs-para { display: block; height: 0.7em; }

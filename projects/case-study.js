@@ -201,7 +201,14 @@ const __RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         ).join("")}</span>`
       ).join(" ");
 
-    el.innerHTML = wrapChars(first, "s1") + (rest ? " " + wrapChars(rest, "s2") : "");
+    // blank lines in the text are kept as paragraph breaks
+    const paras = (rest ? wrapChars(rest, "s2") : "");
+    const [lead, ...more] = raw.split(/\n\s*\n/);
+    if (more.length) {
+      const lm = lead.match(/^(.+?[.!?])\s+([\s\S]+)$/) || [null, lead, ""];
+      el.innerHTML = [wrapChars(lm[1], "s1") + (lm[2] ? " " + wrapChars(lm[2], "s2") : ""), ...more.map((t) => wrapChars(t, "s2"))]
+        .join('<span class="cs-para"></span>');
+    } else el.innerHTML = wrapChars(first, "s1") + (paras ? " " + paras : "");
 
     el.classList.add("is-lighting");                 // JS is running: button waits for the reveal
     const chars  = el.querySelectorAll(".c");
