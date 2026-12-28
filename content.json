@@ -33,7 +33,6 @@
             "/assets/images/npsb--oregon-grape.webp",
             "/assets/images/npsb--blue-berries.webp",
             "/assets/images/npsb--red-berries.webp",
-            "/assets/images/npsb--mountain-ash-branches.webp",
             "/assets/images/npsb--huckleberries.webp"
           ]
         }
@@ -56,15 +55,14 @@
       "impact": [],
       "alts": {
         "/assets/images/npsb--guide-on-moss.webp": "NPS Brochures: The Wild Berry Guide, unfolded on moss",
-        "/assets/images/npsb--paradise-meadows.webp": "NPS Brochures: Paradise meadows in fall color. NPS / Filo Merid",
+        "/assets/images/npsb--paradise-meadows.webp": "NPS Brochures: Paradise meadows ablaze in fall colors, courtesy of huckleberries. NPS / Filo Merid",
         "/assets/images/npsb--black-bear-mountain-ash.webp": "NPS Brochures: Black bear at the mountain ash buffet. NPS / Filo Merid",
         "/assets/images/npsb--mountain-ash-fall.webp": "NPS Brochures: Mountain ash in full fall color. NPS / Filo Merid",
         "/assets/images/npsb--mountain-ash-cluster.webp": "NPS Brochures: Mountain ash berries, up close. NPS / Filo Merid",
         "/assets/images/npsb--red-elderberry.webp": "NPS Brochures: Red elderberry, Carbon Glacier Trail. NPS / Filo Merid",
         "/assets/images/npsb--oregon-grape.webp": "NPS Brochures: Oregon grape. NPS / Filo Merid",
-        "/assets/images/npsb--blue-berries.webp": "NPS Brochures: Deep blue berries on the forest floor. NPS / Filo Merid",
-        "/assets/images/npsb--red-berries.webp": "NPS Brochures: Red berries in dappled light. NPS / Filo Merid",
-        "/assets/images/npsb--mountain-ash-branches.webp": "NPS Brochures: Mountain ash, turning. NPS / Filo Merid",
+        "/assets/images/npsb--blue-berries.webp": "NPS Brochures: Queen's cup (Clintonia). NPS / Filo Merid",
+        "/assets/images/npsb--red-berries.webp": "NPS Brochures: Baneberry in dappled light. NPS / Filo Merid",
         "/assets/images/npsb--huckleberries.webp": "NPS Brochures: Berries on the branch. NPS / Filo Merid",
         "/assets/images/npsb--guide-front.webp": "NPS Brochures: Wild Berry Guide, front",
         "/assets/images/npsb--guide-back.webp": "NPS Brochures: Wild Berry Guide, back"
