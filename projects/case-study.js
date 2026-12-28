@@ -1077,3 +1077,36 @@ document.querySelectorAll('.cs-read__strip').forEach((row) => {
   }, { passive: false });
   row.addEventListener('pointerdown', stop);
 });
+
+/* NPS Brochures guide row: mouse wheel glides it sideways (handing back to the page at either end), mouse drag pans it */
+document.querySelectorAll('.cs-guides').forEach((row) => {
+  let target = row.scrollLeft, raf = 0;
+  const step = () => {
+    const d = target - row.scrollLeft;
+    if (Math.abs(d) < 0.5) { row.scrollLeft = target; raf = 0; return; }
+    row.scrollLeft += d * 0.12;
+    raf = requestAnimationFrame(step);
+  };
+  row.addEventListener('scroll', () => { if (!raf) target = row.scrollLeft; }, { passive: true });
+  row.addEventListener('wheel', (e) => {
+    if (e.ctrlKey) return;
+    if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) { target = row.scrollLeft; return; }   // trackpad sideways swipe: native
+    const dy = e.deltaY * (e.deltaMode === 1 ? 40 : e.deltaMode === 2 ? row.clientWidth : 1);
+    const max = row.scrollWidth - row.clientWidth;
+    const base = raf ? target : row.scrollLeft;
+    if ((dy < 0 && base <= 0) || (dy > 0 && base >= max - 1)) return;                   // at an end: page scrolls on
+    e.preventDefault();
+    target = Math.max(0, Math.min(max, base + dy * 0.8));
+    if (!raf) raf = requestAnimationFrame(step);
+  }, { passive: false });
+  let x0 = null, left = 0, dragged = false;
+  row.addEventListener('pointerdown', (e) => { if (e.pointerType !== 'mouse' || e.button !== 0) return; x0 = e.clientX; left = row.scrollLeft; dragged = false; });
+  addEventListener('pointermove', (e) => {
+    if (x0 === null) return;
+    const d = e.clientX - x0;
+    if (Math.abs(d) > 5) dragged = true;
+    if (dragged) { row.scrollLeft = left - d; target = row.scrollLeft; }
+  });
+  addEventListener('pointerup', () => { x0 = null; });
+  row.addEventListener('click', (e) => { if (dragged) { e.stopPropagation(); e.preventDefault(); dragged = false; } }, true);
+});
