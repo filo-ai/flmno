@@ -583,7 +583,7 @@ document.querySelectorAll('.cs-sheet').forEach((sheet) => {
   const img = zoom.querySelector('.cs-zoom__img');
   const figs = (sheet.dataset.key === 'gallery'
     ? [...sheet.querySelectorAll('.cs-gallery figure')]
-    : [...sheet.querySelectorAll('.cs-more--inspo .cs-flipbook-card')]).filter(f => f.querySelector('img'));
+    : [...sheet.querySelectorAll('.cs-read__zoom, .cs-more--inspo .cs-flipbook-card')]).filter(f => f.querySelector('img'));
   if (!figs.length) return;
   let index = 0, z = 1, px = 0, py = 0;
   const apply = () => { img.style.setProperty('--z', z); img.style.setProperty('--x', px + 'px'); img.style.setProperty('--y', py + 'px'); };

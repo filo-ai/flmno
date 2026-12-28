@@ -3,20 +3,41 @@
     "nps-brochures": {
       "title": "NPS Brochures",
       "teaser": "Field guides to the mountain's smaller celebrities.",
-      "lede": "Field guides to the mountain's smaller celebrities. Berries now; flowers, mushrooms and lichen waiting in the wings. Made to help you put names to the neighbors and wander with a little biological confidence.",
+      "lede": "The mountain has a lot to offer. Some of it happens to be edible. These field guides help visitors get to know Mount Rainier's wild berries, distinguish the delicious from the dangerous, and explore the mountain's botanical bounty with a little more knowledge and a lot more confidence.",
       "story": [
         {
           "h": "Wild Berry Guide"
         },
+        {
+          "pages": [
+            "/assets/images/npsb--guide-front.webp",
+            "/assets/images/npsb--guide-back.webp"
+          ]
+        },
         "Nobody asked me to make this one. It started on our breaks, somewhere between one berry and the next, when I realized the mountain's bounty adds a whole other sense to the experience. You can look at Mount Rainier. You can smell it. Turns out you can taste it, too.",
         "Wild berries are among the mountain's quiet signatures: little flashes of red, purple and blue, tucked beneath old-growth forests or scattered across sun-kissed meadows. The views arrest your attention and the scent of fir fills the air, but tasting your way through the landscape is a more personal kind of connection.",
         "And these shrubs don't clock out after snack time. Berry bushes, huckleberries especially, are behind most of the fabulous leaf color in fall. Dessert first, costume change second.",
+        "The Nisqually Indian Tribe was pleased to be included in the berry brochure as a way of highlighting its berry harvesting tradition in the region, including the park, over millennia.",
         "A friendly reminder: not every berry is an invitation. If you can't identify it with 100% confidence, leave it to the birds and bears.",
         {
           "download": {
             "label": "Download the Wild Berry Guide (PDF)",
             "url": "/assets/pdfs/wild-berry-guide.pdf"
           }
+        },
+        {
+          "strip": [
+            "/assets/images/npsb--paradise-meadows.webp",
+            "/assets/images/npsb--black-bear-mountain-ash.webp",
+            "/assets/images/npsb--mountain-ash-fall.webp",
+            "/assets/images/npsb--mountain-ash-cluster.webp",
+            "/assets/images/npsb--red-elderberry.webp",
+            "/assets/images/npsb--oregon-grape.webp",
+            "/assets/images/npsb--blue-berries.webp",
+            "/assets/images/npsb--red-berries.webp",
+            "/assets/images/npsb--mountain-ash-branches.webp",
+            "/assets/images/npsb--huckleberries.webp"
+          ]
         }
       ],
       "meta": {
@@ -31,34 +52,24 @@
         }
       ],
       "gallery": [
-        "/assets/images/npsb--guide-on-moss.webp",
-        "/assets/images/npsb--paradise-meadows.webp",
-        "/assets/images/npsb--black-bear-mountain-ash.webp",
-        "/assets/images/npsb--mountain-ash-fall.webp",
-        "/assets/images/npsb--mountain-ash-cluster.webp",
-        "/assets/images/npsb--red-elderberry.webp",
-        "/assets/images/npsb--oregon-grape.webp",
-        "/assets/images/npsb--blue-berries.webp",
-        "/assets/images/npsb--red-berries.webp",
-        "/assets/images/npsb--mountain-ash-branches.webp",
-        "/assets/images/npsb--sitka-mountain-ash.webp",
-        "/assets/images/npsb--huckleberries.webp"
+        "/assets/images/npsb--guide-on-moss.webp"
       ],
       "related": [],
       "impact": [],
       "alts": {
-        "/assets/images/npsb--paradise-meadows.webp": "NPS Brochures: Huckleberry and friends turning up the color in Paradise meadows. NPS / Filo Merid",
-        "/assets/images/npsb--black-bear-mountain-ash.webp": "NPS Brochures: A black bear at the mountain ash buffet, Paradise. NPS / Filo Merid",
+        "/assets/images/npsb--guide-on-moss.webp": "NPS Brochures: The Wild Berry Guide, unfolded on moss",
+        "/assets/images/npsb--paradise-meadows.webp": "NPS Brochures: Paradise meadows in fall color. NPS / Filo Merid",
+        "/assets/images/npsb--black-bear-mountain-ash.webp": "NPS Brochures: Black bear at the mountain ash buffet. NPS / Filo Merid",
+        "/assets/images/npsb--mountain-ash-fall.webp": "NPS Brochures: Mountain ash in full fall color. NPS / Filo Merid",
+        "/assets/images/npsb--mountain-ash-cluster.webp": "NPS Brochures: Mountain ash berries, up close. NPS / Filo Merid",
+        "/assets/images/npsb--red-elderberry.webp": "NPS Brochures: Red elderberry, Carbon Glacier Trail. NPS / Filo Merid",
         "/assets/images/npsb--oregon-grape.webp": "NPS Brochures: Oregon grape. NPS / Filo Merid",
-        "/assets/images/npsb--sitka-mountain-ash.webp": "NPS Brochures: Sitka mountain ash on the Spray Park Trail. NPS / A. Wotton",
-        "/assets/images/npsb--huckleberries.webp": "NPS Brochures: Berries on the branch",
-        "/assets/images/npsb--mountain-ash-fall.webp": "NPS Brochures: Mountain ash in full fall color",
-        "/assets/images/npsb--mountain-ash-cluster.webp": "NPS Brochures: Mountain ash berries, up close",
-        "/assets/images/npsb--red-elderberry.webp": "NPS Brochures: Red elderberry, Carbon Glacier Trail",
-        "/assets/images/npsb--blue-berries.webp": "NPS Brochures: Deep blue berries on the forest floor",
-        "/assets/images/npsb--red-berries.webp": "NPS Brochures: Red berries in dappled light",
-        "/assets/images/npsb--mountain-ash-branches.webp": "NPS Brochures: Mountain ash, turning",
-        "/assets/images/npsb--guide-on-moss.webp": "NPS Brochures: The Wild Berry Guide, unfolded on moss"
+        "/assets/images/npsb--blue-berries.webp": "NPS Brochures: Deep blue berries on the forest floor. NPS / Filo Merid",
+        "/assets/images/npsb--red-berries.webp": "NPS Brochures: Red berries in dappled light. NPS / Filo Merid",
+        "/assets/images/npsb--mountain-ash-branches.webp": "NPS Brochures: Mountain ash, turning. NPS / Filo Merid",
+        "/assets/images/npsb--huckleberries.webp": "NPS Brochures: Berries on the branch. NPS / Filo Merid",
+        "/assets/images/npsb--guide-front.webp": "NPS Brochures: Wild Berry Guide, front",
+        "/assets/images/npsb--guide-back.webp": "NPS Brochures: Wild Berry Guide, back"
       }
     },
     "bird-radio": {
@@ -2587,16 +2598,8 @@
       ],
       "impact": [
         {
-          "title": "Safety Through Design",
-          "body": "The guide reduced foraging-related enquiries to park rangers by giving visitors a clear and trustworthy visual reference."
-        },
-        {
-          "title": "Seasonal Usefulness",
-          "body": "Visitors returned to the guide across multiple visits and seasons, making it one of the most reused pieces of park print."
-        },
-        {
-          "title": "Illustration as Authority",
-          "body": "The detailed botanical illustration style lent the guide a credibility that photography alone couldn't have achieved."
+          "title": "A Living Tradition",
+          "body": "The Nisqually Indian Tribe was pleased to be included in the berry brochure as a way of highlighting its berry harvesting tradition in the region, including the park, over millennia."
         }
       ],
       "alts": {

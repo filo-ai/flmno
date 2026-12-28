@@ -148,12 +148,12 @@ function renderCarousel(gallery) {
   return `
     <section class="cs-carousel"${PAGE.scrollshots ? " data-shots" : ""} aria-label="Project images">
 ${slides}
-      <button class="cs-explore" type="button" data-open="gallery">
+${PAGE.slug === "nps-brochures" && PAGE.gallery.length < 2 ? "" : `      <button class="cs-explore" type="button" data-open="gallery">
         <span class="cs-explore__stack" aria-hidden="true">
 ${thumbHtml}
         </span>
         <span class="cs-explore__label"><span>Explore the gallery</span>${EXPAND}</span>
-      </button>
+      </button>`}
     </section>`;
 }
 
@@ -336,6 +336,7 @@ function renderStorySheet(title, story, meta, inspo = []) {
   if (!story?.length) return "";
   let firstDone = false, inspoUsed = false;
   const inspoHtml = inspo.length ? `\n        <h3 class="cs-read__h">Inspiration</h3>\n${renderRelated(inspo, { linked: false, bare: true, cls: "cs-more--inspo" })}` : "";
+  const zoomCount = story.reduce((n, it) => n + (it.pages || it.strip || []).length, inspo.length);
   const paras = story.map((it) => {
     if (typeof it === "string") {
       const cls = firstDone ? "" : ' class="first"'; firstDone = true;
@@ -353,6 +354,11 @@ function renderStorySheet(title, story, meta, inspo = []) {
     if (it.img) {
       const i = (PAGE.gallery || []).indexOf(it.img);
       return `        <figure class="cs-read__fig" style="background-color:${ph(it.img)}">${media(it.img, imgFit(it.img, 900, 82), ' loading="lazy"', altFor(it.img, i), "(max-width: 680px) 100vw, 760px")}<figcaption>${esc(descFor(it.img, i))}</figcaption></figure>`;
+    }
+    if (it.pages || it.strip) {
+      const list = it.pages || it.strip;
+      const figs = list.map((src) => `<figure class="cs-read__fig cs-read__zoom" style="background-color:${ph(src)}">${media(src, src, ' loading="lazy"', altFor(src, -1), it.pages ? "(max-width: 792px) 100vw, 760px" : "300px")}<figcaption>${esc(descFor(src, -1))}</figcaption></figure>`).join("");
+      return it.pages ? `        <div class="cs-read__pages">${figs}</div>` : `        <div class="cs-read__strip" tabindex="0" aria-label="Berry photos, scroll sideways">${figs}</div>`;
     }
     if (it.imgs) {
       const figs = it.imgs.map((src) => {
@@ -377,8 +383,8 @@ function renderStorySheet(title, story, meta, inspo = []) {
       <span class="cs-sheet__grab" aria-hidden="true"></span>
       <h2 class="cs-sheet__title">${esc(title)}</h2>
     </div>
-${inspo.length ? `    <div class="cs-zoom" hidden role="dialog" aria-label="Image viewer">
-      <p class="cs-zoom__count" aria-live="polite"><span class="cs-zoom__count-n">1</span> / ${inspo.length}</p>
+${zoomCount ? `    <div class="cs-zoom" hidden role="dialog" aria-label="Image viewer">
+      <p class="cs-zoom__count" aria-live="polite"><span class="cs-zoom__count-n">1</span> / ${zoomCount}</p>
       <img class="cs-zoom__img" alt="" draggable="false">
       <button class="cs-sheet__close cs-zoom__close" type="button" aria-label="Close image">${CLOSE}</button>
     </div>

@@ -3319,3 +3319,12 @@ html:root:root .cs-stats__label { margin: 0; font: 300 15px/1.4 "Apercu", sans-s
   html:root:root .ig-read__media .ig-stack__stage { padding: 0 !important; }
 }
 html:root:root .cs-read.ig-read a.ig-read__repost { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+
+/* Story sheet: full brochure pages + a sideways photo row (tap either to enlarge) */
+html:root .cs-read__zoom { cursor: zoom-in; }
+html:root .cs-read .cs-read__pages figure.cs-read__fig { margin: 36px 0; }
+html:root .cs-read .cs-read__strip { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch;
+  width: min(760px, calc(var(--vw, 100vw) - 32px)); margin: 44px 0 52px; position: relative; left: 50%; translate: -50% 0; padding-bottom: 8px; }
+html:root .cs-read .cs-read__strip figure.cs-read__fig { flex: 0 0 min(300px, 72%); width: auto; margin: 0; left: 0; translate: none; scroll-snap-align: start; }
+html:root .cs-read .cs-read__strip figure.cs-read__fig img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+html:root:root .cs-read .cs-read__pages figure.cs-read__fig figcaption { display: none !important; }
