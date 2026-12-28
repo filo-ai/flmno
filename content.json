@@ -52,7 +52,7 @@
         "/assets/images/npsb--mushroom--young-fly-agaric.webp": "Fly agaric: A young fly agaric (Amanita muscaria) in the moss. NPS / Filo Merid",
         "/assets/images/npsb--mushroom--rangers.webp": "Rangers: Rangers checking their finds against a field guide. NPS Photo",
         "/assets/images/npsb--mushroom--hand-lens.webp": "Hand lens: Small orange and gray mushrooms among the roots, with a hand lens for a closer look. NPS Photo",
-        "/assets/images/npsb--mushroom--mockup.webp": "NPS Brochures: The Mushroom and Fungi Guide among forest plants"
+        "/assets/images/npsb--mushroom--mockup-close.webp": "NPS Brochures: The Mushroom and Fungi Guide among forest plants"
       },
       "guides": [
         {
@@ -115,7 +115,7 @@
         {
           "key": "mushroom",
           "name": "Mushroom & Fungi Guide",
-          "image": "/assets/images/npsb--mushroom--mockup.webp",
+          "image": "/assets/images/npsb--mushroom--mockup-close.webp",
           "story": [
             "For a while, I took to calling the mushrooms around the park UFOs: Unidentified Fungal Objects. I even made an X-Files parody about it.",
             "The joke had some staying power. For about three years, my team had been saying we should buy a mushroom guide and finally figure out what all these unidentified objects actually were. Three years is apparently how long it takes to get around to buying a book. Eventually, I decided to take matters into my own hands.",
