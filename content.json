@@ -4008,7 +4008,10 @@
         "/assets/images/bwm--lupine-meadow.webp",
         "/assets/images/bwm--tatoosh-stars.webp",
         "/assets/images/bwm--paradise-fog.webp",
-        "/assets/images/bwm--black-tailed-deer-fawn.webp"
+        "/assets/images/bwm--black-tailed-deer-fawn.webp",
+        "/assets/images/bwm--cascade-red-fox.webp",
+        "/assets/images/bwm--guide-house-at-dusk.webp",
+        "/assets/images/bwm--marmot-in-the-lupine.webp"
       ],
       "related": [],
       "impact": [],
@@ -4022,7 +4025,10 @@
         "/assets/images/bwm--tatoosh-stars.webp": "Peak Season: Tatoosh Range under the Stars",
         "/assets/images/bwm--paradise-fog.webp": "Peak Season: Paradise Fog",
         "/assets/images/bwm--black-tailed-deer-fawn.webp": "Peak Season: Black-tailed Deer Fawn",
-        "/assets/images/bwm--myrtle-falls-framed.webp": "Myrtle Falls print in a silver frame leaning against a sideboard in window light"
+        "/assets/images/bwm--myrtle-falls-framed.webp": "Myrtle Falls print in a silver frame leaning against a sideboard in window light",
+        "/assets/images/bwm--cascade-red-fox.webp": "A Cascade red fox in its dark silver phase, standing in the snow at Paradise",
+        "/assets/images/bwm--guide-house-at-dusk.webp": "The Paradise Guide House at dusk, its windows lit, framed by subalpine firs",
+        "/assets/images/bwm--marmot-in-the-lupine.webp": "A hoary marmot peeking out of a patch of blooming lupine"
       }
     },
     "personal-photography": {
@@ -4042,7 +4048,8 @@
         "/assets/images/personal--enchantments-golden-hour-peaks.webp",
         "/assets/images/personal--enchantments-layered-ridges.webp",
         "/assets/images/personal--enchantments-lookout-larches.webp",
-        "/assets/images/personal--alabama-hills-moonrise.webp"
+        "/assets/images/personal--alabama-hills-moonrise.webp",
+        "/assets/images/personal--sequoia-winter-morning.webp"
       ],
       "alts": {
         "/assets/images/personal--los-angeles.webp": "Personal Photography: Palm Tree, Los Angeles, 2019",
@@ -4053,7 +4060,8 @@
         "/assets/images/personal--enchantments-layered-ridges.webp": "Personal Photography: Layered Ridges, The Enchantments",
         "/assets/images/personal--enchantments-lookout-larches.webp": "Personal Photography: Lookout in the Larches, The Enchantments",
         "/assets/images/personal--alabama-hills-moonrise.webp": "Personal Photography: Moonrise, Alabama Hills",
-        "/assets/images/personal--enchantments-framed.webp": "The Enchantments print in a black frame leaning against a warm wood wall in evening sun"
+        "/assets/images/personal--enchantments-framed.webp": "The Enchantments print in a black frame leaning against a warm wood wall in evening sun",
+        "/assets/images/personal--sequoia-winter-morning.webp": "Giant sequoias dusted with fresh snow on a winter morning"
       },
       "related": [
         {
