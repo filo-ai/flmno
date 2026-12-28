@@ -3417,3 +3417,8 @@ html:root:root:root:root .cs-sheet--guide .cs-read figure.cs-g__fig figcaption {
 html:root:root:root:root .cs-sheet--guide .cs-read figure.cs-g__fig figcaption * { font-size: inherit !important; letter-spacing: inherit !important; }
 html:root:root:root:root .cs-sheet--guide .cs-read figure.cs-g__fig:focus-visible figcaption { opacity: 1 !important; }
 @media (hover: hover) { html:root:root:root:root .cs-sheet--guide .cs-read figure.cs-g__fig:hover figcaption { opacity: 1 !important; } }
+
+/* guide photo grids: one gap everywhere, including between stacked rows */
+html:root:root:root:root .cs-sheet--guide .cs-read .cs-g--grid { gap: 14px; }
+html:root:root:root:root .cs-sheet--guide .cs-read .cs-g--grid:has(+ .cs-g--grid) { margin-bottom: 14px; }
+html:root:root:root:root .cs-sheet--guide .cs-read .cs-g--grid + .cs-g--grid { margin-top: 0; }
