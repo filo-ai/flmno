@@ -1054,3 +1054,26 @@ document.querySelectorAll('.cs-read__strip').forEach((row) => {
   addEventListener('pointerup', () => { x0 = null; row.classList.remove('is-dragging'); });
   row.addEventListener('click', (e) => { if (dragged) { e.stopPropagation(); e.preventDefault(); dragged = false; } }, true);
 });
+
+/* Story sheet photo row: a mouse scroll wheel moves it sideways; at either end the story scrolls on as usual */
+document.querySelectorAll('.cs-read__strip').forEach((row) => {
+  let target = null, raf = 0;
+  const stop = () => { cancelAnimationFrame(raf); raf = 0; target = null; };
+  const step = () => {
+    const d = target - row.scrollLeft;
+    if (__RM || Math.abs(d) < 2) { row.scrollLeft = target; stop(); return; }
+    row.scrollLeft += Math.sign(d) * Math.max(1, Math.abs(d) * 0.22);
+    raf = requestAnimationFrame(step);
+  };
+  row.addEventListener('wheel', (e) => {
+    if (e.ctrlKey || e.metaKey || Math.abs(e.deltaX) >= Math.abs(e.deltaY)) { stop(); return; }   // pinch or sideways trackpad: native
+    const max = row.scrollWidth - row.clientWidth;
+    const from = target === null ? row.scrollLeft : target;
+    if ((e.deltaY < 0 && from <= 0) || (e.deltaY > 0 && from >= max - 1)) return;
+    e.preventDefault();
+    const unit = e.deltaMode === 1 ? 40 : e.deltaMode === 2 ? row.clientWidth : 1;
+    target = Math.min(max, Math.max(0, from + e.deltaY * unit));
+    if (!raf) raf = requestAnimationFrame(step);
+  }, { passive: false });
+  row.addEventListener('pointerdown', stop);
+});
