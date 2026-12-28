@@ -3438,3 +3438,10 @@ html:root:root .cs-sheet .cs-sheet__close:not(.cs-zoom__close) { bottom: calc(64
   html:root:root:root:root .cs-sheet--guide .cs-read .cs-g-run .cs-g--wide .cs-g__img { width: min(84vw, 480px); }
   html:root:root:root:root .cs-sheet--guide .cs-read .cs-g-run .cs-g--pages .cs-g__img { width: 195px; }
 }
+
+/* "Next guide": fade the story out and the next one in, with the sheet and backdrop held still */
+html:root .cs-sheet--guide > :is(.cs-sheet__head, .cs-sheet__scroll) { transition: opacity .32s ease; }
+html:root .cs-sheet--guide.is-leaving > :is(.cs-sheet__head, .cs-sheet__scroll) { opacity: 0; transition-duration: .2s; }
+html:root:root:root .cs-sheet--guide.is-swap, html:root:root:root .cs-sheet--guide.is-swap::backdrop,
+html:root:root:root .cs-sheet--guide.is-swap > :is(.cs-sheet__head, .cs-sheet__scroll) { transition: none !important; }
+html:root .cs-sheet--guide.is-swap > :is(.cs-sheet__head, .cs-sheet__scroll) { opacity: 0; }

@@ -39,17 +39,31 @@ const __RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     el.addEventListener("click", () => open(el.dataset.open))
   );
 
-  /* "Next guide": swap straight from one brochure's story to the next */
+  /* "Next guide": the sheet stays put and only its story cross-fades to the next one */
   document.querySelectorAll("[data-next]").forEach((el) =>
     el.addEventListener("click", () => {
-      const from = el.closest(".cs-sheet");
-      from.classList.remove("is-open");
-      from.close();
-      const url = new URL(location.href);
-      url.searchParams.delete(from.dataset.key);
-      history.replaceState(null, "", url);
-      if (el.dataset.next === "close") document.documentElement.style.overflow = "";
-      else open(el.dataset.next);
+      const from = el.closest(".cs-sheet"), to = sheets[el.dataset.next];
+      if (el.dataset.next === "close") return from._close();
+      if (!to || from.classList.contains("is-leaving")) return;
+      from.classList.add("is-leaving");
+      setTimeout(() => {
+        if (!from.classList.contains("is-open")) return from.classList.remove("is-leaving"); // closed meanwhile
+        from.classList.add("is-swap");
+        to.classList.add("is-swap", "is-open");   // already in place, so it doesn't slide up again
+        to.showModal();
+        to.querySelector(".cs-sheet__scroll").scrollTop = 0;
+        from.classList.remove("is-open", "is-leaving");
+        from.close();
+        const url = new URL(location.href);
+        url.searchParams.delete(from.dataset.key);
+        url.searchParams.set(el.dataset.next, "true");
+        history.replaceState(null, "", url);
+        requestAnimationFrame(() => requestAnimationFrame(() => {
+          from.classList.remove("is-swap");
+          to.classList.remove("is-swap");
+          window.dispatchEvent(new Event("resize"));
+        }));
+      }, 220);
     })
   );
 
