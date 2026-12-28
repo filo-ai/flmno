@@ -3363,7 +3363,7 @@ html:root:root .cs-guides::-webkit-scrollbar { display: none; }
 html:root:root .cs-guides__card { flex: 0 0 clamp(300px, 34vw, 560px); width: auto; }
 @media (max-width: 680px) { html:root:root .cs-guides__card { flex-basis: 78vw; } }
 
-/* Guide rows: clips that play on hover, and a gentle parallax on the photos */
+/* Guide rows: autoplaying clips, and a gentle parallax on the photos */
 html:root:root .cs-read .cs-read__strip figure.cs-read__fig video { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
 html:root:root .cs-read .cs-read__strip--parallax figure.cs-read__fig:not(.is-page) { overflow: hidden; }
 html:root:root .cs-read .cs-read__strip--parallax figure.cs-read__fig:not(.is-page) img { scale: 1.12; translate: var(--px, 0%) var(--py, 0%); }

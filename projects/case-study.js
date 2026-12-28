@@ -1111,26 +1111,20 @@ document.querySelectorAll('.cs-guides').forEach((row) => {
   row.addEventListener('click', (e) => { if (dragged) { e.stopPropagation(); e.preventDefault(); dragged = false; } }, true);
 });
 
-/* Guide row clips: play on hover or keyboard focus; on touch screens, play while mostly in view */
+/* Guide row clips: autoplay (muted, looping) while on screen; with reduced motion, click or tap to play */
 (() => {
   const clips = document.querySelectorAll('.cs-read__clip');
   if (!clips.length) return;
-  const hover = matchMedia('(hover: hover) and (pointer: fine)').matches;
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const play = (v) => { v.play().catch(() => {}); };
-  const seen = hover || calm ? null : new IntersectionObserver((es) => es.forEach((e) => {
+  const seen = calm ? null : new IntersectionObserver((es) => es.forEach((e) => {
     const v = e.target.querySelector('video');
-    if (e.intersectionRatio >= 0.6) play(v); else v.pause();
-  }), { threshold: [0, 0.6] });
+    if (e.isIntersecting) play(v); else v.pause();
+  }), { threshold: 0.15 });
   clips.forEach((fig) => {
     const v = fig.querySelector('video');
     v.muted = true;
-    if (hover) {
-      fig.addEventListener('pointerenter', () => play(v));
-      fig.addEventListener('pointerleave', () => v.pause());
-      fig.addEventListener('focus', () => play(v));
-      fig.addEventListener('blur', () => v.pause());
-    } else if (seen) seen.observe(fig);
+    if (seen) seen.observe(fig);
     else fig.addEventListener('click', () => (v.paused ? play(v) : v.pause()));
   });
 })();
