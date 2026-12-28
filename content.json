@@ -8,12 +8,6 @@
         {
           "h": "Wild Berry Guide"
         },
-        {
-          "pages": [
-            "/assets/images/npsb--guide-front.webp",
-            "/assets/images/npsb--guide-back.webp"
-          ]
-        },
         "Nobody asked me to make this one. It started with a walk around the park with my team. Freshly arrived from city life, I was delighted by the shiny little orbs growing everywhere and, frankly, astonished that we could eat them. Huckleberries were my gateway berry. Before long, our breaks had turned into impromptu tasting sessions. We'd evaluate each specimen for sweetness, flavor, acidity, and texture, as though we were on the judging panel of some very niche culinary competition. Occasionally, I'd feel a pang of guilt that we were standing around eating berries when we probably should have been working. Eventually, I found a more productive way to frame it: botanical reconnaissance, with snacks. And so, a brochure was born.",
         "Wild berries are among the mountain's quieter signatures: little flashes of red, purple, and blue tucked beneath old-growth forests and scattered across sun-drenched meadows. The views might stop you in your tracks, but there's something wonderfully intimate about getting to know a landscape through what grows there. You can look at Mount Rainier. You can smell it. Turns out you can taste it, too.",
         "And these shrubs don't clock out after snack time. Huckleberries, in particular, are responsible for much of the mountain's spectacular fall color. Those fiery reds and oranges? Same plants, different wardrobe. Turns out the mountain has a flair for seasonal dressing.",
@@ -27,6 +21,8 @@
         },
         {
           "strip": [
+            "/assets/images/npsb--guide-front.webp",
+            "/assets/images/npsb--guide-back.webp",
             "/assets/images/npsb--paradise-meadows.webp",
             "/assets/images/npsb--black-bear-mountain-ash.webp",
             "/assets/images/npsb--mountain-ash-fall.webp",

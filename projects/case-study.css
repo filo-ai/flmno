@@ -3320,14 +3320,15 @@ html:root:root .cs-stats__label { margin: 0; font: 300 15px/1.4 "Apercu", sans-s
 }
 html:root:root .cs-read.ig-read a.ig-read__repost { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 
-/* Story sheet: full brochure pages + a sideways photo row (tap either to enlarge) */
+/* Story sheet: one edge-to-edge row of brochure pages + photos (tap to enlarge) */
 html:root .cs-read__zoom { cursor: zoom-in; }
-html:root .cs-read .cs-read__pages figure.cs-read__fig { margin: 36px 0; }
-html:root .cs-read .cs-read__strip { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch;
-  width: min(760px, calc(var(--vw, 100vw) - 32px)); margin: 44px 0 52px; position: relative; left: 50%; translate: -50% 0; padding-bottom: 8px; }
-html:root .cs-read .cs-read__strip figure.cs-read__fig { flex: 0 0 min(300px, 72%); width: auto; margin: 0; left: 0; translate: none; scroll-snap-align: start; }
-html:root .cs-read .cs-read__strip figure.cs-read__fig img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
-html:root:root .cs-read .cs-read__pages figure.cs-read__fig figcaption { display: none !important; }
-/* brochure pages sit side by side */
-html:root:root .cs-read .cs-read__pages { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: start; width: min(760px, calc(var(--vw, 100vw) - 32px)); margin: 36px 0 44px; position: relative; left: 50%; translate: -50% 0; }
-html:root:root .cs-read .cs-read__pages figure.cs-read__fig { width: 100%; margin: 0; left: 0; translate: none; border-radius: 8px; }
+html:root:root .cs-read .cs-read__strip { --h: 440px; --edge: max(20px, calc((var(--vw, 100vw) - 720px) / 2)); display: flex; gap: 12px; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: none;
+  width: var(--vw, 100vw); max-width: none; margin: 44px 0 52px; position: relative; left: 50%; translate: -50% 0; padding: 0 var(--edge); }
+html:root:root .cs-read .cs-read__strip::-webkit-scrollbar { display: none; }
+html:root:root .cs-read .cs-read__strip.is-dragging { cursor: grabbing; user-select: none; }
+html:root:root .cs-read .cs-read__strip.is-dragging figure { cursor: grabbing; }
+html:root:root .cs-read .cs-read__strip figure.cs-read__fig { flex: 0 0 auto; width: calc(var(--h) * 0.8); height: var(--h); margin: 0; left: 0; translate: none; border-radius: 12px; }
+html:root:root .cs-read .cs-read__strip figure.cs-read__fig.is-page { width: calc(var(--h) * 612 / 1008); border-radius: 6px; }
+html:root:root .cs-read .cs-read__strip figure.cs-read__fig img { width: 100%; height: 100% !important; object-fit: cover; -webkit-user-drag: none; }
+html:root:root .cs-read .cs-read__strip figure.is-page figcaption { display: none !important; }
+@media (max-width: 680px) { html:root:root .cs-read .cs-read__strip { --h: 340px; } }

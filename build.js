@@ -336,7 +336,7 @@ function renderStorySheet(title, story, meta, inspo = []) {
   if (!story?.length) return "";
   let firstDone = false, inspoUsed = false;
   const inspoHtml = inspo.length ? `\n        <h3 class="cs-read__h">Inspiration</h3>\n${renderRelated(inspo, { linked: false, bare: true, cls: "cs-more--inspo" })}` : "";
-  const zoomCount = story.reduce((n, it) => n + (it.pages || it.strip || []).length, inspo.length);
+  const zoomCount = story.reduce((n, it) => n + (it.strip || []).length, inspo.length);
   const paras = story.map((it) => {
     if (typeof it === "string") {
       const cls = firstDone ? "" : ' class="first"'; firstDone = true;
@@ -355,10 +355,9 @@ function renderStorySheet(title, story, meta, inspo = []) {
       const i = (PAGE.gallery || []).indexOf(it.img);
       return `        <figure class="cs-read__fig" style="background-color:${ph(it.img)}">${media(it.img, imgFit(it.img, 900, 82), ' loading="lazy"', altFor(it.img, i), "(max-width: 680px) 100vw, 760px")}<figcaption>${esc(descFor(it.img, i))}</figcaption></figure>`;
     }
-    if (it.pages || it.strip) {
-      const list = it.pages || it.strip;
-      const figs = list.map((src) => `<figure class="cs-read__fig cs-read__zoom" style="background-color:${ph(src)}">${media(src, src, ' loading="lazy"', altFor(src, -1), it.pages ? "(max-width: 792px) 50vw, 374px" : "300px")}<figcaption>${esc(descFor(src, -1))}</figcaption></figure>`).join("");
-      return it.pages ? `        <div class="cs-read__pages">${figs}</div>` : `        <div class="cs-read__strip" tabindex="0" aria-label="Berry photos, scroll sideways">${figs}</div>`;
+    if (it.strip) {
+      const figs = it.strip.map((src) => `<figure class="cs-read__fig cs-read__zoom${/--guide-(front|back)\./.test(src) ? " is-page" : ""}" style="background-color:${ph(src)}">${media(src, src, ' loading="lazy" draggable="false"', altFor(src, -1), "360px")}<figcaption>${esc(descFor(src, -1))}</figcaption></figure>`).join("");
+      return `        <div class="cs-read__strip" tabindex="0" aria-label="Brochure and berry photos, scroll sideways">${figs}</div>`;
     }
     if (it.imgs) {
       const figs = it.imgs.map((src) => {

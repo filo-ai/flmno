@@ -1037,3 +1037,20 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
   function f(){root.classList.toggle('cs-scrolled',(window.scrollY||0)>4)}
   addEventListener('scroll',f,{passive:true}); f();
 })();
+
+/* Story sheet photo row: drag with a mouse (touch and trackpads scroll natively) */
+document.querySelectorAll('.cs-read__strip').forEach((row) => {
+  let x0 = null, left = 0, dragged = false;
+  row.addEventListener('pointerdown', (e) => {
+    if (e.pointerType !== 'mouse' || e.button !== 0) return;
+    x0 = e.clientX; left = row.scrollLeft; dragged = false;
+  });
+  addEventListener('pointermove', (e) => {
+    if (x0 === null) return;
+    const d = e.clientX - x0;
+    if (Math.abs(d) > 5) { dragged = true; row.classList.add('is-dragging'); }
+    if (dragged) row.scrollLeft = left - d;
+  });
+  addEventListener('pointerup', () => { x0 = null; row.classList.remove('is-dragging'); });
+  row.addEventListener('click', (e) => { if (dragged) { e.stopPropagation(); e.preventDefault(); dragged = false; } }, true);
+});
