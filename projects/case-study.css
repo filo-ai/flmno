@@ -3457,3 +3457,34 @@ html:root .cs-read p a:not(.cs-pill), html:root .cs-lede a, html:root .cs-story_
 }
 html:root .cs-read p a:not(.cs-pill):hover, html:root .cs-lede a:hover, html:root .cs-story__text a:hover,
 html:root .cs-read p a:not(.cs-pill):focus-visible { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
+/* external-link arrow: drawn icon, never the emoji glyph */
+.ext-arrow { display: inline-block; vertical-align: -1px; margin-left: 4px; flex: none; }
+
+/* ══ SMALL-TEXT CONSISTENCY ══
+   Every caption-type label uses Caption Caps (Apercu Light, 14px, all caps, 0.04em).
+   Every button, pill and tag uses the Read-the-full-story pill text (Apercu Light, 16px). */
+html:root:root:root:root:root:root:root .contact-privacy,
+html:root:root:root:root:root:root:root .cs-g__fig figcaption,
+html:root:root:root:root:root:root:root .cs-read figure.cs-read__fig figcaption,
+html:root:root:root:root:root:root:root .cs-read .cs-read__row figure.cs-read__fig figcaption,
+html:root:root:root:root:root:root:root .cs-gallery figure figcaption,
+html:root:root:root:root:root:root:root .cs-impact__card--quote figcaption,
+html:root:root:root:root:root:root:root .cs-impact__card--quote figcaption strong {
+  font-family: "Apercu Light", "Apercu", sans-serif !important; font-weight: 300 !important;
+  font-size: var(--caption-caps-size, 14px) !important; letter-spacing: var(--caption-caps-tracking, 0.04em) !important;
+  text-transform: uppercase !important;
+}
+html:root:root:root:root:root:root:root .cs-impact__card--quote figcaption strong { display: block; margin-bottom: 2px; color: inherit; }
+html:root:root:root:root:root:root:root .tile-soon,
+html:root:root:root:root:root:root:root .ig-card__flag,
+html:root:root:root:root:root:root:root .cs-guides__pill,
+html:root:root:root:root:root:root:root .am-includes a,
+html:root:root:root:root:root:root:root .filter-pill,
+html:root:root:root:root:root:root:root .cs-pill,
+html:root:root:root:root:root:root:root .site-nav a,
+html:root:root:root:root:root:root:root .cs-header__back,
+html:root:root:root:root:root:root:root .hero-actions a,
+html:root:root:root:root:root:root:root .contact-form button {
+  font-family: "Apercu", sans-serif !important; font-weight: 300 !important;
+  font-size: 16px !important; letter-spacing: -0.2px !important; text-transform: none !important;
+}

@@ -984,9 +984,9 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
       : `<img class="ig-read__img" src="${esc(img.getAttribute('src'))}" alt="" style="object-position:${esc(img.style.objectPosition || '50% 50%')}">`;
     read.innerHTML = `<div class="ig-read__media">${media}</div><div class="ig-read__text">`
       + c.querySelector('.ig-card__full').innerHTML.replace('<p>', '<p class="first">')
-      + (c.dataset.url ? `<a class="cs-pill ig-read__link" href="${esc(c.dataset.url)}" target="_blank" rel="noopener">View on Instagram <span aria-hidden="true">↗</span></a>` : '')
+      + (c.dataset.url ? `<a class="cs-pill ig-read__link" href="${esc(c.dataset.url)}" target="_blank" rel="noopener">View on Instagram <svg class="ext-arrow" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>` : '')
       + (c.querySelector('.ig-card__comments') ? `<section class="ig-quotes"><h3 class="ig-quotes__title">From the comments</h3>${c.querySelector('.ig-card__comments').innerHTML}</section>` : '')
-      + `<hr><dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}${c.dataset.repostUrl ? `<dt>Reposted by</dt><dd><a class="ig-read__repost" href="${esc(c.dataset.repostUrl)}" target="_blank" rel="noopener">${esc(c.dataset.repostBy)} ↗</a></dd>` : ''}</dl><button type="button" class="cs-pill ig-next">Next post <span aria-hidden="true">→</span></button></div>`;
+      + `<hr><dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}${c.dataset.repostUrl ? `<dt>Reposted by</dt><dd><a class="ig-read__repost" href="${esc(c.dataset.repostUrl)}" target="_blank" rel="noopener">${esc(c.dataset.repostBy)}<svg class="ext-arrow" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></dd>` : ''}</dl><button type="button" class="cs-pill ig-next">Next post <span aria-hidden="true">→</span></button></div>`;
     sheet.querySelector('.cs-sheet__scroll').scrollTop = 0;
     pin();
     const flip = read.querySelector('.ig-flip'); if (flip) initFlip(flip);

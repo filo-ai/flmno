@@ -245,7 +245,7 @@ function renderStory(fill, hasFullStory, visit, downloads = []) {
     : "";
   // optional second pill: a link out to the live site (content.json "visit": {"url","label"})
   if (visit?.url) {
-    const out = `        <a class="cs-pill" href="${esc(visit.url)}" target="_blank" rel="noopener">${esc(visit.label || "Visit the site")} <span aria-hidden="true">↗</span></a>`;
+    const out = `        <a class="cs-pill" href="${esc(visit.url)}" target="_blank" rel="noopener">${esc(visit.label || "Visit the site")} <svg class="ext-arrow" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>`;
     btn = `        <div class="cs-pills">\n${btn}\n${out}\n        </div>`;
   }
   // optional download pills (content.json "downloads": [{"label","url"}])
@@ -337,7 +337,7 @@ function renderGallerySheet(title, gallery) {
     <div class="cs-zoom" hidden role="dialog" aria-label="Image viewer">
       <p class="cs-zoom__count" aria-live="polite"><span class="cs-zoom__count-n">1</span> / ${gallery.length}</p>
       <img class="cs-zoom__img" alt="" draggable="false">
-      <a class="cs-zoom__pdf" href="#" target="_blank" rel="noopener" hidden>View the full poster (PDF) <span aria-hidden="true">↗</span></a>
+      <a class="cs-zoom__pdf" href="#" target="_blank" rel="noopener" hidden>View the full poster (PDF) <svg class="ext-arrow" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
       <button class="cs-sheet__close cs-zoom__close" type="button" aria-label="Close image">${CLOSE}</button>
     </div>
     <div class="cs-sheet__scroll">
@@ -363,7 +363,7 @@ function renderStorySheet(title, story, meta, inspo = [], key = "story") {
     if (it.epigraph) return `        <p class="cs-read__epigraph">${it.epigraph.map(esc).join("<br>")}</p>`;
     if (it.lines) return `        <p class="cs-read__lines">${it.lines.map(esc).join("<br>")}</p>`;
     if (it.pull) return `        <p class="cs-read__pull">${it.pull.map(esc).join("<br>")}</p>`;
-    if (it.links) return `        <p class="cs-read__links">${it.links.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} <span aria-hidden="true">↗</span></a>`).join("")}</p>`;
+    if (it.links) return `        <p class="cs-read__links">${it.links.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} <svg class="ext-arrow" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>`).join("")}</p>`;
     if (it.download) return it.next
       ? `        <div class="cs-g-actions">${downloadPill(it.download)}<button type="button" class="cs-pill" data-next="${esc(it.next)}">${it.next === "close" ? "Back to all guides" : `Next guide <span aria-hidden="true">→</span>`}</button></div>`
       : `        <p>${downloadPill(it.download)}</p>`;
