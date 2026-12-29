@@ -6,7 +6,7 @@
 //   CONTACT_TO       (optional)  where messages go — defaults to hello@flmno.com
 //   CONTACT_FROM     (optional)  sender — defaults to Resend's onboarding sender,
 //                                which only delivers to your own Resend account email.
-//                                Verify flmno.com in Resend to send from e.g. site@flmno.com.
+//                                Verify flmno.com in Resend to send from e.g. hello@flmno.com.
 
 export default async function handler(req, res) {
   if (req.method !== "POST") return res.status(405).json({ error: "Method not allowed" });
