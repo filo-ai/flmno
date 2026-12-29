@@ -569,9 +569,7 @@ function buildPage(slug, project) {
   <script type="application/ld+json">${crumbsSchema(slug, title)}</script>
   <script type="application/ld+json">${workSchema(slug, title, project.desc || teaser || fillText, meta, ogImage(slug, gallery))}</script>
   <link rel="preload" href="/assets/fonts/RecklessStandardM-TRIAL-Light.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap">
+  <link rel="preload" href="/assets/fonts/ApercuPro-Light.woff2" as="font" type="font/woff2" crossorigin>
   <script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/projects/*"},"eagerness":"moderate"}]}</script>
   <noscript><style>img.fade-img{opacity:1!important}</style></noscript>
   <link rel="stylesheet" href="../case-study.css">

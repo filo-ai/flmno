@@ -3,9 +3,9 @@
    Reckless speaks (titles, section heads, stats, quotes, card titles).
    The sans informs (intros, body, buttons, nav). Captions keep the original
    Caption Caps style: light, all caps, 14px, 0.04em. No italics.
-   To try Apercu instead of Inter, change --sans below.
+   To try Inter instead of Apercu, change --sans below (and add the Inter Google Fonts link).
    ========================================================================== */
-:root { --sans: "Inter", Helvetica, Arial, sans-serif; --serif: "Reckless", Georgia, serif; }
+:root { --sans: "Apercu", Helvetica, Arial, sans-serif; --serif: "Reckless", Georgia, serif; }
 
 html:root:root:root:root:root:root:root:root:root:root body ,
 html:root:root:root:root:root:root:root:root:root:root body :where(*:not(.logo-word, svg, svg *)) { font-family: var(--sans) !important; font-optical-sizing: auto; }
