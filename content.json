@@ -2354,10 +2354,10 @@
     "wild-berry-guide": {
       "title": "Wild Berry Guide",
       "teaser": "A Guide",
+      "lede": "A taste of the mountain, in a brand new guide.",
       "story": [
         "I'd spent enough time in cities to assume berries were born in plastic clamshells, neatly stacked in a refrigerated aisle. Turns out they also grow on bushes. Abundant. And free.",
-        "Huckleberries were my entry-level berry. It started with a lunch walk with my team down in Longmire. Soon, nobody was walking much. We were grazing.",
-        "A taste of the mountain, in a brand new guide."
+        "Huckleberries were my entry-level berry. It started with a lunch walk with my team down in Longmire. Soon, nobody was walking much. We were grazing."
       ],
       "meta": {
         "Client": "Mount Rainier National Park",
