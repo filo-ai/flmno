@@ -3445,3 +3445,6 @@ html:root .cs-sheet--guide.is-leaving > :is(.cs-sheet__head, .cs-sheet__scroll) 
 html:root:root:root .cs-sheet--guide.is-swap, html:root:root:root .cs-sheet--guide.is-swap::backdrop,
 html:root:root:root .cs-sheet--guide.is-swap > :is(.cs-sheet__head, .cs-sheet__scroll) { transition: none !important; }
 html:root .cs-sheet--guide.is-swap > :is(.cs-sheet__head, .cs-sheet__scroll) { opacity: 0; }
+/* guide actions: download + next/back side by side on every screen */
+html:root:root .cs-read .cs-g-actions { grid-template-columns: 1fr 1fr; }
+html:root:root:root:root .cs-read .cs-g-actions .cs-pill { min-width: 0; white-space: nowrap; padding-left: 12px; padding-right: 12px; }
