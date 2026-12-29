@@ -568,12 +568,11 @@ function buildPage(slug, project) {
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">${crumbsSchema(slug, title)}</script>
   <script type="application/ld+json">${workSchema(slug, title, project.desc || teaser || fillText, meta, ogImage(slug, gallery))}</script>
-  <link rel="preload" href="/assets/fonts/RecklessStandardM-TRIAL-Light.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/RecklessStandardM-TRIAL-Medium.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ApercuPro-Light.woff2" as="font" type="font/woff2" crossorigin>
   <script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/projects/*"},"eagerness":"moderate"}]}</script>
   <noscript><style>img.fade-img{opacity:1!important}</style></noscript>
   <link rel="stylesheet" href="../case-study.css">
-  <link rel="stylesheet" href="/type-system.css">
   <script defer src="/_vercel/insights/script.js"></script>${preload}
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
