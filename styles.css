@@ -4526,3 +4526,5 @@ html:root:root { --banner-h: 0px; }
 .tile-image .tile-hand img{position:static;width:100%;height:100%;object-fit:fill}
 /* home grid: equal gaps both ways (the tile's old 10px bottom margin made rows sit further apart than columns) */
 :root .work-item > .logo-tile { margin-bottom: 0 !important; }
+.about-copy-block .body-copy + .body-copy { margin-top: .85em; }
+.about-copy-block .body-copy em { font-weight: inherit !important; font-style: normal !important; }
