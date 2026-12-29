@@ -680,7 +680,10 @@
         "Skills & Tools": "merchandise design, identity, merchandise, lettering"
       },
       "gallery": [
-        "/assets/images/eggslut--tshirt.webp"
+        "/assets/images/eggslut--tshirt.webp",
+        "/assets/images/eggslut--tote-bag.webp",
+        "/assets/images/eggslut--tshirt-worn.webp",
+        "/assets/images/eggslut--tshirt-back-kitchen.webp"
       ],
       "related": [
         {
@@ -724,15 +727,19 @@
         }
       ],
       "alts": {
-        "/assets/images/eggslut--tshirt.webp": "Eggslut: T-Shirt"
+        "/assets/images/eggslut--tshirt.webp": "Eggslut: T-Shirt",
+        "/assets/images/eggslut--tote-bag.webp": "Eggslut: black tote bag printed with the Eggslut egg and \"Have a nice day\"",
+        "/assets/images/eggslut--tshirt-worn.webp": "Eggslut: black Eggslut t-shirt, front",
+        "/assets/images/eggslut--tshirt-back-kitchen.webp": "Eggslut: Eggslut staff wearing the back-print t-shirt in the kitchen"
       }
     },
     "eggslut-x-hbo": {
       "title": "Eggslut x HBO",
       "teaser": "The Ultimate Egg Hunt.",
       "story": [
-        "As HBO was airing their newest series, WATCHMEN, it was conspicuous that there were a plethora of easter eggs — literally eggs — symbolized throughout each episode.",
-        "The team at Eggslut in DTLA's Grand Central Market were big fans of the show, hence it only made sense for HBO to collaborate with the best egg breakfast sandwich restaurant. Sadly, this never came to fruition, but presented a BIG missed opportunity."
+        "When HBO's *Watchmen* aired, eggs kept turning up in every episode. Easter eggs, literally.",
+        "The crew at Eggslut in DTLA's Grand Central Market were big fans of the show. A collab between HBO and the best egg sandwich in town practically designed itself, so I designed it.",
+        "It never made it to the menu. But some ideas are too good to leave in the shell."
       ],
       "meta": {
         "Client": "Eggslut x HBO (Self-initiated Personal Project)",
@@ -748,10 +755,7 @@
         "/media/4d1bdb_b2791b92c3a043c7875d60719f2cfe39~mv2.png",
         "/media/4d1bdb_bd58ac4404bf42b5b9087c3238a7b6e4~mv2.png",
         "/media/4d1bdb_5435ad75ffe34627a3c747aba21a19a8~mv2.jpg",
-        "/media/4d1bdb_a1ffcd4b3a874bbda300e23f1ab9060d~mv2.jpg",
-        "/assets/images/eggslut--tote-bag.webp",
-        "/assets/images/eggslut--tshirt-worn.webp",
-        "/assets/images/eggslut--tshirt-back-kitchen.webp"
+        "/media/4d1bdb_a1ffcd4b3a874bbda300e23f1ab9060d~mv2.jpg"
       ],
       "related": [
         {
@@ -794,11 +798,7 @@
           "body": "The limited promotional items became sought-after collectibles among fans of both properties."
         }
       ],
-      "alts": {
-        "/assets/images/eggslut--tote-bag.webp": "Eggslut x HBO: black tote bag printed with the Eggslut egg and \"Have a nice day\"",
-        "/assets/images/eggslut--tshirt-worn.webp": "Eggslut x HBO: black Eggslut t-shirt, front",
-        "/assets/images/eggslut--tshirt-back-kitchen.webp": "Eggslut x HBO: Eggslut staff wearing the back-print t-shirt in the kitchen"
-      }
+      "alts": {}
     },
     "galen-tines-zine": {
       "title": "Galen-tines Zine",
@@ -1597,7 +1597,7 @@
         {
           "inspiration": true
         },
-        "Unfortunately, COVID shut down this project and QR codes came to be in favor."
+        "Then COVID arrived, restaurants traded paper menus for QR codes, and the project was shelved."
       ],
       "meta": {
         "Client": "Maccheroni Republic",
@@ -1838,9 +1838,11 @@
       "title": "Mount Rainier Visitor Center Winter and Spring Panels",
       "teaser": "A PSAR guide to navigating Mount Rainier National Park in the winter and spring.",
       "story": [
-        "The snowiest place in the contiguous U.S. is spectacular in the summer—but dangerous and deadly in the winter.",
-        "At Mount Rainier National Park, winter is pure magic, but it’s also deep snow, whiteout conditions, and terrain that doesn’t forgive mistakes. As a Visual Information Specialist, I designed brand-new preventative Search and Rescue panels for the winter and spring seasons—now installed at the Paradise Visitor Center—to help visitors stay safe in an unpredictable landscape.",
-        "I worked with other rangers and subject matter experts to make sure the messaging was accurate, clear, and visually sharp. Every detail was intentional: from the photography (which I shot myself) to the copywriting, layout, and even a ski route map. Because staying safe in the backcountry starts long before you step into the snow."
+        "Paradise is one of the snowiest places on Earth. In summer, it's wildflowers. In winter, it's deep snow, whiteouts that erase the horizon, and terrain that doesn't forgive mistakes.",
+        "From the parking lot, it all looks like a postcard. Plenty of visitors arrive dressed for one.",
+        "My job was to reach them before the mountain did. As the park's Visual Information Specialist, I designed new preventive search and rescue panels for winter and spring, now on the wall of the Paradise Jackson Visitor Center: Plan Your Route, Winter Survival and Spring Safety.",
+        "I worked with rangers and subject matter experts until every word was accurate and every graphic was clear. I shot the photography, wrote the copy, designed the layout and built a ski route map.",
+        "Because the best rescue is the one that never has to happen."
       ],
       "meta": {
         "Client": "Mount Rainier National Park",
@@ -1904,7 +1906,7 @@
       "title": "Mountain as a Muse",
       "teaser": "Photos from my time as a park photographer at Mount Rainier National Park",
       "story": [
-        "Catching the many angles of the mountain, one"
+        "Catching the many angles of the mountain, one season at a time."
       ],
       "meta": {
         "Client": "Mount Rainier National Park",
@@ -2119,9 +2121,9 @@
     },
     "reproduction-in-the-age-of-extinction": {
       "title": "Reproduction in the Age of Extinction",
-      "teaser": "A project on Humans v Nature. Details coming soon!",
+      "teaser": "A project on humans vs. nature.",
       "story": [
-        "A project aiming to put a spotlight on crucial conversations involving the sustainability of human reproduction in the age of ecological extinctions. More details to come in 2022."
+        "A project aiming to put a spotlight on crucial conversations involving the sustainability of human reproduction in the age of ecological extinctions. This project is now extinct."
       ],
       "meta": {
         "Client": "Jack H. Raisanen",
@@ -2473,8 +2475,12 @@
       "title": "Timed Entry Reservation Campaign",
       "teaser": "Helping visitors plan ahead and protect the park through clear, consistent design.",
       "story": [
-        "To support the launch of a new timed entry reservation system at Mount Rainier National Park, I developed a cohesive public service announcement campaign aimed at educating visitors before arrival and reducing congestion at park entrances, trails, and sites.",
-        "The design strategy included clear, approachable visuals adapted for social media, the park website, and on-site print materials like sandwich boards, roadway signs, orientation boards, and rack cards to ensure consistent, recognizable messaging across all platforms."
+        "I hit the ground running.",
+        "I was new on staff when Mount Rainier launched its timed entry reservation pilot, and every visitor needed to hear about it before they reached the gate.",
+        "So I made all of it. Radio spots, ads, social posts, the website, maps, roadside posters, trail posters, sandwich boards and rack cards.",
+        "The message had to look and sound the same everywhere, whether you met it on your phone at home or on a sandwich board at the entrance. Clear, friendly and hard to miss.",
+        "Every week, I sat in on the timed entry meetings. As the pilot rolled out, I responded to issues as they came up.",
+        "A reservation system only works if people know it exists. The goal: nobody gets turned away by surprise."
       ],
       "meta": {
         "Client": "Mount Rainier National Park",
