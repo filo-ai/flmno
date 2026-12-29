@@ -3448,3 +3448,12 @@ html:root .cs-sheet--guide.is-swap > :is(.cs-sheet__head, .cs-sheet__scroll) { o
 /* guide actions: download + next/back side by side on every screen */
 html:root:root .cs-read .cs-g-actions { grid-template-columns: 1fr 1fr; }
 html:root:root:root:root .cs-read .cs-g-actions .cs-pill { min-width: 0; white-space: nowrap; padding-left: 12px; padding-right: 12px; }
+/* inline links in story text: Apercu, medium weight, quiet underline */
+html:root .cs-read p a:not(.cs-pill), html:root .cs-lede a, html:root .cs-story__text a {
+  font-family: "Apercu", system-ui, sans-serif !important; font-weight: 500 !important; font-size: .92em !important; letter-spacing: 0 !important;
+  color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em;
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+  transition: text-decoration-color .2s, text-decoration-thickness .2s;
+}
+html:root .cs-read p a:not(.cs-pill):hover, html:root .cs-lede a:hover, html:root .cs-story__text a:hover,
+html:root .cs-read p a:not(.cs-pill):focus-visible { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
