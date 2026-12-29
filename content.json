@@ -15,7 +15,6 @@
         "/assets/images/npsb--guide-on-moss.webp"
       ],
       "related": [],
-      "impact": [],
       "alts": {
         "/assets/images/npsb--guide-on-moss.webp": "NPS Brochures: Wild Berry Guide",
         "/assets/images/npsb--paradise-meadows.webp": "NPS Brochures: Paradise meadows ablaze in fall colors, courtesy of huckleberries. NPS / Filo Merid",
@@ -212,6 +211,12 @@
           ],
           "pill": "Coming soon"
         }
+      ],
+      "impact": [
+        {
+          "title": "Beyond the Brochures",
+          "body": "Though they haven't been published yet, I produced a wealth of high-quality photography and enough content and research to build new interpretive webpages for lichens, mushrooms and moss."
+        }
       ]
     },
     "bird-radio": {
@@ -325,20 +330,6 @@
           "href": "../eggslut-x-hbo/",
           "image": "/media/4d1bdb_253dad369f2d4acaa641d15207f2dbcc~mv2.png"
         }
-      ],
-      "impact": [
-        {
-          "title": "Heightened Atmosphere",
-          "body": "The images gave the subject a cinematic weight it hadn't previously had in visual communication."
-        },
-        {
-          "title": "Editorial Placement",
-          "body": "The work was selected for editorial use across multiple publications and internal communications."
-        },
-        {
-          "title": "Lasting Reference",
-          "body": "The photographs continue to serve as the benchmark for how the subject is visually represented."
-        }
       ]
     },
     "cartographic-personality": {
@@ -375,20 +366,6 @@
           "title": "Eggslut x HBO",
           "href": "../eggslut-x-hbo/",
           "image": "/media/4d1bdb_253dad369f2d4acaa641d15207f2dbcc~mv2.png"
-        }
-      ],
-      "impact": [
-        {
-          "title": "Made Geography Feel Human",
-          "body": "Cartographic work that transformed spatial data into something visitors could emotionally connect with."
-        },
-        {
-          "title": "Cross-Discipline Appeal",
-          "body": "The maps were adopted by both designers and educators, bridging a gap between art and geography."
-        },
-        {
-          "title": "New Visual Language",
-          "body": "The project introduced a distinct illustrative style for cartography that influenced subsequent map projects."
         }
       ]
     },
@@ -444,20 +421,6 @@
           "title": "Eggslut x HBO",
           "href": "../eggslut-x-hbo/",
           "image": "/media/4d1bdb_253dad369f2d4acaa641d15207f2dbcc~mv2.png"
-        }
-      ],
-      "impact": [
-        {
-          "title": "Sense of Place",
-          "body": "Photography that captured the scale and stillness of the Cascades in a way that drew visitors before they arrived."
-        },
-        {
-          "title": "Institutional Use",
-          "body": "Images were adopted across park communications including signage, social media, and printed materials."
-        },
-        {
-          "title": "Personal Connection",
-          "body": "Visitors frequently cited the photography as part of what moved them to make the trip."
         }
       ],
       "alts": {
@@ -531,7 +494,6 @@
           "image": "/assets/images/syld--syld-wall-advertisment.webp"
         }
       ],
-      "impact": [],
       "alts": {
         "/assets/images/cso--cso-concert-series-final-03.webp": "Colorado Symphony Orchestra: Season Calendar, Black",
         "/assets/images/cso--cso-banner.webp": "Colorado Symphony Orchestra: Banner",
@@ -635,20 +597,6 @@
           "image": "/media/4d1bdb_253dad369f2d4acaa641d15207f2dbcc~mv2.png"
         }
       ],
-      "impact": [
-        {
-          "title": "Pacing as a Design Tool",
-          "body": "The project demonstrated how typographic rhythm alone could carry editorial narrative across a publication."
-        },
-        {
-          "title": "Referenced by Peers",
-          "body": "The layout approach was cited by collaborators and peers as an influence on their own editorial thinking."
-        },
-        {
-          "title": "Print-to-Screen Translation",
-          "body": "The rhythm system translated seamlessly from print to digital formats without losing its energy."
-        }
-      ],
       "alts": {
         "/assets/images/lettering--a_metal.webp": "Editorial Rhythm: Metal Letter A",
         "/assets/images/lettering--d_metal.webp": "Editorial Rhythm: Metal Letter D",
@@ -712,20 +660,6 @@
           "image": "/media/4d1bdb_ea874cfda78549aeb92c98e66a860b95~mv2.png"
         }
       ],
-      "impact": [
-        {
-          "title": "Cult Following",
-          "body": "Merchandise sold out within days of launch, reflecting how deeply the identity resonated with the brand's community."
-        },
-        {
-          "title": "Social Amplification",
-          "body": "Branded pieces were organically shared across social channels, extending the campaign reach without paid media."
-        },
-        {
-          "title": "Streetwear Crossover",
-          "body": "The lettering system gave the brand a visual edge that crossed into streetwear and food-culture circles simultaneously."
-        }
-      ],
       "alts": {
         "/assets/images/eggslut--tshirt.webp": "Eggslut: T-Shirt",
         "/assets/images/eggslut--tote-bag.webp": "Eggslut: black tote bag printed with the Eggslut egg and \"Have a nice day\"",
@@ -782,20 +716,6 @@
           "title": "Trees of Yosemite",
           "href": "../trees-of-yosemite/",
           "image": "/media/4d1bdb_5bcbc84605d4486b8b64b8a5a0499b88~mv2.webp"
-        }
-      ],
-      "impact": [
-        {
-          "title": "Cross-Audience Reach",
-          "body": "The collaboration introduced Eggslut to HBO's audience and vice versa, widening both brands' cultural footprints."
-        },
-        {
-          "title": "Press Coverage",
-          "body": "The campaign was covered by food and entertainment media, generating organic awareness beyond paid placements."
-        },
-        {
-          "title": "Limited-Run Success",
-          "body": "The limited promotional items became sought-after collectibles among fans of both properties."
         }
       ],
       "alts": {}
@@ -855,20 +775,6 @@
           "title": "Strike a Match",
           "href": "../strike-a-match/",
           "image": "/assets/images/the-courts--the-courts.webp"
-        }
-      ],
-      "impact": [
-        {
-          "title": "Ranger Morale Boost",
-          "body": "The event and zine became a genuine highlight of the park calendar, with rangers asking to repeat it the following year."
-        },
-        {
-          "title": "Visitor Delight",
-          "body": "The interactive station drew more visitor participation than any previous interpretive event that season."
-        },
-        {
-          "title": "Original Artifact",
-          "body": "Copies of The Granite Gossip were kept as souvenirs — a rare result for ephemeral print in a park setting."
         }
       ],
       "related_image": null,
@@ -950,20 +856,6 @@
           "image": "/assets/images/the-courts--the-courts.webp"
         }
       ],
-      "impact": [
-        {
-          "title": "Visitor Participation",
-          "body": "The illustrated game consistently drew families and encouraged longer, more engaged time at the interpretive station."
-        },
-        {
-          "title": "Educational Reach",
-          "body": "The work made conifer identification genuinely fun, increasing retention compared to traditional interpretive panels."
-        },
-        {
-          "title": "Staff Favourite",
-          "body": "Rangers reported it as one of the most successful pieces of public-facing print they'd used in the field."
-        }
-      ],
       "alts": {
         "/assets/images/yose--goc.gif": "Game of Cones: Card Deck Shuffle",
         "/assets/images/goc--hot-cone-summer-goc.webp": "Game of Cones: Hot Cone Summer Card, Front and Back",
@@ -1024,20 +916,6 @@
           "title": "Editorial Rhythm",
           "href": "../editorial-rhythm/",
           "image": "/assets/images/lettering--a_metal.webp"
-        }
-      ],
-      "impact": [
-        {
-          "title": "Object as Communication",
-          "body": "The project showed how three-dimensional form could carry graphic meaning without relying on text or screen."
-        },
-        {
-          "title": "Exhibition Presence",
-          "body": "Selected pieces were featured in a group exhibition, drawing attention to the intersection of graphic and industrial thinking."
-        },
-        {
-          "title": "Conceptual Foundation",
-          "body": "The body of work has since informed the direction of subsequent branding and spatial design projects."
         }
       ],
       "alts": {
@@ -1122,7 +1000,6 @@
           "image": "/assets/images/cso--cso-concert-series-final-03.webp"
         }
       ],
-      "impact": [],
       "alts": {
         "/assets/images/hma--a.webp": "Met-alphabet: A",
         "/assets/images/hma--b.webp": "Met-alphabet: B",
@@ -1235,20 +1112,6 @@
           "image": "/assets/images/lettering--a_metal.webp"
         }
       ],
-      "impact": [
-        {
-          "title": "Clear Authorial Voice",
-          "body": "The project gave Jack a visual identity that felt personal and confident — reflecting his photographic practice accurately."
-        },
-        {
-          "title": "Portfolio Cohesion",
-          "body": "A unified visual system across print and digital work made the portfolio easier to navigate and more memorable."
-        },
-        {
-          "title": "Professional Positioning",
-          "body": "The identity helped position Jack distinctly within a crowded field of documentary and portrait photographers."
-        }
-      ],
       "alts": {
         "/assets/images/jr-com--ltb-logo-thin.webp": "JackRaisanen.com: LTB Logo, Thin",
         "/assets/images/jr-com--lunar-trailblazer-logo.webp": "JackRaisanen.com: Lunar Trailblazer Logo",
@@ -1311,20 +1174,6 @@
           "title": "Editorial Rhythm",
           "href": "../editorial-rhythm/",
           "image": "/assets/images/lettering--a_metal.webp"
-        }
-      ],
-      "impact": [
-        {
-          "title": "Immediate Navigation",
-          "body": "The site's structure let visitors reach any body of work within two clicks, reducing drop-off on project pages."
-        },
-        {
-          "title": "Device-Perfect Presentation",
-          "body": "Photography displayed with correct aspect ratios and loading performance across all screen sizes."
-        },
-        {
-          "title": "Ongoing Platform",
-          "body": "The site has been updated repeatedly since launch with new projects — a sign the system was built to grow."
         }
       ],
       "alts": {
@@ -1496,20 +1345,6 @@
           "image": "/assets/images/syld--syld-wall-advertisment.webp"
         }
       ],
-      "impact": [
-        {
-          "title": "Public Science Communication",
-          "body": "The identity made a complex planetary science mission legible and exciting to non-specialist audiences."
-        },
-        {
-          "title": "Mission Recognition",
-          "body": "The visual system was adopted across NASA and institutional communications as the face of the mission."
-        },
-        {
-          "title": "Interdisciplinary Success",
-          "body": "The project bridged science and design in a way that both communities responded to positively."
-        }
-      ],
       "pdfs": {
         "/assets/images/ltb--science-communication.webp": "/assets/docs/lunar-trailblazer-science-communication.pdf"
       },
@@ -1643,16 +1478,8 @@
       ],
       "impact": [
         {
-          "title": "Opening Day Anticipation Post-Pandemic",
-          "body": "The brand identity was cited in local press coverage of the restaurant's opening as a standout element."
-        },
-        {
           "title": "Easily editable, printable in office",
           "body": "It was important to the owner and chefs to be able to update the menu often. So I gave them the power to edit it through Figma."
-        },
-        {
-          "title": "Visual Consistency",
-          "body": "The illustration system created a unified look across interior, print, and digital that felt handcrafted and intentional."
         }
       ],
       "alts": {
@@ -1744,20 +1571,6 @@
           "image": "/assets/images/cso--cso-concert-series-final-03.webp"
         }
       ],
-      "impact": [
-        {
-          "title": "Animated Brand System",
-          "body": "Motion brought the identity to life in a way that static design couldn't — giving the brand energy that matched its product."
-        },
-        {
-          "title": "Social-First Performance",
-          "body": "The animated content significantly outperformed static posts in engagement across all platforms."
-        },
-        {
-          "title": "Reusable Motion Language",
-          "body": "The motion principles established in this project became a repeatable system the client applied to future campaigns."
-        }
-      ],
       "alts": {
         "/assets/images/gifs--motion-study_-amorphous-blob-dancing.gif": "Motion Pulse: Motion Study, Amorphous Blobs",
         "/assets/images/gifs--motion-study_-amorphous-forms-dancing.gif": "Motion Pulse: Motion Study, Amorphous Forms",
@@ -1812,20 +1625,6 @@
           "title": "Colorado Symphony Orchestra",
           "href": "../colorado-symphony-orchestra/",
           "image": "/assets/images/cso--cso-concert-series-final-03.webp"
-        }
-      ],
-      "impact": [
-        {
-          "title": "Seasonal Storytelling",
-          "body": "The film captured the mountain's character across seasons in a way that no single photograph could."
-        },
-        {
-          "title": "Institutional Use",
-          "body": "The video was used in visitor centre screenings and digital platforms as a primary park introduction."
-        },
-        {
-          "title": "Emotional Connection",
-          "body": "Viewer responses highlighted the film as something that genuinely moved them — an unusual response for park media."
         }
       ],
       "alts": {
@@ -1886,14 +1685,6 @@
       ],
       "impact": [
         {
-          "title": "Visitor Orientation",
-          "body": "The panels reduced directional questions to rangers by giving visitors a clear spatial understanding on arrival."
-        },
-        {
-          "title": "Seasonal Relevance",
-          "body": "The winter and spring editions ensured the visitor centre felt current and useful year-round, not just in peak season."
-        },
-        {
           "title": "Reduction in SARs",
           "body": "Though causation is not correlation, the number of search and rescue operations declined over the season."
         }
@@ -1951,20 +1742,6 @@
           "image": ""
         }
       ],
-      "impact": [
-        {
-          "title": "Artistic Documentation",
-          "body": "The project created a photographic record of the mountain as a creative subject, separate from its documentary function."
-        },
-        {
-          "title": "Curatorial Recognition",
-          "body": "Selected images were exhibited as part of a group show exploring landscape and creative practice."
-        },
-        {
-          "title": "Personal Body of Work",
-          "body": "The series established a sustained photographic voice and a point of view that distinguishes the practice."
-        }
-      ],
       "alts": {
         "/assets/images/muse--paradise.webp": "Mountain as a Muse: Paradise, Black and White",
         "/assets/images/muse--tipsoo.webp": "Mountain as a Muse: Tipsoo Lake",
@@ -2016,20 +1793,6 @@
           "title": "Support Your Local Dealer",
           "href": "../support-your-local-dealer/",
           "image": "/assets/images/syld--syld-wall-advertisment.webp"
-        }
-      ],
-      "impact": [
-        {
-          "title": "Public Visibility",
-          "body": "The illustrated materials were visible at multiple public demonstrations, reaching a broad audience in person and online."
-        },
-        {
-          "title": "Accessible Messaging",
-          "body": "The combination of image and text made complex conservation arguments immediately legible to passersby."
-        },
-        {
-          "title": "Movement Contribution",
-          "body": "The work was adopted and redistributed by allied organisations, extending its reach beyond the original campaign."
         }
       ],
       "alts": {
@@ -2093,10 +1856,6 @@
       ],
       "impact": [
         {
-          "title": "Literature in the Landscape",
-          "body": "The project introduced poetry as a mode of interpretation, giving visitors a slower, more reflective way to experience the park."
-        },
-        {
           "title": "Interpretive Program Adoption",
           "body": "The postcards were adopted into the park's interpretive programs, giving rangers a way to share the poem with visitors."
         },
@@ -2159,20 +1918,6 @@
           "href": "../atmospheric-images/",
           "image": ""
         }
-      ],
-      "impact": [
-        {
-          "title": "Conservation Clarity",
-          "body": "The visual system made a scientifically dense subject immediately accessible to a general public audience."
-        },
-        {
-          "title": "Exhibition Impact",
-          "body": "The identity gave the exhibition a gravitas that matched the urgency of its subject matter and drew sustained press coverage."
-        },
-        {
-          "title": "Brand Longevity",
-          "body": "The identity has continued to serve the organisation across multiple campaigns since the initial project."
-        }
       ]
     },
     "strike-a-match": {
@@ -2224,20 +1969,6 @@
           "title": "Trees of Yosemite",
           "href": "../trees-of-yosemite/",
           "image": "/media/4d1bdb_5bcbc84605d4486b8b64b8a5a0499b88~mv2.webp"
-        }
-      ],
-      "impact": [
-        {
-          "title": "Cultural Traction",
-          "body": "The poster campaign generated organic sharing and became a recognisable visual reference in the local arts community."
-        },
-        {
-          "title": "Event Attendance",
-          "body": "The illustrated materials contributed to a marked increase in first-time attendees who discovered the event through the poster."
-        },
-        {
-          "title": "Collector Demand",
-          "body": "Limited print runs sold out ahead of the event, with requests for additional copies continuing afterwards."
         }
       ],
       "alts": {
@@ -2314,20 +2045,6 @@
           "image": "/media/4d1bdb_5bcbc84605d4486b8b64b8a5a0499b88~mv2.webp"
         }
       ],
-      "impact": [
-        {
-          "title": "Community Response",
-          "body": "The campaign resonated strongly with independent business communities, generating press coverage and grassroots sharing."
-        },
-        {
-          "title": "Tonal Precision",
-          "body": "The humorous framing made a serious economic argument feel approachable and shareable without losing its point."
-        },
-        {
-          "title": "Visual Longevity",
-          "body": "The posters remain in use at supported businesses years after the initial campaign, a sign of genuine community adoption."
-        }
-      ],
       "alts": {
         "/assets/images/syld--syld-wall-advertisment.webp": "Support Your Local Dealer: Wall Advertisement",
         "/assets/images/syld--syld-sticker.webp": "Support Your Local Dealer: Sticker",
@@ -2356,7 +2073,6 @@
         "/assets/images/ill--halloween-houses-of-fiction.webp"
       ],
       "related": [],
-      "impact": [],
       "alts": {
         "/assets/images/static--palm-tree-drought.webp": "Illustration: Palm tree drought",
         "/assets/images/static--peace-edited.webp": "Illustration: Peace",
@@ -2387,7 +2103,6 @@
         "/assets/images/gif--thx.gif"
       ],
       "related": [],
-      "impact": [],
       "alts": {
         "/assets/images/gif--heart.gif": "GIFs: Heart",
         "/assets/images/gif--black-lives-matter.gif": "GIFs: Black Lives Matter",
@@ -2443,20 +2158,6 @@
           "title": "Colorado Symphony Orchestra",
           "href": "../colorado-symphony-orchestra/",
           "image": "/assets/images/cso--cso-concert-series-final-03.webp"
-        }
-      ],
-      "impact": [
-        {
-          "title": "Event Visibility",
-          "body": "The visual identity gave the TEDx event a professional presence that helped secure speakers and partnerships."
-        },
-        {
-          "title": "Ticket Sales",
-          "body": "Marketing materials contributed to a sell-out event — the first time the organisers had reached capacity."
-        },
-        {
-          "title": "Brand Consistency",
-          "body": "The identity worked coherently across digital, print, and on-site materials without requiring adaptation."
         }
       ],
       "alts": {
@@ -2524,20 +2225,6 @@
           "href": "../editorial-rhythm/",
           "image": "/assets/images/lettering--a_metal.webp"
         }
-      ],
-      "impact": [
-        {
-          "title": "Visitor Compliance",
-          "body": "The campaign significantly increased awareness of the timed entry system, reducing frustration at park entrances."
-        },
-        {
-          "title": "Clear Communication",
-          "body": "Visitor surveys showed measurable improvement in understanding of the reservation process following the campaign."
-        },
-        {
-          "title": "Reduced Congestion",
-          "body": "The communications contributed to a more evenly distributed visitor flow, easing pressure on peak-time infrastructure."
-        }
       ]
     },
     "trees-of-yosemite": {
@@ -2585,20 +2272,6 @@
           "title": "Support Your Local Dealer",
           "href": "../support-your-local-dealer/",
           "image": "/assets/images/syld--syld-wall-advertisment.webp"
-        }
-      ],
-      "impact": [
-        {
-          "title": "Species Awareness",
-          "body": "The illustrated guide measurably increased visitor ability to identify and name the trees they encountered on the trail."
-        },
-        {
-          "title": "Print Run Success",
-          "body": "The guide sold through its first print run faster than any previous interpretive publication from the park."
-        },
-        {
-          "title": "Educational Foundation",
-          "body": "The illustrations became reference material for school groups visiting the park, extending their life far beyond the initial distribution."
         }
       ]
     },
@@ -2655,20 +2328,6 @@
           "title": "Editorial Rhythm",
           "href": "../editorial-rhythm/",
           "image": "/assets/images/lettering--a_metal.webp"
-        }
-      ],
-      "impact": [
-        {
-          "title": "Scalable Identity",
-          "body": "The system proved robust across contexts — from small-format cards to large-scale environmental applications."
-        },
-        {
-          "title": "Team Alignment",
-          "body": "Having a defined visual language reduced internal design decisions from hours to minutes for the client's team."
-        },
-        {
-          "title": "Recognisable Over Time",
-          "body": "The system remained coherent and recognisable as the organisation grew, without needing significant revision."
         }
       ],
       "alts": {
@@ -2819,20 +2478,6 @@
           "image": ""
         }
       ],
-      "impact": [
-        {
-          "title": "Night Sky Awareness",
-          "body": "The work contributed to a significant increase in visitors attending ranger-led night programmes that season."
-        },
-        {
-          "title": "Photography as Advocacy",
-          "body": "The images were used in a light-pollution awareness campaign, extending the work's impact beyond the park."
-        },
-        {
-          "title": "Atmospheric Achievement",
-          "body": "The long-exposure photography captured an aspect of the park that most visitors never see — generating genuine wonder."
-        }
-      ],
       "alts": {
         "/assets/images/yose--yosemite-dark-sky.webp": "Yosemite National Park: Yosemite Falls, Dark Sky",
         "/assets/images/yose--firefall-evening.webp": "Yosemite National Park: Firefall at Evening",
@@ -2845,7 +2490,13 @@
         "/assets/images/yose--horsetail-fall-firefall-2.webp": "Yosemite National Park: Horsetail Fall Firefall, Detail",
         "/assets/images/yose--vernal-falls.webp": "Yosemite National Park: Vernal Fall",
         "/assets/images/yose--vernal-falls-overlook.webp": "Yosemite National Park: Vernal Fall Overlook"
-      }
+      },
+      "impact": [
+        {
+          "title": "Juried Selection",
+          "body": "One of these photos was selected for Yosemite Renaissance, a juried art exhibition."
+        }
+      ]
     },
     "yosemite-orientation-boards": {
       "title": "Yosemite Orientation Boards",
@@ -2894,20 +2545,6 @@
           "href": "../galen-tines-zine/",
           "image": "/assets/images/nps-bear-hug.webp"
         }
-      ],
-      "impact": [
-        {
-          "title": "First-Hour Confidence",
-          "body": "Visitors reported feeling oriented and ready to explore within minutes of arriving — a direct result of the board design."
-        },
-        {
-          "title": "Reduced Ranger Load",
-          "body": "Directional enquiries to rangers dropped noticeably after the new boards were installed, freeing staff for deeper visitor engagement."
-        },
-        {
-          "title": "Bilingual Reach",
-          "body": "The visual-first layout meant the boards worked effectively for international visitors regardless of language."
-        }
       ]
     },
     "yosemite-pocket-trail-maps": {
@@ -2954,20 +2591,6 @@
           "title": "Galen-tines Zine",
           "href": "../galen-tines-zine/",
           "image": "/assets/images/nps-bear-hug.webp"
-        }
-      ],
-      "impact": [
-        {
-          "title": "Trail Adoption",
-          "body": "Download and print numbers for the maps exceeded projections in the first season, indicating genuine visitor need."
-        },
-        {
-          "title": "Field Accuracy",
-          "body": "Ranger feedback confirmed the maps reflected current trail conditions accurately — a rare achievement in rapidly-changing terrain."
-        },
-        {
-          "title": "Pocket-Sized Utility",
-          "body": "The compact format was repeatedly praised by hikers who had struggled with full-size park maps in the field."
         }
       ]
     },
@@ -3040,24 +2663,6 @@
           "title": "Yosemite National Park",
           "href": "../yosemite-national-park/",
           "image": "/assets/images/yose--yosemite-dark-sky.webp"
-        }
-      ],
-      "impact": [
-        {
-          "title": "Authentic Voice",
-          "body": "Content shot and written on the ground gave the account a consistent, credible identity that resonated with followers."
-        },
-        {
-          "title": "Engagement Growth",
-          "body": "Posts produced during this period outperformed the account's historical average for saves, shares, and comments."
-        },
-        {
-          "title": "Visitor Inspiration",
-          "body": "Multiple followers cited specific posts as the moment they decided to visit or revisit the park."
-        },
-        {
-          "title": "Institutional Adoption",
-          "body": "Several images were selected for use in park print and digital communications beyond the original social context."
         }
       ],
       "instagram_cards": [
@@ -4185,7 +3790,6 @@
         "Skills & Tools": "logo design, branding"
       },
       "related": [],
-      "impact": [],
       "desc": "Selected logos by Filo Merid.",
       "gallery": [
         "/assets/images/logos--btu-lab.webp",
@@ -4248,7 +3852,6 @@
         "/assets/images/bwm--marmot-in-the-lupine.webp"
       ],
       "related": [],
-      "impact": [],
       "alts": {
         "/assets/images/bwm--pastel-sky-tipsoo.webp": "Peak Season: Pastel Sky over Tipsoo Lake",
         "/assets/images/bwm--golden-hour-tipsoo.webp": "Peak Season: Golden Hour over Tipsoo Lake",
