@@ -356,7 +356,7 @@ function renderStorySheet(title, story, meta, inspo = [], key = "story") {
   const paras = story.map((it) => {
     if (typeof it === "string") {
       const cls = firstDone ? "" : ' class="first"'; firstDone = true;
-      return `        <p${cls}>${esc(it).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, t, u) => /^https?:/.test(u) ? `<a href="${u}" target="_blank" rel="noopener">${t}</a>` : `<a href="${u}">${t}</a>`)}</p>`;
+      return `        <p${cls}>${esc(it).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, t, u) => /^https?:/.test(u) ? `<a href="${u}" target="_blank" rel="noopener">${t}</a>` : `<a href="${u}">${t}</a>`).replace(/\*([^*\s][^*]*?)\*/g, "<em>$1</em>")}</p>`;
     }
     if (it.inspiration) { inspoUsed = true; return inspoHtml; }
     if (it.h) return `        <h3 class="cs-read__h">${esc(it.h)}</h3>`;
