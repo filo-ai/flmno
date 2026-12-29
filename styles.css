@@ -4528,3 +4528,6 @@ html:root:root { --banner-h: 0px; }
 :root .work-item > .logo-tile { margin-bottom: 0 !important; }
 .about-copy-block .body-copy + .body-copy { margin-top: .85em; }
 .about-copy-block .body-copy em { font-weight: inherit !important; font-style: normal !important; }
+/* A-to-B scribble now introduces the contact section */
+#contact .scribble-section { min-height: auto; padding: 0 0 clamp(16px, 3vw, 32px); display: grid; place-items: center; }
+#contact .scribble-svg { width: min(100%, 360px); max-height: 250px; overflow: visible; }
