@@ -1790,17 +1790,18 @@
     },
     "nps-waysides": {
       "title": "NPS Waysides",
-      "teaser": "Refill to refresh. Reuse to protect.",
+      "teaser": "For a mountain famous for its glaciers, water was scarce.",
       "story": [
-        "For a mountain famous for its glaciers, water was scarce.",
-        "Mount Rainier has only a handful of water spigots, and about two million visitors, plus employees and the public, depending on them. Zero Waste Washington, a nonprofit, knew how short the park was on spigots and funded this project.",
-        "The timing was anything but easy. The Pacific Northwest was in a string of droughts, and winter after winter left scant snowpack, straining the water facilities on the mountain. It hit fever pitch on a Saturday in September, easily the busiest weekend on record, when Paradise had zero water flowing. Long story short: a disastrous surprise, and a reality that fills the park with dread.",
-        "Of course, there’s nuance. There’s plenty of water. Getting to it is the hard part. The park’s infrastructure is decades old, and glacier-fed rivers can clog even the best filters, which makes them a difficult and expensive option. It’ll be another decade before the park can tap a different supply.",
-        "Until then, how do you tell people there’s water right here, that it’s desperately needed, and that there’s a growing chance demand will outlast supply? That’s where I came in.",
-        "We piloted the first wayside at Longmire, where the risk of running dry is lower than in the subalpine zones.",
-        "Copywriting was the hardest part. Yes, there’s water in this park. No, it’s not unlimited. I also had to help visitors understand that a changing climate is thinning the snowpack, without ever saying “climate change.” Under the administration’s [order to strip interpretive media of anything that “disparages Americans,”](https://www.wlrn.org/government-politics/2025-07-24/trump-told-park-workers-to-report-displays-that-disparage-americans-heres-what-they-flagged) those words were off the table.",
-        "It demanded diplomacy. The nonprofit wanted far more text. My colleagues worried about telling the public the park’s water future was uncertain when plans for another supply were barely in development. And all of us had opinions on which bear photo was best.",
-        "It also meant fitting a lot into very little. Harpers Ferry Center’s guidelines give park waysides their distinctive style, and a wayside has to make its point in 40 seconds. The image had to be magnetic and relevant, with wildlife interacting with water. One photo is mine. For the other, I went hunting for stock of wildlife drinking water, a niche I thoroughly enjoyed. Every word had to count, and Spanish got equal billing with English.",
+        "Paradise ran dry.",
+        "On a Saturday in September, easily the busiest weekend on record, the water at Paradise stopped flowing. Not slowed. Stopped. Long story short: a disastrous surprise, and one the park has dreaded repeating ever since.",
+        "Funny thing about a mountain wrapped in glaciers: water is what it’s short on. A string of droughts had left the Pacific Northwest with winter after winter of scant snowpack, and the park’s water facilities were feeling the strain. Meanwhile, about two million visitors, plus employees and the public, were all counting on a handful of spigots.",
+        "The water is out there. Reaching it is another story. The park’s infrastructure is decades old, and glacier-fed rivers can clog even the best filters, which makes them a difficult and expensive option. A new supply is still about a decade away.",
+        "Enter Zero Waste Washington. The nonprofit knew how short the park was on spigots and funded a wayside to stand beside one. Which raised a tricky question: how do you invite people to fill up at a spigot that’s desperately needed, while warning them that demand may outlast supply? Come and get it, but go easy.",
+        "That’s where I came in.",
+        "We started small, with a pilot at Longmire, where the risk of running dry is lower than up in the subalpine zones.",
+        "The copy was the toughest nut to crack. Yes, there’s water in this park. No, it’s not unlimited. And the reason the snowpack keeps thinning? I couldn’t name it. Under the administration’s [order to strip interpretive media of anything that “disparages Americans,”](https://www.wlrn.org/government-politics/2025-07-24/trump-told-park-workers-to-report-displays-that-disparage-americans-heres-what-they-flagged) the words “climate change” were off the table. The sign had to make the point without saying them.",
+        "Then came the diplomacy. The nonprofit wanted far more text. My colleagues worried about telling the public the park’s water future was uncertain when plans for another supply were barely in development. And everyone, and I mean everyone, had a favorite bear photo.",
+        "All of it had to fit on one panel. Harpers Ferry Center’s guidelines give park waysides their unmistakable look, and a wayside gets about 40 seconds to make its case. That meant a magnetic image of wildlife interacting with water: one photo I took, and one stock image I went hunting for, because “wildlife drinking water” turns out to be a delightfully niche search. It meant making every word count. And it meant Spanish standing shoulder to shoulder with English.",
         {
           "tour": {
             "img": "/assets/images/way--water-spigot-thirsty.webp",
@@ -1846,8 +1847,8 @@
             ]
           }
         },
-        "Six tribes are associated with the mountain. With the pilot at Longmire, along the Nisqually River, we focused on Lushootseed, the language of the Nisqually Indian Tribe, who call themselves the People of the River, People of the Grass. I reached out to the tribe’s language school for ideas on weaving the language in without translating the whole wayside, which would have been far more words than could ever fit. Together we arrived at solutions that best fit the story.",
-        "A lot of demands, a small space and a short clock. Round after round of iterations later, I was thrilled to meet the challenge: a high-quality wayside that visitors and the nonprofit alike could experience and enjoy."
+        "One more voice belonged on this sign. Six tribes are associated with the mountain, and with the pilot sitting along the Nisqually River, we focused on Lushootseed, the language of the Nisqually Indian Tribe, the People of the River, People of the Grass. I reached out to the tribe’s language school for ideas on weaving the language in, since translating the whole wayside would have meant far more words than could ever fit. Together, we found solutions that fit the story.",
+        "A lot of demands, a little panel and a short clock. Round after round of iterations later, we had a wayside that visitors and the nonprofit alike could experience and enjoy. Challenge accepted, and met."
       ],
       "meta": {
         "Client": "Mount Rainier National Park",
