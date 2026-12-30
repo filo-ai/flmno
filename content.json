@@ -1805,32 +1805,38 @@
         "Then came auditions. The Duwamish students surveyed which animal to feature, and it came down to two finalists: bears and marmots. But the nonprofit’s biggest requirement was an animal drinking water, and the marmots missed their cue. Ursus americanus took the solo. One photo is mine. For the others, I went hunting for stock, because “wildlife drinking water” turns out to be a delightfully niche search.",
         {
           "tour": {
-            "img": "/assets/images/way--water-spigot-thirsty.webp",
+            "img": "/assets/images/way--waysides-panel.webp",
             "stops": [
               {
                 "x": 0.5,
                 "y": 0.5,
                 "w": 1,
-                "cap": "Water Spigot Wayside, Longmire",
+                "cap": "Taste the Mountain",
                 "full": true
               },
               {
                 "x": 0.5,
-                "y": 0.12,
+                "y": 0.09,
                 "w": 0.95,
                 "cap": "English and Spanish, equal billing"
               },
               {
                 "x": 0.5,
-                "y": 0.21,
+                "y": 0.24,
                 "w": 0.95,
                 "cap": "Every word has to count"
               },
               {
-                "x": 0.42,
-                "y": 0.43,
-                "w": 0.6,
+                "x": 0.45,
+                "y": 0.55,
+                "w": 0.55,
                 "cap": "Wildlife, meet water"
+              },
+              {
+                "x": 0.5,
+                "y": 0.95,
+                "w": 1,
+                "cap": "Speak in Lushootseed"
               },
               {
                 "x": 0.5,
@@ -1854,9 +1860,9 @@
         "Skills & Tools": "—"
       },
       "gallery": [
-        "/assets/images/way--water-spigot-thirsty.webp",
-        "/assets/images/way--water-spigot-taste.webp",
-        "/assets/images/way--black-bear-meadow.webp"
+        "/assets/images/way--waysides-trio.webp",
+        "/assets/images/way--waysides-bear-sunrise.webp",
+        "/assets/images/way--waysides-bear-in-water-2.webp"
       ],
       "related": [
         {
@@ -1881,9 +1887,10 @@
         }
       ],
       "alts": {
-        "/assets/images/way--water-spigot-thirsty.webp": "NPS Waysides: Water spigot wayside, “Thirsty? There’s an easier way!” in English and Spanish",
-        "/assets/images/way--water-spigot-taste.webp": "NPS Waysides: Water spigot wayside, “Taste the Mountain”",
-        "/assets/images/way--black-bear-meadow.webp": "NPS Waysides: A black bear wades through sunlit water in a subalpine meadow"
+        "/assets/images/way--waysides-trio.webp": "NPS Waysides: Three versions of “Taste the Mountain” side by side, each with a different bear",
+        "/assets/images/way--waysides-bear-sunrise.webp": "NPS Waysides: “Taste the Mountain” wayside with a bear silhouetted at sunrise",
+        "/assets/images/way--waysides-bear-in-water-2.webp": "NPS Waysides: “Taste the Mountain” wayside with a bear in sunlit water, beside a doorway",
+        "/assets/images/way--waysides-panel.webp": "NPS Waysides: “Taste the Mountain / Saboree la Montaña” wayside with Lushootseed words"
       }
     },
     "mountain-as-a-muse": {
