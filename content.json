@@ -1799,8 +1799,6 @@
         "Years earlier, before anyone had reason to worry, Zero Waste Washington had funded new waterlines, spigots, bottle stations and a wayside to stand beside one. The brief was cheerful: here’s water, fill up. By the time it reached me, it had curdled into something closer to a paradox. I was to advertise a spigot in a park that might run out of water. Come and get it, but go easy.",
         "We started small, with a pilot at Longmire, where the odds of running dry are kinder than up in the subalpine zones.",
         "The constraints arrived the way constraints do, all at once. Harpers Ferry Center, which sets the rules for park waysides, gives a sign about forty seconds before its reader wanders off, and a generous but limited 24-by-36-inch panel had to make its case in that time. Spanish would share the headline as an equal, not a footnote: “Taste the Mountain,” “Saboree la Montaña.” The nonprofit wanted more words. My colleagues wanted fewer worries; telling the public the park’s water future was uncertain, with a new supply barely on the drawing board, struck some as unwise.",
-        "And the one explanation that would have made sense of it all was off the table. Under an [order to scrub interpretive media of anything that “disparages Americans,”](https://www.nytimes.com/2025/07/22/climate/trump-national-park-service-history-changes.html) “climate change” had become unprintable. The sign settles for “when light winters pair with increasingly extreme summers,” which says it without saying it. Every stakeholder had an opinion. My job was to strike a balance and keep them all in harmony.",
-        "Casting fell to Duwamish high school students working with Zero Waste Washington, who put it to a survey: bears or marmots. The nonprofit had one condition, that the animal be drinking water, and the marmots couldn’t oblige. Ursus americanus got the part. Which bear was another matter. One photo is mine; for the others I went looking for stock and learned that “wildlife drinking water” is a niche search. A rather delightful niche.",
         {
           "tour": {
             "img": "/assets/images/way--waysides-panel.webp",
@@ -1819,22 +1817,10 @@
                 "cap": "English and Spanish, equal billing"
               },
               {
-                "x": 0.5,
-                "y": 0.24,
-                "w": 0.95,
+                "x": 0.27,
+                "y": 0.2,
+                "w": 0.5,
                 "cap": "Every word has to count"
-              },
-              {
-                "x": 0.45,
-                "y": 0.55,
-                "w": 0.55,
-                "cap": "Wildlife, meet water"
-              },
-              {
-                "x": 0.5,
-                "y": 0.95,
-                "w": 1,
-                "cap": "Speak in Lushootseed"
               },
               {
                 "x": 0.5,
@@ -1846,7 +1832,87 @@
             ]
           }
         },
+        "And the one explanation that would have made sense of it all was off the table. Under an [order to scrub interpretive media of anything that “disparages Americans,”](https://www.nytimes.com/2025/07/22/climate/trump-national-park-service-history-changes.html) “climate change” had become unprintable. The sign settles for “when light winters pair with increasingly extreme summers,” which says it without saying it. Every stakeholder had an opinion. My job was to strike a balance and keep them all in harmony.",
+        "Casting fell to Duwamish high school students working with Zero Waste Washington, who put it to a survey: bears or marmots. The nonprofit had one condition, that the animal be drinking water, and the marmots couldn’t oblige. Ursus americanus got the part. Which bear was another matter. One photo is mine; for the others I went looking for stock and learned that “wildlife drinking water” is a niche search. A rather delightful niche.",
+        {
+          "tour": {
+            "img": "/assets/images/way--waysides-trio.webp",
+            "stops": [
+              {
+                "x": 0.5,
+                "y": 0.5,
+                "w": 1,
+                "cap": "One wayside, three bears",
+                "full": true
+              },
+              {
+                "x": 0.2,
+                "y": 0.56,
+                "w": 0.22,
+                "cap": "Silhouette at sunrise"
+              },
+              {
+                "x": 0.456,
+                "y": 0.56,
+                "w": 0.22,
+                "cap": "Wading a meadow pool"
+              },
+              {
+                "x": 0.74,
+                "y": 0.56,
+                "w": 0.25,
+                "cap": "Mid-splash"
+              },
+              {
+                "x": 0.5,
+                "y": 0.5,
+                "w": 1,
+                "cap": "Everyone had a favorite",
+                "full": true
+              }
+            ]
+          }
+        },
         "The pilot sits along the Nisqually River, so I wrote to the Nisqually Indian Tribe’s language school. A full translation would never fit, so together we chose four Lushootseed words to run through both languages: qʷuʔ (water), báqʷuʔ (ground snow), təqʷubəʔ (snowy mountain) and pədt’ás (winter). The panel signs off with an invitation: Speak in Lushootseed.",
+        {
+          "tour": {
+            "img": "/assets/images/way--waysides-bear-sunrise.webp",
+            "stops": [
+              {
+                "x": 0.5,
+                "y": 0.5,
+                "w": 1,
+                "cap": "Speak in Lushootseed",
+                "full": true
+              },
+              {
+                "x": 0.31,
+                "y": 0.25,
+                "w": 0.16,
+                "cap": "Four words, woven into the English"
+              },
+              {
+                "x": 0.446,
+                "y": 0.25,
+                "w": 0.16,
+                "cap": "And into the Spanish"
+              },
+              {
+                "x": 0.33,
+                "y": 0.735,
+                "w": 0.17,
+                "cap": "Decoded at the foot of the panel"
+              },
+              {
+                "x": 0.5,
+                "y": 0.5,
+                "w": 1,
+                "cap": "Set in a modified Frutiger",
+                "full": true
+              }
+            ]
+          }
+        },
         "There was, it turned out, exactly one Lushootseed font, and beside Frutiger, the typeface of the National Park Service, it looked like a guest who had misread the dress code. So I made another, modifying Monotype’s Frutiger. I studied the glyphs. I curated the marks. I aligned them. The language school was delighted, and the words now sit on the panel as if they had always been there.",
         "Setting Lushootseed alongside Frutiger? [Ask me for the font.](/#contact)",
         "The result is a single wayside, in three versions, that visitors, park colleagues and the nonprofit alike could live with, and maybe even enjoy.",
