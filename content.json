@@ -49,7 +49,8 @@
         "/assets/images/npsb--mushroom--young-fly-agaric.webp": "Fly agaric: A young fly agaric (Amanita muscaria) in the moss. NPS / Filo Merid",
         "/assets/images/npsb--mushroom--rangers.webp": "Rangers: Rangers checking their finds against a field guide. NPS Photo",
         "/assets/images/npsb--mushroom--hand-lens.webp": "Hand lens: Small orange and gray mushrooms among the roots, with a hand lens for a closer look. NPS Photo",
-        "/assets/images/npsb--mushroom--mockup-clean.webp": "NPS Brochures: The Mushroom and Fungi Guide among forest plants"
+        "/assets/images/npsb--mushroom--mockup-clean.webp": "NPS Brochures: The Mushroom and Fungi Guide among forest plants",
+        "/assets/images/npsb--mushroom--amanita-mania.mp4": "Mushroom & Fungi Guide: Amanita Mania"
       },
       "guides": [
         {
@@ -393,6 +394,8 @@
         "/assets/images/coc--mountain-goat-sunrise.webp",
         "/assets/images/coc--paradise-inn-entrance.webp",
         "/assets/images/coc--sunrise-visitor-center.webp",
+        "/assets/images/coc--sunrise-snack-bar.webp",
+        "/assets/images/coc--sunrise-log-details.webp",
         "/assets/images/coc--beargrass.webp",
         "/assets/images/coc--western-tanager.webp",
         "/assets/images/coc--warbler.webp",
@@ -439,7 +442,9 @@
         "/assets/images/coc--sunrise-visitor-center.webp": "Cathedral of the Cascades: Sunrise Visitor Center",
         "/assets/images/coc--beargrass.webp": "Cathedral of the Cascades: Beargrass",
         "/assets/images/coc--western-tanager.webp": "Cathedral of the Cascades: Western Tanager",
-        "/assets/images/coc--warbler.webp": "Cathedral of the Cascades: Warbler"
+        "/assets/images/coc--warbler.webp": "Cathedral of the Cascades: Warbler",
+        "/assets/images/coc--sunrise-log-details.webp": "Cathedral of the Cascades: Sunrise Visitor Center Details",
+        "/assets/images/coc--sunrise-snack-bar.webp": "Cathedral of the Cascades: Sunrise Day Lodge"
       }
     },
     "colorado-symphony-orchestra": {
@@ -1661,7 +1666,8 @@
       },
       "gallery": [
         "/assets/images/jvc-panels--in-the-visitor-center.webp",
-        "/media/4d1bdb_eb1052fc503644618c930aace77ee373~mv2.jpg",
+        "/assets/images/jvc--panels-with-visitors.webp",
+        "/assets/images/jvc--panels-empty.webp",
         "/assets/images/jvc--three-panels.webp",
         "/assets/images/mora--tatoosh-black-and-white.webp",
         "/assets/images/muse--tipsoo-late-fall.webp",
@@ -1671,7 +1677,7 @@
         {
           "title": "Yosemite Pocket Trail Maps",
           "href": "../yosemite-pocket-trail-maps/",
-          "image": "/media/4d1bdb_9740de04a9dd4a17be4942b93ce846e5~mv2.jpg"
+          "image": "/assets/images/yose--maps-fanned.webp"
         },
         {
           "title": "Mountain as a Muse",
@@ -1696,7 +1702,8 @@
         }
       ],
       "alts": {
-        "/assets/images/jvc-panels--in-the-visitor-center.webp": "Plan Your Route, Winter Survival and Spring Safety panels on the wall of the Paradise Jackson Visitor Center, with visitors reading them"
+        "/assets/images/jvc-panels--in-the-visitor-center.webp": "Plan Your Route, Winter Survival and Spring Safety panels on the wall of the Paradise Jackson Visitor Center, with visitors reading them",
+        "/assets/images/jvc--panels-empty.webp": ""
       }
     },
     "mountain-as-a-muse": {
@@ -1736,7 +1743,7 @@
         {
           "title": "Mount Rainier Visitor Center",
           "href": "../mount-rainier-visitor-center-winter-and-spring-panels/",
-          "image": "/media/4d1bdb_eb1052fc503644618c930aace77ee373~mv2.jpg"
+          "image": "/assets/images/jvc--panels-with-visitors.webp"
         },
         {
           "title": "Atmospheric Images",
@@ -1860,7 +1867,7 @@
         {
           "title": "Mount Rainier Visitor Center",
           "href": "../mount-rainier-visitor-center-winter-and-spring-panels/",
-          "image": "/media/4d1bdb_eb1052fc503644618c930aace77ee373~mv2.jpg"
+          "image": "/assets/images/jvc--panels-with-visitors.webp"
         }
       ],
       "impact": [
@@ -2480,7 +2487,7 @@
         {
           "title": "Mount Rainier Visitor Center",
           "href": "../mount-rainier-visitor-center-winter-and-spring-panels/",
-          "image": "/media/4d1bdb_eb1052fc503644618c930aace77ee373~mv2.jpg"
+          "image": "/assets/images/jvc--panels-with-visitors.webp"
         },
         {
           "title": "Atmospheric Images",
@@ -2526,17 +2533,18 @@
         "Skills & Tools": "illustration, cartography, GIS, arcgis pro, illustrator, data acquisition, spatial analysis"
       },
       "gallery": [
-        "/media/4d1bdb_9740de04a9dd4a17be4942b93ce846e5~mv2.jpg",
-        "/media/4d1bdb_eb995d478f12451293d5bc72fca25f2f~mv2.png",
-        "/media/4d1bdb_c796bd72c405441f925145377aeade5f~mv2.png",
-        "/media/4d1bdb_c3b06b31797b405597fb2e213d1363ab~mv2.jpg",
-        "/media/4d1bdb_b86b7cb0a8ef41e180f720be0a03a469~mv2.jpg"
+        "/assets/images/yose--maps-fanned.webp",
+        "/assets/images/yose--map-unfolded.webp",
+        "/assets/images/yose--map-open-shadows.webp",
+        "/assets/images/yose--map-open-wide.webp",
+        "/assets/images/yose--maps-stack.webp",
+        "/assets/images/yose--map-in-light.webp"
       ],
       "related": [
         {
           "title": "Mount Rainier Visitor Center",
           "href": "../mount-rainier-visitor-center-winter-and-spring-panels/",
-          "image": "/media/4d1bdb_eb1052fc503644618c930aace77ee373~mv2.jpg"
+          "image": "/assets/images/jvc--panels-with-visitors.webp"
         },
         {
           "title": "Park Protest",
@@ -2553,7 +2561,10 @@
           "href": "../galen-tines-zine/",
           "image": "/assets/images/nps-bear-hug.webp"
         }
-      ]
+      ],
+      "alts": {
+        "/assets/images/yose--map-open-wide.webp": ""
+      }
     },
     "mount-rainier-social-media": {
       "title": "Mount Rainier Social Media",
