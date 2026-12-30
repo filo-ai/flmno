@@ -1788,6 +1788,52 @@
         "/assets/images/jvc--panel-deceptive-dangers.webp": "Deceptive Dangers! winter safety panel with hazards, a planning checklist and the ten essentials"
       }
     },
+    "nps-waysides": {
+      "title": "NPS Waysides",
+      "teaser": "Refill to refresh. Reuse to protect.",
+      "story": [
+        "A wayside for the water spigots at Mount Rainier, in English and Spanish.",
+        "Glaciers may crown the skyline, but the park’s water comes from each winter’s snowpack. Some years it’s abundant, some years it’s scarce. The sign asks visitors to refill a reusable bottle and help conserve a limited supply."
+      ],
+      "meta": {
+        "Client": "Mount Rainier National Park",
+        "Year": "2026",
+        "Role": "Design and copywriting",
+        "Skills & Tools": "—"
+      },
+      "gallery": [
+        "/assets/images/way--water-spigot-thirsty.webp",
+        "/assets/images/way--water-spigot-taste.webp",
+        "/assets/images/way--black-bear-meadow.webp"
+      ],
+      "related": [
+        {
+          "title": "Yosemite Pocket Trail Maps",
+          "href": "../yosemite-pocket-trail-maps/",
+          "image": "/assets/images/yose--maps-fanned.webp"
+        },
+        {
+          "title": "Mountain as a Muse",
+          "href": "../mountain-as-a-muse/",
+          "image": "/assets/images/muse--tipsoo.webp"
+        },
+        {
+          "title": "Yosemite National Park",
+          "href": "../yosemite-national-park/",
+          "image": "/assets/images/yose--yosemite-dark-sky.webp"
+        },
+        {
+          "title": "Poetry in Parks",
+          "href": "../poetry-in-parks/",
+          "image": "/assets/images/pip--postcards.webp"
+        }
+      ],
+      "alts": {
+        "/assets/images/way--water-spigot-thirsty.webp": "NPS Waysides: Water spigot wayside, “Thirsty? There’s an easier way!” in English and Spanish",
+        "/assets/images/way--water-spigot-taste.webp": "NPS Waysides: Water spigot wayside, “Taste the Mountain”",
+        "/assets/images/way--black-bear-meadow.webp": "NPS Waysides: A black bear wades through sunlit water in a subalpine meadow"
+      }
+    },
     "mountain-as-a-muse": {
       "title": "Mountain as a Muse",
       "teaser": "Photos from my time as a park photographer at Mount Rainier National Park",
