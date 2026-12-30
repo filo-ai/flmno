@@ -328,7 +328,7 @@
         {
           "title": "Eggslut x HBO",
           "href": "../eggslut-x-hbo/",
-          "image": "/media/4d1bdb_253dad369f2d4acaa641d15207f2dbcc~mv2.png"
+          "image": "/assets/images/eggslut-hbo--bus-stop-poster.webp"
         }
       ]
     },
@@ -365,7 +365,7 @@
         {
           "title": "Eggslut x HBO",
           "href": "../eggslut-x-hbo/",
-          "image": "/media/4d1bdb_253dad369f2d4acaa641d15207f2dbcc~mv2.png"
+          "image": "/assets/images/eggslut-hbo--bus-stop-poster.webp"
         }
       ]
     },
@@ -420,7 +420,7 @@
         {
           "title": "Eggslut x HBO",
           "href": "../eggslut-x-hbo/",
-          "image": "/media/4d1bdb_253dad369f2d4acaa641d15207f2dbcc~mv2.png"
+          "image": "/assets/images/eggslut-hbo--bus-stop-poster.webp"
         }
       ],
       "alts": {
@@ -471,7 +471,7 @@
         {
           "title": "Reproduction in the Age of Extinction",
           "href": "../reproduction-in-the-age-of-extinction/",
-          "image": "/media/4d1bdb_eaf9adbf68584db891840ba3000c07a1~mv2.png"
+          "image": "/assets/images/repext--title.webp"
         },
         {
           "title": "Lunar Trailblazer Science",
@@ -481,7 +481,7 @@
         {
           "title": "Maccheroni Republic",
           "href": "../maccheroni-republic/",
-          "image": "/media/4d1bdb_299609df50204297bd0debdeb38765e2~mv2.png"
+          "image": "/assets/images/mr--bowtie-sign.webp"
         },
         {
           "title": "Strike a Match",
@@ -594,7 +594,7 @@
         {
           "title": "Eggslut x HBO",
           "href": "../eggslut-x-hbo/",
-          "image": "/media/4d1bdb_253dad369f2d4acaa641d15207f2dbcc~mv2.png"
+          "image": "/assets/images/eggslut-hbo--bus-stop-poster.webp"
         }
       ],
       "alts": {
@@ -642,7 +642,7 @@
         {
           "title": "Reproduction in the Age of Extinction",
           "href": "../reproduction-in-the-age-of-extinction/",
-          "image": "/media/4d1bdb_eaf9adbf68584db891840ba3000c07a1~mv2.png"
+          "image": "/assets/images/repext--title.webp"
         },
         {
           "title": "Colorado Symphony Orchestra",
@@ -652,7 +652,7 @@
         {
           "title": "Maccheroni Republic",
           "href": "../maccheroni-republic/",
-          "image": "/media/4d1bdb_299609df50204297bd0debdeb38765e2~mv2.png"
+          "image": "/assets/images/mr--bowtie-sign.webp"
         },
         {
           "title": "Lunar Trailblazer Science",
@@ -681,15 +681,15 @@
         "Skills & Tools": "advertising, promotion, poster, social media, Illustration"
       },
       "gallery": [
-        "/media/4d1bdb_253dad369f2d4acaa641d15207f2dbcc~mv2.png",
+        "/assets/images/eggslut-hbo--bus-stop-poster.webp",
         "/media/4d1bdb_bbde9b96eba7463e97cd1e5fcc4cd791~mv2.png",
-        "/media/4d1bdb_0da05e8f279f43a8b3b97de346723841~mv2.png",
+        "/assets/images/eggslut-hbo--omelette-poster.webp",
         "/media/4d1bdb_2b3c4eaa9076473abbd24d1a578b1d31~mv2.png",
         "/media/4d1bdb_a9e4358fe80345909f7dda5de106b651~mv2.png",
         "/media/4d1bdb_b2791b92c3a043c7875d60719f2cfe39~mv2.png",
         "/media/4d1bdb_bd58ac4404bf42b5b9087c3238a7b6e4~mv2.png",
-        "/media/4d1bdb_5435ad75ffe34627a3c747aba21a19a8~mv2.jpg",
-        "/media/4d1bdb_a1ffcd4b3a874bbda300e23f1ab9060d~mv2.jpg"
+        "/assets/images/eggslut-hbo--holding-egg.webp",
+        "/assets/images/eggslut-hbo--yolk-smiley.webp"
       ],
       "related": [
         {
@@ -715,7 +715,7 @@
         {
           "title": "Trees of Yosemite",
           "href": "../trees-of-yosemite/",
-          "image": "/media/4d1bdb_5bcbc84605d4486b8b64b8a5a0499b88~mv2.webp"
+          "image": "/assets/images/trees--white-cedar.webp"
         }
       ],
       "alts": {}
@@ -764,12 +764,12 @@
         {
           "title": "Trees of Yosemite",
           "href": "../trees-of-yosemite/",
-          "image": "/media/4d1bdb_5bcbc84605d4486b8b64b8a5a0499b88~mv2.webp"
+          "image": "/assets/images/trees--white-cedar.webp"
         },
         {
           "title": "Poetry in Parks",
           "href": "../poetry-in-parks/",
-          "image": "/media/4d1bdb_61cf2ae0be3048c184526937b24695dd~mv2.png"
+          "image": "/assets/images/pip--postcards.webp"
         },
         {
           "title": "Strike a Match",
@@ -843,12 +843,12 @@
         {
           "title": "Trees of Yosemite",
           "href": "../trees-of-yosemite/",
-          "image": "/media/4d1bdb_5bcbc84605d4486b8b64b8a5a0499b88~mv2.webp"
+          "image": "/assets/images/trees--white-cedar.webp"
         },
         {
           "title": "Poetry in Parks",
           "href": "../poetry-in-parks/",
-          "image": "/media/4d1bdb_61cf2ae0be3048c184526937b24695dd~mv2.png"
+          "image": "/assets/images/pip--postcards.webp"
         },
         {
           "title": "Strike a Match",
@@ -1327,12 +1327,12 @@
         {
           "title": "Maccheroni Republic",
           "href": "../maccheroni-republic/",
-          "image": "/media/4d1bdb_299609df50204297bd0debdeb38765e2~mv2.png"
+          "image": "/assets/images/mr--bowtie-sign.webp"
         },
         {
           "title": "Reproduction in the Age of Extinction",
           "href": "../reproduction-in-the-age-of-extinction/",
-          "image": "/media/4d1bdb_eaf9adbf68584db891840ba3000c07a1~mv2.png"
+          "image": "/assets/images/repext--title.webp"
         },
         {
           "title": "Strike a Match",
@@ -1458,7 +1458,7 @@
         {
           "title": "Reproduction in the Age of Extinction",
           "href": "../reproduction-in-the-age-of-extinction/",
-          "image": "/media/4d1bdb_eaf9adbf68584db891840ba3000c07a1~mv2.png"
+          "image": "/assets/images/repext--title.webp"
         },
         {
           "title": "Colorado Symphony Orchestra",
@@ -1473,7 +1473,7 @@
         {
           "title": "Trees of Yosemite",
           "href": "../trees-of-yosemite/",
-          "image": "/media/4d1bdb_5bcbc84605d4486b8b64b8a5a0499b88~mv2.webp"
+          "image": "/assets/images/trees--white-cedar.webp"
         }
       ],
       "impact": [
@@ -1484,9 +1484,9 @@
       ],
       "alts": {
         "/media/4d1bdb_6a3bb0753c674ee9bddbb57d0239e874~mv2.jpg": "Maccheroni Republic: Inspiration",
-        "/media/4d1bdb_ee8ab6a3f3da46f783931b22b567c8bc~mv2.jpeg": "Maccheroni Republic: Inspiration",
+        "/assets/images/mr--bottega-window.webp": "Maccheroni Republic: Inspiration",
         "/media/4d1bdb_2a5423a659e24230b8d48f48b7c706fa~mv2.jpeg": "Maccheroni Republic: Inspiration",
-        "/media/4d1bdb_2bcae1d2e6a84574897643394960b54d~mv2.jpeg": "Maccheroni Republic: Inspiration",
+        "/assets/images/mr--door-plate.webp": "Maccheroni Republic: Inspiration",
         "/assets/images/mr--menu-cover-dolce.webp": "Maccheroni Republic: Menu Cover and Dolce",
         "/assets/images/mr--menus-pasta-bottega.webp": "Maccheroni Republic: Pasta and Bottega Menus",
         "/assets/images/mr--coasters.webp": "Maccheroni Republic: Pasta of the Month Coasters",
@@ -1506,7 +1506,7 @@
         {
           "title": "Inspiration 2",
           "source": "",
-          "image": "/media/4d1bdb_ee8ab6a3f3da46f783931b22b567c8bc~mv2.jpeg"
+          "image": "/assets/images/mr--bottega-window.webp"
         },
         {
           "title": "Inspiration 3",
@@ -1516,7 +1516,7 @@
         {
           "title": "Inspiration 4",
           "source": "",
-          "image": "/media/4d1bdb_2bcae1d2e6a84574897643394960b54d~mv2.jpeg"
+          "image": "/assets/images/mr--door-plate.webp"
         },
         {
           "title": "The Classic Red Fiat",
@@ -1651,10 +1651,10 @@
       "gallery": [
         "/assets/images/jvc-panels--in-the-visitor-center.webp",
         "/media/4d1bdb_eb1052fc503644618c930aace77ee373~mv2.jpg",
-        "/media/4d1bdb_68a8b96180294f6d8daa0e603db63fa6~mv2.jpg",
+        "/assets/images/jvc--three-panels.webp",
         "/assets/images/mora--tatoosh-black-and-white.webp",
         "/media/4d1bdb_cee71eccfa624fbf9dc262bda3075207~mv2.jpeg",
-        "/media/4d1bdb_12e4885bdbb041bf87aa2e246f8d238d~mv2.png"
+        "/assets/images/jvc--panels-with-plants.webp"
       ],
       "related": [
         {
@@ -1680,7 +1680,7 @@
         {
           "title": "Poetry in Parks",
           "href": "../poetry-in-parks/",
-          "image": "/media/4d1bdb_61cf2ae0be3048c184526937b24695dd~mv2.png"
+          "image": "/assets/images/pip--postcards.webp"
         }
       ],
       "impact": [
@@ -1724,7 +1724,7 @@
         {
           "title": "Poetry in Parks",
           "href": "../poetry-in-parks/",
-          "image": "/media/4d1bdb_61cf2ae0be3048c184526937b24695dd~mv2.png"
+          "image": "/assets/images/pip--postcards.webp"
         },
         {
           "title": "Mount Rainier Visitor Center",
@@ -1772,7 +1772,7 @@
         {
           "title": "Trees of Yosemite",
           "href": "../trees-of-yosemite/",
-          "image": "/media/4d1bdb_5bcbc84605d4486b8b64b8a5a0499b88~mv2.webp"
+          "image": "/assets/images/trees--white-cedar.webp"
         },
         {
           "title": "Galen-tines Zine",
@@ -1815,7 +1815,7 @@
         "Skills & Tools": "postcard, photography, print design"
       },
       "gallery": [
-        "/media/4d1bdb_61cf2ae0be3048c184526937b24695dd~mv2.png",
+        "/assets/images/pip--postcards.webp",
         "/assets/images/poetry--ada-limon-paradise.webp",
         "/assets/images/poetry--ada-limon-conversation.webp",
         "/media/4d1bdb_aa0a991106fb4bd9861203ef05acbf4f~mv2.jpg",
@@ -1865,7 +1865,7 @@
         }
       ],
       "alts": {
-        "/media/4d1bdb_61cf2ae0be3048c184526937b24695dd~mv2.png": "Poetry in Parks: Poetry in Parks Postcard",
+        "/assets/images/pip--postcards.webp": "Poetry in Parks: Poetry in Parks Postcard",
         "/assets/images/poetry--ada-limon-paradise.webp": "Poetry in Parks: Ada Limón, U.S. Poet Laureate, Set Against the Mountains That Inspired Her",
         "/assets/images/poetry--ada-limon-conversation.webp": "Poetry in Parks: Ada Limón Addressing the Crowd and My Questions",
         "/media/4d1bdb_aa0a991106fb4bd9861203ef05acbf4f~mv2.jpg": "Poetry in Parks: Her Autograph for Me",
@@ -1890,7 +1890,7 @@
         "Skills & Tools": "branding, identity"
       },
       "gallery": [
-        "/media/4d1bdb_eaf9adbf68584db891840ba3000c07a1~mv2.png"
+        "/assets/images/repext--title.webp"
       ],
       "related": [
         {
@@ -1901,7 +1901,7 @@
         {
           "title": "Maccheroni Republic",
           "href": "../maccheroni-republic/",
-          "image": "/media/4d1bdb_299609df50204297bd0debdeb38765e2~mv2.png"
+          "image": "/assets/images/mr--bowtie-sign.webp"
         },
         {
           "title": "Lunar Trailblazer Science",
@@ -1948,7 +1948,7 @@
         {
           "title": "Eggslut x HBO",
           "href": "../eggslut-x-hbo/",
-          "image": "/media/4d1bdb_253dad369f2d4acaa641d15207f2dbcc~mv2.png"
+          "image": "/assets/images/eggslut-hbo--bus-stop-poster.webp"
         },
         {
           "title": "Support Your Local Dealer",
@@ -1968,7 +1968,7 @@
         {
           "title": "Trees of Yosemite",
           "href": "../trees-of-yosemite/",
-          "image": "/media/4d1bdb_5bcbc84605d4486b8b64b8a5a0499b88~mv2.webp"
+          "image": "/assets/images/trees--white-cedar.webp"
         }
       ],
       "alts": {
@@ -2022,7 +2022,7 @@
         {
           "title": "Eggslut x HBO",
           "href": "../eggslut-x-hbo/",
-          "image": "/media/4d1bdb_253dad369f2d4acaa641d15207f2dbcc~mv2.png"
+          "image": "/assets/images/eggslut-hbo--bus-stop-poster.webp"
         },
         {
           "title": "Strike a Match",
@@ -2042,7 +2042,7 @@
         {
           "title": "Trees of Yosemite",
           "href": "../trees-of-yosemite/",
-          "image": "/media/4d1bdb_5bcbc84605d4486b8b64b8a5a0499b88~mv2.webp"
+          "image": "/assets/images/trees--white-cedar.webp"
         }
       ],
       "alts": {
@@ -2137,7 +2137,7 @@
         {
           "title": "Eggslut x HBO",
           "href": "../eggslut-x-hbo/",
-          "image": "/media/4d1bdb_253dad369f2d4acaa641d15207f2dbcc~mv2.png"
+          "image": "/assets/images/eggslut-hbo--bus-stop-poster.webp"
         },
         {
           "title": "Atmospheric Images",
@@ -2191,13 +2191,13 @@
       },
       "gallery": [
         "/media/4d1bdb_471480e1417d4f7a9532d79ebed60ef3~mv2.jpg",
-        "/media/4d1bdb_1612c78ce61e4908b9819269736fd038~mv2.png",
-        "/media/4d1bdb_6bba0bb201a4414094a072315ef6268c~mv2.png",
+        "/assets/images/ter--identity-cover.webp",
+        "/assets/images/ter--color-palette.webp",
         "/media/4d1bdb_1bc995c897d64c9b8f7b10942cf7bd52~mv2.png",
-        "/media/4d1bdb_a44c909f58ba4b1e8676d1e2eabca90a~mv2.png",
-        "/media/4d1bdb_173a9c6406014349bc9766b04aba6f0b~mv2.png",
-        "/media/4d1bdb_412309c7e1d04e7689c2fa87c1b5c985~mv2.png",
-        "/media/4d1bdb_77abaa5cc3574cd4a5030d2da5ecca2a~mv2.png"
+        "/assets/images/ter--signs.webp",
+        "/assets/images/ter--roadside-signs.webp",
+        "/assets/images/ter--social-media.webp",
+        "/assets/images/ter--web.webp"
       ],
       "related": [
         {
@@ -2239,13 +2239,13 @@
         "Skills & Tools": "illustration"
       },
       "gallery": [
-        "/media/4d1bdb_5bcbc84605d4486b8b64b8a5a0499b88~mv2.webp",
+        "/assets/images/trees--white-cedar.webp",
         "/media/4d1bdb_4468fd98f23d470da471e43e274ef6d3~mv2.jpg",
         "/media/4d1bdb_4a82e0b1d52948f2a5089eaafc15bb56~mv2.webp",
-        "/media/4d1bdb_056cba2b261f419a913fdbfcf1cbb44b~mv2.jpg",
+        "/assets/images/trees--little-pine.webp",
         "/media/4d1bdb_35a32f80e4c14939bdaf77bbc809429e~mv2.webp",
-        "/media/4d1bdb_23f762c6837b4cbfa8ce089a3c6c24ca~mv2.jpg",
-        "/media/4d1bdb_f9791a5b0c2e49908369be3feaaf28ce~mv2.jpg"
+        "/assets/images/trees--korean-pine.webp",
+        "/assets/images/trees--redwood.webp"
       ],
       "related": [
         {
@@ -2462,7 +2462,7 @@
         {
           "title": "Poetry in Parks",
           "href": "../poetry-in-parks/",
-          "image": "/media/4d1bdb_61cf2ae0be3048c184526937b24695dd~mv2.png"
+          "image": "/assets/images/pip--postcards.webp"
         },
         {
           "title": "Mount Rainier Visitor Center",
@@ -2540,7 +2540,7 @@
         {
           "title": "Trees of Yosemite",
           "href": "../trees-of-yosemite/",
-          "image": "/media/4d1bdb_5bcbc84605d4486b8b64b8a5a0499b88~mv2.webp"
+          "image": "/assets/images/trees--white-cedar.webp"
         },
         {
           "title": "Galen-tines Zine",
@@ -2587,7 +2587,7 @@
         {
           "title": "Trees of Yosemite",
           "href": "../trees-of-yosemite/",
-          "image": "/media/4d1bdb_5bcbc84605d4486b8b64b8a5a0499b88~mv2.webp"
+          "image": "/assets/images/trees--white-cedar.webp"
         },
         {
           "title": "Galen-tines Zine",
@@ -2659,7 +2659,7 @@
         {
           "title": "Poetry in Parks",
           "href": "../poetry-in-parks/",
-          "image": "/media/4d1bdb_61cf2ae0be3048c184526937b24695dd~mv2.png"
+          "image": "/assets/images/pip--postcards.webp"
         },
         {
           "title": "Yosemite National Park",
