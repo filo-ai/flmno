@@ -26,15 +26,15 @@
         "/assets/images/npsb--blue-berries.webp": "NPS Brochures: Queen's cup (Clintonia). NPS / Filo Merid",
         "/assets/images/npsb--red-berries.webp": "NPS Brochures: Baneberry in dappled light. NPS / Filo Merid",
         "/assets/images/npsb--huckleberries.webp": "NPS Brochures: Berries on the branch. NPS / Filo Merid",
-        "/assets/images/npsb--guide-front.webp": "NPS Brochures: Wild Berry Guide, front",
-        "/assets/images/npsb--guide-back.webp": "NPS Brochures: Wild Berry Guide, back",
-        "/assets/images/npsb--lichen--guide-front-v2.webp": "NPS Brochures: Lichen Guide, front",
-        "/assets/images/npsb--lichen--guide-back-v2.webp": "NPS Brochures: Lichen Guide, back",
+        "/assets/images/npsb--wild-berry--guide-front-v3.webp": "NPS Brochures: Wild Berry Guide, front",
+        "/assets/images/npsb--wild-berry--guide-back-v3.webp": "NPS Brochures: Wild Berry Guide, back",
+        "/assets/images/npsb--lichen--guide-front-v3.webp": "NPS Brochures: Lichen Guide, front",
+        "/assets/images/npsb--lichen--guide-back-v3.webp": "NPS Brochures: Lichen Guide, back",
         "/assets/images/npsb--lichen--candy.webp": "NPS Brochures: Candy lichen, also called fairy barf. NPS / Filo Merid",
         "/assets/images/npsb--lichen--tree-coral.webp": "NPS Brochures: Tree coral lichen, felled by a windstorm. Look, then leave it. NPS / K. Loving",
         "/assets/images/npsb--lichen--alpine.webp": "NPS Brochures: Three alpine lichens found in the park. NPS / Dave Kofranek",
-        "/assets/images/npsb--mushroom--guide-front-v2.webp": "NPS Brochures: Mushroom and Fungi Guide, front",
-        "/assets/images/npsb--mushroom--guide-back-v2.webp": "NPS Brochures: Mushroom and Fungi Guide, back",
+        "/assets/images/npsb--mushroom--guide-front-v3.webp": "NPS Brochures: Mushroom and Fungi Guide, front",
+        "/assets/images/npsb--mushroom--guide-back-v3.webp": "NPS Brochures: Mushroom and Fungi Guide, back",
         "/assets/images/npsb--mushroom--orange-jelly.webp": "NPS Brochures: Orange jelly (Dacrymyces chrysospermus). NPS Photo",
         "/assets/images/npsb--mushroom--blister-rust.webp": "NPS Brochures: White pine blister rust (Cronartium ribicola) on whitebark pine. NPS / B. Fallon",
         "/assets/images/npsb--mushroom--red-shelf.mp4": "Red shelf fungus: A velvety shelf fungus (Ganoderma sp.) on an old stump. NPS / Filo Merid",
@@ -78,14 +78,14 @@
             },
             {
               "pages": [
-                "/assets/images/npsb--lichen--guide-front-v2.webp",
-                "/assets/images/npsb--lichen--guide-back-v2.webp"
+                "/assets/images/npsb--lichen--guide-front-v3.webp",
+                "/assets/images/npsb--lichen--guide-back-v3.webp"
               ]
             },
             {
               "download": {
                 "label": "Download Guide",
-                "url": "/assets/pdfs/lichen-guide.pdf?v=2"
+                "url": "/assets/pdfs/lichen-guide.pdf?v=3"
               },
               "next": "wild-berry"
             }
@@ -95,7 +95,7 @@
         {
           "key": "wild-berry",
           "name": "Wild Berry Guide",
-          "image": "/assets/images/npsb--guide-front.webp",
+          "image": "/assets/images/npsb--wild-berry--guide-front-v3.webp",
           "story": [
             {
               "hero": "/assets/images/npsb--guide-on-moss.webp",
@@ -136,14 +136,14 @@
             },
             {
               "pages": [
-                "/assets/images/npsb--guide-front.webp",
-                "/assets/images/npsb--guide-back.webp"
+                "/assets/images/npsb--wild-berry--guide-front-v3.webp",
+                "/assets/images/npsb--wild-berry--guide-back-v3.webp"
               ]
             },
             {
               "download": {
                 "label": "Download Guide",
-                "url": "/assets/pdfs/wild-berry-guide.pdf"
+                "url": "/assets/pdfs/wild-berry-guide.pdf?v=3"
               },
               "next": "mushroom"
             }
@@ -200,14 +200,14 @@
             },
             {
               "pages": [
-                "/assets/images/npsb--mushroom--guide-front-v2.webp",
-                "/assets/images/npsb--mushroom--guide-back-v2.webp"
+                "/assets/images/npsb--mushroom--guide-front-v3.webp",
+                "/assets/images/npsb--mushroom--guide-back-v3.webp"
               ]
             },
             {
               "download": {
                 "label": "Download Guide",
-                "url": "/assets/pdfs/mushroom-fungi-guide.pdf?v=2"
+                "url": "/assets/pdfs/mushroom-fungi-guide.pdf?v=3"
               },
               "next": "close"
             }
