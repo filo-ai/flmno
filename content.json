@@ -2036,14 +2036,13 @@
         "/assets/images/way--door-splash.webp",
         "/assets/images/way--flat-splash.webp",
         "/assets/images/way--flat-meadow.webp",
-        "/assets/images/way--door-meadow.webp",
-        "/assets/images/way--door-swim.webp",
-        "/assets/images/way--flat-afloat.webp",
+        "/assets/images/way--slat-meadow.webp",
         "/assets/images/way--flat-swim.webp",
         "/assets/images/way--slat-splash.webp",
         "/assets/images/way--slat-swim.webp",
         "/assets/images/way--flat-three-bears.webp",
-        "/assets/images/way--slat-meadow.webp",
+        "/assets/images/way--door-swim.webp",
+        "/assets/images/way--flat-afloat.webp",
         "/assets/images/way--waysides-trio-early.webp"
       ],
       "related": [
@@ -2158,11 +2157,7 @@
         ],
         [
           "/assets/images/way--flat-meadow.webp",
-          "/assets/images/way--door-meadow.webp"
-        ],
-        [
-          "/assets/images/way--door-swim.webp",
-          "/assets/images/way--flat-afloat.webp"
+          "/assets/images/way--slat-meadow.webp"
         ],
         [
           "/assets/images/way--flat-swim.webp",
@@ -2173,7 +2168,8 @@
           "/assets/images/way--flat-three-bears.webp"
         ],
         [
-          "/assets/images/way--slat-meadow.webp"
+          "/assets/images/way--door-swim.webp",
+          "/assets/images/way--flat-afloat.webp"
         ],
         [
           "/assets/images/way--waysides-trio-early.webp"
