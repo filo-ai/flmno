@@ -2799,15 +2799,6 @@
     ],
     "c": "#514131"
   },
-  "/assets/images/way--waysides-bear-in-water-2.webp": {
-    "w": 3000,
-    "h": 2000,
-    "v": [
-      800,
-      1400
-    ],
-    "c": "#5f5140"
-  },
   "/assets/images/way--waysides-panel.webp": {
     "w": 1327,
     "h": 1872,
@@ -2816,15 +2807,6 @@
       1400
     ],
     "c": "#4c493b"
-  },
-  "/assets/images/way--waysides-bear-swimming.webp": {
-    "w": 3000,
-    "h": 2000,
-    "v": [
-      800,
-      1400
-    ],
-    "c": "#593e2d"
   },
   "/assets/images/way--option-1-splash.webp": {
     "w": 1800,
@@ -2964,5 +2946,68 @@
       1400
     ],
     "c": "#1a1c18"
+  },
+  "/assets/images/way--door-splash.webp": {
+    "w": 3000,
+    "h": 2000,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#5b4f41"
+  },
+  "/assets/images/way--door-meadow.webp": {
+    "w": 3000,
+    "h": 2000,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#5f5140"
+  },
+  "/assets/images/way--door-swim.webp": {
+    "w": 3000,
+    "h": 2000,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#5c4f40"
+  },
+  "/assets/images/way--slat-splash.webp": {
+    "w": 3000,
+    "h": 2000,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#583e2e"
+  },
+  "/assets/images/way--slat-swim.webp": {
+    "w": 3000,
+    "h": 2000,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#593e2d"
+  },
+  "/assets/images/way--slat-meadow.webp": {
+    "w": 3000,
+    "h": 2000,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#5c422d"
+  },
+  "/assets/images/way--waysides-trio-early.webp": {
+    "w": 3000,
+    "h": 2250,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#534231"
   }
 }
