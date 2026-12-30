@@ -2211,6 +2211,7 @@
         "/assets/images/ter--binder-cover-and-palette.webp",
         "/assets/images/ter--binder-signs.webp",
         "/assets/images/ter--binder-social-and-web.webp",
+        "/assets/images/ter--binder-social-campaign.webp",
         "/assets/images/ter--identity-cover.webp",
         "/assets/images/ter--color-palette.webp",
         "/assets/images/ter--icons.webp",
@@ -2249,7 +2250,8 @@
       "alts": {
         "/assets/images/ter--binder-cover-and-palette.webp": "Timed Entry Reservation Campaign: Identity Guide, Cover and Palette",
         "/assets/images/ter--binder-signs.webp": "Timed Entry Reservation Campaign: Identity Guide, Road and Entrance Signs",
-        "/assets/images/ter--binder-social-and-web.webp": "Timed Entry Reservation Campaign: Identity Guide, Social and Web"
+        "/assets/images/ter--binder-social-and-web.webp": "Timed Entry Reservation Campaign: Identity Guide, Social and Web",
+        "/assets/images/ter--binder-social-campaign.webp": "Timed Entry Reservation Campaign: Identity Guide, Social Campaign"
       }
     },
     "trees-of-yosemite": {
