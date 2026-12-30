@@ -69,6 +69,8 @@ const CLOSE  = `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strok
 
 
 // ── Responsive images: smaller copies (-800/-1400.webp) listed in assets/images/sizes.json ──
+// Cache-busting: a short hash of the shared page CSS/JS, so browsers fetch new versions after each deploy
+const ASSET_V = (() => { const h = (f) => { try { return require("crypto").createHash("sha1").update(fs.readFileSync(path.join(__dirname, "projects", f))).digest("hex").slice(0, 8); } catch { return "0"; } }; return { css: h("case-study.css"), js: h("case-study.js") }; })();
 const SIZES = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, "assets", "images", "sizes.json"), "utf8")); } catch { return {}; } })();
 const variant = (src, vw) => src.replace(/\.[a-z0-9]+$/i, `-${vw}.webp`);
 function sizeAttrs(src, sizes) {
@@ -574,7 +576,7 @@ function buildPage(slug, project) {
   <link rel="preload" href="/assets/fonts/ApercuPro-Light.woff2" as="font" type="font/woff2" crossorigin>
   <script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/projects/*"},"eagerness":"moderate"}]}</script>
   <noscript><style>img.fade-img{opacity:1!important}</style></noscript>
-  <link rel="stylesheet" href="../case-study.css">
+  <link rel="stylesheet" href="../case-study.css?v=${ASSET_V.css}">
   <script defer src="/_vercel/insights/script.js"></script>${preload}
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -612,7 +614,7 @@ ${renderRelated(relatedByTags(slug, related))}
   </main>
 ${project.grid || project.guides ? "" : renderGallerySheet(title, gallery)}
 ${renderStorySheet(title, story, meta, (project.inspiration || []).map(n => ({ title: n.title, eyebrow: n.source, image: n.image })))}${(project.guides || []).map(g => renderStorySheet(g.name, g.story, meta, [], g.key)).join("")}
-  <script src="../case-study.js"></script>
+  <script src="../case-study.js?v=${ASSET_V.js}"></script>
 </body>
 </html>
 `.replace(/\n{3,}/g, "\n\n"); // collapse excessive blank lines
