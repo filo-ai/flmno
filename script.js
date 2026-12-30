@@ -859,3 +859,10 @@ document.querySelector('[data-start-project]')?.addEventListener('click', (e) =>
   addEventListener('resize',onScroll);
   onScroll();
 })();
+
+/* Keyword headings: letters brighten as the heading scrolls into view, keywords set in Reckless like the intro */
+(()=>{const hs=[...document.querySelectorAll(".kw-reveal")];if(!hs.length)return;
+const wrap=(node,out)=>{[...node.childNodes].forEach(n=>{if(n.nodeType===3){const f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(part=>{if(!part)return;if(/^\s+$/.test(part)){f.appendChild(document.createTextNode(part));return}const w=document.createElement("span");w.className="kw-word";[...part].forEach(ch=>{const c=document.createElement("span");c.className="kw-char";c.textContent=ch;w.appendChild(c);out.push(c)});f.appendChild(w)});n.replaceWith(f)}else if(n.nodeType===1)wrap(n,out)})};
+const items=hs.map(h=>{const chars=[];h.setAttribute("aria-label",h.textContent.replace(/\s+/g," ").trim());wrap(h,chars);chars.forEach(c=>c.setAttribute("aria-hidden","true"));return{h,chars,last:-1}});
+if(__RM){items.forEach(i=>i.chars.forEach(c=>c.classList.add("on")));return}
+const tick=()=>{const vh=window.innerHeight;items.forEach(i=>{const r=i.h.getBoundingClientRect();const p=Math.max(0,Math.min(1,(vh*.92-r.top)/(vh*.5)));const n=Math.round(p*i.chars.length);if(n!==i.last){i.chars.forEach((c,k)=>c.classList.toggle("on",k<n));i.last=n}});requestAnimationFrame(tick)};requestAnimationFrame(tick)})();
