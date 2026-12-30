@@ -3518,3 +3518,14 @@ html:root:root .cs-peek.is-open .cs-peek__card { opacity: 1; visibility: visible
 @media (prefers-reduced-motion: reduce) { html:root:root .cs-peek__card { transition: opacity .15s ease, visibility 0s .15s !important; } }
 @media (max-width: 680px) { html:root:root .cs-peek__card { width: 200px; } }
 html:root:root:root:root .cs-peek { font-family: inherit !important; font-size: inherit !important; font-weight: inherit !important; letter-spacing: inherit !important; line-height: inherit !important; color: inherit !important; }
+
+/* ── Story tour: scroll to look closer ── */
+.cs-read .cs-tour { margin: 0 0 48px; }
+.cs-tour__frame { margin: 0; overflow: hidden; border-radius: var(--radius); background: rgba(255, 255, 255, 0.04); }
+.cs-tour__frame img { width: 100%; height: auto; }
+html:root:root:root:root:root:root .cs-sheet .cs-read p.cs-tour__cap:not(.first):not(.cs-read__pull) { margin: 12px 0 0; text-align: center; font-family: "Apercu Light", "Apercu", sans-serif !important; font-size: 14px !important; font-weight: 300 !important; line-height: 1.3 !important; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.cs-tour.is-live { height: calc(var(--n) * 62dvh + 80dvh); }
+.cs-tour.is-live .cs-tour__pin { position: sticky; top: 84px; }
+.cs-tour.is-live .cs-tour__frame { position: relative; height: min(780px, calc(100dvh - 250px)); }
+.cs-tour.is-live .cs-tour__frame img { position: absolute; top: 0; left: 0; max-width: none; transform-origin: 0 0; will-change: transform; }
+@media (prefers-reduced-motion: reduce) { .cs-tour__cap { display: none; } }

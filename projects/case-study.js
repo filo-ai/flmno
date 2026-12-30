@@ -1208,3 +1208,40 @@ document.querySelectorAll('.cs-guides').forEach((row) => {
   });
   document.addEventListener("scroll", () => document.querySelectorAll(".cs-peek.is-open").forEach(el => el.matches(":hover") ? place(el) : close(el)), { capture: true, passive: true });
 })();
+
+/* ══ Story tour: a tall panel pans and zooms between stops as the sheet scrolls ══ */
+(() => {
+  if (__RM) return;
+  document.querySelectorAll('.cs-tour').forEach((tour) => {
+    const sheet = tour.closest('.cs-sheet'), scroller = sheet.querySelector('.cs-sheet__scroll');
+    const frame = tour.querySelector('.cs-tour__frame'), img = frame.querySelector('img'), cap = tour.querySelector('.cs-tour__cap');
+    const stops = JSON.parse(tour.dataset.stops), ar = +tour.dataset.ar;
+    let ticking = false;
+    tour.classList.add('is-live');
+    // where one stop puts the image: scale, then offsets that keep it inside the frame
+    const place = (s, W, H) => {
+      const k = s.w >= 1 && s.full ? Math.min(1, H / (W * ar)) : 1 / s.w;
+      const fit = (c, size, view) => size <= view ? (view - size) / 2 : Math.min(0, Math.max(view - size, view / 2 - c * size));
+      return [k, fit(s.x, W * k, W), fit(s.y, W * ar * k, H)];
+    };
+    const render = () => {
+      ticking = false;
+      const W = frame.clientWidth, H = frame.clientHeight;
+      if (!W || !H) return;
+      const top = parseFloat(getComputedStyle(tour.firstElementChild).top) || 0;
+      const run = tour.offsetHeight - tour.firstElementChild.offsetHeight;
+      const p = Math.min(1, Math.max(0, (scroller.getBoundingClientRect().top + top - tour.getBoundingClientRect().top) / run));
+      const at = p * (stops.length - 1), i = Math.min(stops.length - 2, Math.floor(at));
+      const t = Math.min(1, Math.max(0, (at - i - 0.2) / 0.6)), e = t * t * (3 - 2 * t);   // rest on each stop, glide between
+      const a = place(stops[i], W, H), b = place(stops[i + 1], W, H);
+      const [k, x, y] = a.map((v, n) => v + (b[n] - v) * e);
+      img.style.transform = `translate(${x}px, ${y}px) scale(${k})`;
+      const text = stops[e < 0.5 ? i : i + 1].cap;
+      if (cap.textContent !== text) cap.textContent = text;
+    };
+    const queue = () => { if (!ticking) { ticking = true; requestAnimationFrame(render); } };
+    scroller.addEventListener('scroll', queue, { passive: true });
+    addEventListener('resize', queue);
+    img.addEventListener('load', queue);
+  });
+})();

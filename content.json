@@ -1659,7 +1659,86 @@
         "From the parking lot, it all looks like a postcard. Plenty of visitors arrive dressed for one.",
         "My job was to reach them before the mountain did. As the park's Visual Information Specialist, I designed new preventive search and rescue panels for winter and spring, now on the wall of the Paradise Jackson Visitor Center: Plan Your Route, Winter Survival and Spring Safety.",
         "I worked with rangers and subject matter experts until every word was accurate and every graphic was clear. I shot the photography, wrote the copy, designed the layout and built a ski route map.",
-        "Because the best rescue is the one that never has to happen."
+        "Because the best rescue is the one that never has to happen.",
+        {
+          "h": "Up close"
+        },
+        {
+          "tour": {
+            "img": "/assets/images/jvc--panel-perils-in-paradise.webp",
+            "stops": [
+              {
+                "x": 0.5,
+                "y": 0.5,
+                "w": 1,
+                "cap": "Perils in Paradise",
+                "full": true
+              },
+              {
+                "x": 0.55,
+                "y": 0.38,
+                "w": 0.8,
+                "cap": "Unmarked routes"
+              },
+              {
+                "x": 0.45,
+                "y": 0.55,
+                "w": 0.5,
+                "cap": "You are here"
+              },
+              {
+                "x": 0.8,
+                "y": 0.665,
+                "w": 0.44,
+                "cap": "Danger: unmarked hazards"
+              },
+              {
+                "x": 0.5,
+                "y": 0.87,
+                "w": 1,
+                "cap": "Winter Wonderland"
+              }
+            ]
+          }
+        },
+        {
+          "tour": {
+            "img": "/assets/images/jvc--panel-deceptive-dangers.webp",
+            "stops": [
+              {
+                "x": 0.5,
+                "y": 0.5,
+                "w": 1,
+                "cap": "Deceptive Dangers!",
+                "full": true
+              },
+              {
+                "x": 0.5,
+                "y": 0.52,
+                "w": 0.92,
+                "cap": "Pretty, and pretty serious"
+              },
+              {
+                "x": 0.36,
+                "y": 0.625,
+                "w": 0.64,
+                "cap": "What you’re up against"
+              },
+              {
+                "x": 0.36,
+                "y": 0.775,
+                "w": 0.64,
+                "cap": "What’s your plan?"
+              },
+              {
+                "x": 0.5,
+                "y": 0.915,
+                "w": 0.94,
+                "cap": "The 10 essentials"
+              }
+            ]
+          }
+        }
       ],
       "meta": {
         "Client": "Mount Rainier National Park",
@@ -1668,8 +1747,8 @@
       },
       "gallery": [
         "/assets/images/jvc-panels--in-the-visitor-center.webp",
-        "/assets/images/jvc--panels-with-visitors.webp",
-        "/assets/images/jvc--panels-empty.webp",
+        "/assets/images/jvc--panel-perils-in-paradise.webp",
+        "/assets/images/jvc--panel-deceptive-dangers.webp",
         "/assets/images/jvc--three-panels.webp",
         "/assets/images/mora--tatoosh-black-and-white.webp",
         "/assets/images/muse--tipsoo-late-fall.webp",
@@ -1705,7 +1784,8 @@
       ],
       "alts": {
         "/assets/images/jvc-panels--in-the-visitor-center.webp": "Plan Your Route, Winter Survival and Spring Safety panels on the wall of the Paradise Jackson Visitor Center, with visitors reading them",
-        "/assets/images/jvc--panels-empty.webp": ""
+        "/assets/images/jvc--panel-perils-in-paradise.webp": "Perils in Paradise winter trip planning panel with a map of routes around Paradise",
+        "/assets/images/jvc--panel-deceptive-dangers.webp": "Deceptive Dangers! winter safety panel with hazards, a planning checklist and the ten essentials"
       }
     },
     "mountain-as-a-muse": {

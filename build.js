@@ -356,7 +356,7 @@ function renderStorySheet(title, story, meta, inspo = [], key = "story") {
   if (!story?.length) return "";
   let firstDone = false, inspoUsed = false;
   const inspoHtml = inspo.length ? `\n        <h3 class="cs-read__h">Inspiration</h3>\n${renderRelated(inspo, { linked: false, bare: true, cls: "cs-more--inspo" })}` : "";
-  const zoomCount = story.reduce((n, it) => n + [...(it.strip || []), ...(it.grid || []), ...(it.pages || []), it.hero, it.wide].filter((src) => src && !isVideo(src)).length, inspo.length);
+  const zoomCount = story.reduce((n, it) => n + [...(it.strip || []), ...(it.grid || []), ...(it.pages || []), it.hero, it.wide, it.tour?.img].filter((src) => src && !isVideo(src)).length, inspo.length);
   const paras = story.map((it) => {
     if (typeof it === "string") {
       const cls = firstDone ? "" : ' class="first"'; firstDone = true;
@@ -373,6 +373,16 @@ function renderStorySheet(title, story, meta, inspo = [], key = "story") {
       : `        <p>${downloadPill(it.download)}</p>`;
     if (it.quote) return `        <blockquote class="cs-read__quote">${esc(it.quote)}</blockquote>`;
     if (it.terms) return `        <dl class="cs-read__terms">${it.terms.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join("")}</dl>`;
+    if (it.tour) {
+      // A tall image that pans and zooms from stop to stop as the story scrolls (tap for the full viewer)
+      const { img, stops } = it.tour, d = SIZES[img] || { w: 1, h: 1 };
+      return `        <div class="cs-tour" data-stops="${esc(JSON.stringify(stops))}" data-ar="${(d.h / d.w).toFixed(4)}" style="--n:${stops.length};--ar:${d.w}/${d.h}">
+          <div class="cs-tour__pin">
+            <figure class="cs-tour__frame cs-read__zoom"><img src="${img}" alt="${esc(altFor(img, -1))}" loading="lazy" draggable="false"></figure>
+            <p class="cs-tour__cap" aria-live="polite">${esc(stops[0].cap)}</p>
+          </div>
+        </div>`;
+    }
     if (it.img) {
       const i = (PAGE.gallery || []).indexOf(it.img);
       return `        <figure class="cs-read__fig" style="background-color:${ph(it.img)}">${media(it.img, imgFit(it.img, 900, 82), ' loading="lazy"', altFor(it.img, i), "(max-width: 680px) 100vw, 760px")}<figcaption>${esc(descFor(it.img, i))}</figcaption></figure>`;
