@@ -1658,11 +1658,6 @@
       ],
       "related": [
         {
-          "title": "Yosemite Orientation Boards",
-          "href": "../yosemite-orientation-boards/",
-          "image": "/media/4d1bdb_1c2f3f6cd12a4d93b14660495a925201~mv2.jpg"
-        },
-        {
           "title": "Yosemite Pocket Trail Maps",
           "href": "../yosemite-pocket-trail-maps/",
           "image": "/media/4d1bdb_9740de04a9dd4a17be4942b93ce846e5~mv2.jpg"
@@ -2240,10 +2235,10 @@
       },
       "gallery": [
         "/assets/images/trees--white-cedar.webp",
-        "/media/4d1bdb_4468fd98f23d470da471e43e274ef6d3~mv2.jpg",
-        "/media/4d1bdb_4a82e0b1d52948f2a5089eaafc15bb56~mv2.webp",
+        "/assets/images/trees--oak.webp",
+        "/assets/images/trees--noh-tree.webp",
         "/assets/images/trees--little-pine.webp",
-        "/media/4d1bdb_35a32f80e4c14939bdaf77bbc809429e~mv2.webp",
+        "/assets/images/trees--little-pine-bonsai.webp",
         "/assets/images/trees--korean-pine.webp",
         "/assets/images/trees--redwood.webp"
       ],
@@ -2500,55 +2495,6 @@
         }
       ]
     },
-    "yosemite-orientation-boards": {
-      "title": "Yosemite Orientation Boards",
-      "teaser": "Where do I go from here?",
-      "story": [
-        "Where do I go from here?"
-      ],
-      "meta": {
-        "Client": "Yosemite National Park",
-        "Year": "2024",
-        "Skills & Tools": "illustration, mapping, GIS, arcgis pro, cartography"
-      },
-      "gallery": [
-        "/media/4d1bdb_1c2f3f6cd12a4d93b14660495a925201~mv2.jpg",
-        "/media/4d1bdb_454c1e6158504c50ba471262461900ea~mv2.jpg",
-        "/media/4d1bdb_b6b65f2465904039946d97379fa927b3~mv2.jpg",
-        "/media/4d1bdb_94d43f1a0ce8450b8ed0a8403d0ca124~mv2.jpg",
-        "/media/4d1bdb_f4ef17b11d174811ac4655903e5e2c38~mv2.jpg",
-        "/media/4d1bdb_448ed2f5ff144696a49c6ecca8b65e69~mv2.jpg",
-        "/media/4d1bdb_21eea8983c4745c086423d888bd68df9~mv2.jpg",
-        "/media/4d1bdb_053a757b183b401980d4deeb5050a2d7~mv2.jpg"
-      ],
-      "related": [
-        {
-          "title": "Yosemite Pocket Trail Maps",
-          "href": "../yosemite-pocket-trail-maps/",
-          "image": "/media/4d1bdb_9740de04a9dd4a17be4942b93ce846e5~mv2.jpg"
-        },
-        {
-          "title": "Mount Rainier Visitor Center",
-          "href": "../mount-rainier-visitor-center-winter-and-spring-panels/",
-          "image": "/media/4d1bdb_eb1052fc503644618c930aace77ee373~mv2.jpg"
-        },
-        {
-          "title": "Park Protest",
-          "href": "../park-protest/",
-          "image": "/assets/images/illustration--protest-poster-side-a.webp"
-        },
-        {
-          "title": "Trees of Yosemite",
-          "href": "../trees-of-yosemite/",
-          "image": "/assets/images/trees--white-cedar.webp"
-        },
-        {
-          "title": "Galen-tines Zine",
-          "href": "../galen-tines-zine/",
-          "image": "/assets/images/nps-bear-hug.webp"
-        }
-      ]
-    },
     "yosemite-pocket-trail-maps": {
       "title": "Yosemite Pocket Trail Maps",
       "teaser": "Answering the classic questions: where am I, and where am I going?",
@@ -2569,11 +2515,6 @@
         "/media/4d1bdb_b86b7cb0a8ef41e180f720be0a03a469~mv2.jpg"
       ],
       "related": [
-        {
-          "title": "Yosemite Orientation Boards",
-          "href": "../yosemite-orientation-boards/",
-          "image": "/media/4d1bdb_1c2f3f6cd12a4d93b14660495a925201~mv2.jpg"
-        },
         {
           "title": "Mount Rainier Visitor Center",
           "href": "../mount-rainier-visitor-center-winter-and-spring-panels/",

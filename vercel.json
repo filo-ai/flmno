@@ -11,6 +11,11 @@
   ],
   "redirects": [
     {
+      "source": "/projects/yosemite-orientation-boards/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/projects/tedx-website-andamp-marketing/:path*",
       "destination": "/projects/tedx-website-and-marketing/",
       "permanent": true
