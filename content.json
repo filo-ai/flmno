@@ -281,9 +281,9 @@
           "image": "/assets/images/goc--cone-action-shot-goc.webp"
         },
         {
-          "title": "Wild Berry Guide",
-          "href": "../wild-berry-guide/",
-          "image": "/media/4d1bdb_986849fe1085410aa86b86780a61f30c~mv2.png"
+          "title": "NPS Brochures",
+          "href": "../nps-brochures/",
+          "image": "/assets/images/npsb--guide-on-moss.webp"
         },
         {
           "title": "JR.com",
@@ -2370,84 +2370,6 @@
         "/assets/images/instruments--asset-15.webp": "Visual Systems: Clarinet",
         "/assets/images/instruments--asset-16.webp": "Visual Systems: CSO Wordmark",
         "/assets/images/instruments--asset-16_1.webp": "Visual Systems: Cello"
-      }
-    },
-    "wild-berry-guide": {
-      "title": "Wild Berry Guide",
-      "teaser": "A Guide",
-      "lede": "A taste of the mountain, in a brand new guide.",
-      "story": [
-        "I'd spent enough time in cities to assume berries were born in plastic clamshells, neatly stacked in a refrigerated aisle. Turns out they also grow on [bushes](img:/assets/images/wbg--salmonberry.webp). Abundant. And free.",
-        "[Huckleberries](img:/assets/images/wbg--red-huckleberry.webp) were my entry-level berry. It started with a lunch walk with my team down in Longmire. Soon, nobody was walking much. We were grazing."
-      ],
-      "meta": {
-        "Client": "Mount Rainier National Park",
-        "Year": "2025",
-        "Role": "Solo: design, copywriting, editing, photography (with contributions from fellow rangers), storytelling and research.",
-        "Skills & Tools": "—"
-      },
-      "gallery": [
-        "/media/4d1bdb_986849fe1085410aa86b86780a61f30c~mv2.png",
-        "/media/4d1bdb_346a72dde8dd4529ada073eabb5b43c9~mv2.png",
-        "/assets/images/wbg--mountain-ash-autumn.webp",
-        "/assets/images/wbg--mountain-ash-berries.webp",
-        "/assets/images/wbg--salmonberry.webp",
-        "/assets/images/wbg--pacific-yew.webp",
-        "/assets/images/wbg--woodland-strawberry.webp",
-        "/assets/images/wbg--garden-strawberry.webp",
-        "/assets/images/wbg--red-huckleberry.webp",
-        "/assets/images/wbg--huckleberry-picking.webp",
-        "/assets/images/wbg--bog-blueberry.webp",
-        "/assets/images/wbg--bluebead-lily.webp",
-        "/assets/images/wbg--red-elderberry.webp",
-        "/assets/images/wbg--oregon-grape.webp"
-      ],
-      "related": [
-        {
-          "title": "Atmospheric Images",
-          "href": "../atmospheric-images/",
-          "image": ""
-        },
-        {
-          "title": "Cartographic Personality",
-          "href": "../cartographic-personality/",
-          "image": ""
-        },
-        {
-          "title": "Cathedral of the Cascades",
-          "href": "../cathedral-of-the-cascades/",
-          "image": "/assets/images/coc--asters-and-paintbrush.webp"
-        },
-        {
-          "title": "Colorado Symphony Orchestra",
-          "href": "../colorado-symphony-orchestra/",
-          "image": "/assets/images/cso--cso-concert-series-final-03.webp"
-        },
-        {
-          "title": "Editorial Rhythm",
-          "href": "../editorial-rhythm/",
-          "image": "/assets/images/lettering--a_metal.webp"
-        }
-      ],
-      "impact": [
-        {
-          "title": "A Living Tradition",
-          "body": "The Nisqually Indian Tribe was pleased to be included in the berry brochure as a way of highlighting its berry harvesting tradition in the region, including the park, over millennia."
-        }
-      ],
-      "alts": {
-        "/assets/images/wbg--mountain-ash-autumn.webp": "Wild Berry Guide: Western Mountain-Ash, Sorbus scopulina",
-        "/assets/images/wbg--mountain-ash-berries.webp": "Wild Berry Guide: Western Mountain-Ash, Sorbus scopulina",
-        "/assets/images/wbg--salmonberry.webp": "Wild Berry Guide: Salmonberry, Rubus spectabilis",
-        "/assets/images/wbg--pacific-yew.webp": "Wild Berry Guide: Pacific Yew, Taxus brevifolia",
-        "/assets/images/wbg--woodland-strawberry.webp": "Wild Berry Guide: Woodland Strawberry, Fragaria vesca",
-        "/assets/images/wbg--garden-strawberry.webp": "Wild Berry Guide: Garden Strawberry, Fragaria × ananassa",
-        "/assets/images/wbg--red-huckleberry.webp": "Wild Berry Guide: Red Huckleberry, Vaccinium parvifolium",
-        "/assets/images/wbg--huckleberry-picking.webp": "Wild Berry Guide: Picking Thinleaf Huckleberries, Vaccinium membranaceum",
-        "/assets/images/wbg--bog-blueberry.webp": "Wild Berry Guide: Bog Blueberry, Vaccinium uliginosum",
-        "/assets/images/wbg--bluebead-lily.webp": "Wild Berry Guide: Bluebead Lily, Clintonia borealis",
-        "/assets/images/wbg--red-elderberry.webp": "Wild Berry Guide: Red Elderberry, Sambucus racemosa",
-        "/assets/images/wbg--oregon-grape.webp": "Wild Berry Guide: Tall Oregon-Grape, Berberis aquifolium"
       }
     },
     "yosemite-national-park": {

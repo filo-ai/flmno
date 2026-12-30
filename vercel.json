@@ -11,6 +11,11 @@
   ],
   "redirects": [
     {
+      "source": "/projects/wild-berry-guide/:path*",
+      "destination": "/projects/nps-brochures/",
+      "permanent": true
+    },
+    {
       "source": "/projects/yosemite-orientation-boards/:path*",
       "destination": "/",
       "permanent": true
