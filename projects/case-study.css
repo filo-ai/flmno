@@ -3548,3 +3548,11 @@ html:root:root:root:root:root:root .cs-sheet .cs-read p.cs-tour__cap:not(.first)
 .cs-spec__word { display: flex; flex-direction: column; gap: 4px; }
 .cs-spec__word b { font-size: 30px !important; font-weight: 700; line-height: 1.1 !important; }
 @media (max-width: 720px) { .cs-spec__grid { grid-template-columns: repeat(2, 1fr); } .cs-read .cs-spec { padding: 22px 16px 18px; } }
+
+/* ══ Gallery rows: a landscape mockup beside its portrait panel, sized to share one height ══ */
+html:root .cs-gallery--pairs { grid-template-columns: repeat(25, minmax(0, 1fr)); align-items: stretch !important; }
+html:root .cs-gallery--pairs figure.full { grid-column: 1 / -1; }
+html:root .cs-gallery--pairs figure.ph { grid-column: span 17; }
+html:root .cs-gallery--pairs figure.pv { grid-column: span 8; }
+html:root .cs-gallery--pairs figure.ph img, html:root .cs-gallery--pairs figure.pv img { height: 100%; object-fit: cover; }
+@media (max-width: 680px) { html:root .cs-gallery--pairs { grid-template-columns: 1fr; } html:root .cs-gallery--pairs figure.ph, html:root .cs-gallery--pairs figure.pv, html:root .cs-gallery--pairs figure.full { grid-column: auto; } html:root .cs-gallery--pairs figure img { height: auto; } }

@@ -3009,5 +3009,50 @@
       1400
     ],
     "c": "#534231"
+  },
+  "/assets/images/way--flat-splash.webp": {
+    "w": 1719,
+    "h": 2431,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#393a40"
+  },
+  "/assets/images/way--flat-meadow.webp": {
+    "w": 1719,
+    "h": 2431,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#4f4c3d"
+  },
+  "/assets/images/way--flat-afloat.webp": {
+    "w": 1719,
+    "h": 2431,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#3a3a37"
+  },
+  "/assets/images/way--flat-swim.webp": {
+    "w": 1719,
+    "h": 2431,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#504f4b"
+  },
+  "/assets/images/way--flat-three-bears.webp": {
+    "w": 1719,
+    "h": 2431,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#4d5156"
   }
 }

@@ -2011,7 +2011,7 @@
         },
         "Setting Lushootseed alongside Frutiger? [Ask me for the font.](/#contact)",
         "When the sign goes up at Longmire, it will say what it’s allowed to say: the water here is cold, it’s good, and it isn’t endless. The rest is up to winter—it’s a decent one so far in December 2026.",
-        "Pantone named Aqua Splash the color of 2027. Fingers crossed it’s more forecast than just a swatch.",
+        "[Pantone named Aqua Splash the color of 2027.](/projects/mount-rainier-social-media/?post=new-coty-just-dropped) Fingers crossed it’s more forecast than just a swatch.",
         "Which one would you have picked?",
         {
           "strip": [
@@ -2034,10 +2034,15 @@
       "gallery": [
         "/assets/images/way--waysides-trio.webp",
         "/assets/images/way--door-splash.webp",
+        "/assets/images/way--flat-splash.webp",
+        "/assets/images/way--flat-meadow.webp",
         "/assets/images/way--door-meadow.webp",
         "/assets/images/way--door-swim.webp",
+        "/assets/images/way--flat-afloat.webp",
+        "/assets/images/way--flat-swim.webp",
         "/assets/images/way--slat-splash.webp",
         "/assets/images/way--slat-swim.webp",
+        "/assets/images/way--flat-three-bears.webp",
         "/assets/images/way--slat-meadow.webp",
         "/assets/images/way--waysides-trio-early.webp"
       ],
@@ -2078,7 +2083,12 @@
         "/assets/images/way--slat-splash.webp": "NPS Waysides: The wayside on a slatted wall, bear mid-splash",
         "/assets/images/way--slat-swim.webp": "NPS Waysides: The wayside on a slatted wall, bear afloat",
         "/assets/images/way--slat-meadow.webp": "NPS Waysides: The wayside on a slatted wall, bear wading a sunlit meadow pool",
-        "/assets/images/way--waysides-trio-early.webp": "NPS Waysides: An earlier round of the three waysides"
+        "/assets/images/way--waysides-trio-early.webp": "NPS Waysides: An earlier round of the three waysides",
+        "/assets/images/way--flat-splash.webp": "NPS Waysides: The final panel: bear mid-splash",
+        "/assets/images/way--flat-meadow.webp": "NPS Waysides: The final panel: bear wading a sunlit meadow pool",
+        "/assets/images/way--flat-afloat.webp": "NPS Waysides: The final panel: bear afloat",
+        "/assets/images/way--flat-swim.webp": "NPS Waysides: The final panel: bear swimming",
+        "/assets/images/way--flat-three-bears.webp": "NPS Waysides: The final panel: three bears"
       },
       "inspiration": [
         {
@@ -2137,7 +2147,38 @@
           "image": "/assets/images/way--research-fosu.webp"
         }
       ],
-      "inspirationTitle": "Research: other parks’ refill signs"
+      "inspirationTitle": "Research: other parks’ refill signs",
+      "galleryRows": [
+        [
+          "/assets/images/way--waysides-trio.webp"
+        ],
+        [
+          "/assets/images/way--door-splash.webp",
+          "/assets/images/way--flat-splash.webp"
+        ],
+        [
+          "/assets/images/way--flat-meadow.webp",
+          "/assets/images/way--door-meadow.webp"
+        ],
+        [
+          "/assets/images/way--door-swim.webp",
+          "/assets/images/way--flat-afloat.webp"
+        ],
+        [
+          "/assets/images/way--flat-swim.webp",
+          "/assets/images/way--slat-splash.webp"
+        ],
+        [
+          "/assets/images/way--slat-swim.webp",
+          "/assets/images/way--flat-three-bears.webp"
+        ],
+        [
+          "/assets/images/way--slat-meadow.webp"
+        ],
+        [
+          "/assets/images/way--waysides-trio-early.webp"
+        ]
+      ]
     },
     "mountain-as-a-muse": {
       "title": "Mountain as a Muse",

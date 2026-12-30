@@ -200,7 +200,7 @@ function renderInstagramCards(cards) {
     return out;
   };
   const paras = text => text.split(/\n\s*\n/).map(p => `<p>${esc(p.trim()).replace(/\n/g, "<br>")}</p>`).join("");
-  const items = cards.map(c => `      <article class="ig-card" data-url="${esc(c.url || "")}"${c.video ? ` data-video="${esc(c.video)}"` : ""}${c.poster ? ` data-poster="${esc(c.poster)}"` : ""}${c.made ? ` data-made="${esc(c.made)}"` : ""}${c.audio ? ` data-audio="${esc(c.audio)}"` : ""}${c.repost ? ` data-repost-by="${esc(c.repost.by)}" data-repost-url="${esc(c.repost.url)}"` : ""}${c.full ? ` data-full="${esc(c.full)}"` : ""}${c.images?.length ? ` data-images="${esc(c.images.join(" "))}"` : ""} data-date="${esc(c.date)}" data-format="${esc(c.format)}" data-credit="${esc(c.credit || "")}">
+  const items = cards.map(c => `      <article class="ig-card" id="post-${String(c.title).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}" data-url="${esc(c.url || "")}"${c.video ? ` data-video="${esc(c.video)}"` : ""}${c.poster ? ` data-poster="${esc(c.poster)}"` : ""}${c.made ? ` data-made="${esc(c.made)}"` : ""}${c.audio ? ` data-audio="${esc(c.audio)}"` : ""}${c.repost ? ` data-repost-by="${esc(c.repost.by)}" data-repost-url="${esc(c.repost.url)}"` : ""}${c.full ? ` data-full="${esc(c.full)}"` : ""}${c.images?.length ? ` data-images="${esc(c.images.join(" "))}"` : ""} data-date="${esc(c.date)}" data-format="${esc(c.format)}" data-credit="${esc(c.credit || "")}">
         <div class="ig-card__media"><img src="${esc(c.img)}" alt="" loading="lazy" decoding="async"${c.pos ? ` style="object-position:${esc(c.pos)}"` : ""}>${c.unreleased ? `<span class="ig-card__flag">Unreleased</span>` : ""}</div>
         <div class="ig-card__body">
           <h3 class="ig-card__title">${esc(c.title)}</h3>
@@ -321,7 +321,10 @@ function renderGallerySheet(title, gallery) {
   if (!gallery?.length) return "";
   const T = PAGE.triples || 0;
   let slot = 0;
+  const rowKind = {};
+  if (PAGE.rows) PAGE.rows.forEach((r) => r.forEach((src) => { const d = SIZES[src] || { w: 1, h: 1 }; rowKind[src] = r.length === 1 ? "full" : (d.w > d.h ? "ph" : "pv"); }));
   const kinds = gallery.map((src, i) => {
+    if (PAGE.rows) return rowKind[src] || "full";
     if (i < T) return "third";
     if ((PAGE.quads || []).includes(src)) return "quad";
     if ((PAGE.fulls || []).includes(src)) { slot = 1; return "full"; }
@@ -345,7 +348,7 @@ function renderGallerySheet(title, gallery) {
       <button class="cs-sheet__close cs-zoom__close" type="button" aria-label="Close image">${CLOSE}</button>
     </div>
     <div class="cs-sheet__scroll">
-      <div class="cs-gallery${PAGE.triples || (PAGE.quads || []).length ? " cs-gallery--six" : ""}"${PAGE.scrollshots ? " data-scrollshots" : ""}${PAGE.triples || (PAGE.quads || []).length || (PAGE.fulls || []).length ? " data-manual" : ""}>
+      <div class="cs-gallery${PAGE.rows ? " cs-gallery--pairs" : PAGE.triples || (PAGE.quads || []).length ? " cs-gallery--six" : ""}"${PAGE.scrollshots ? " data-scrollshots" : ""}${PAGE.rows || PAGE.triples || (PAGE.quads || []).length || (PAGE.fulls || []).length ? " data-manual" : ""}>
 ${figs}
       </div>
     </div>
@@ -544,7 +547,7 @@ function buildPage(slug, project) {
     title, teaser, story = [], meta = {}, gallery = [],
     instagram_posts, related = [], impact = [], testimonials = [], stats,
   } = project;
-  PAGE = { slug, title, alts: project.alts || {}, pdfs: project.pdfs || {}, gallery: project.gallery || [], light: project.light || [], notes: project.notes || {}, carousel: project.carousel || [], triples: project.triples || 0, fulls: project.fulls || [], quads: project.quads || [], scrollshots: !!project.scrollshots };
+  PAGE = { slug, title, alts: project.alts || {}, pdfs: project.pdfs || {}, gallery: project.gallery || [], light: project.light || [], notes: project.notes || {}, carousel: project.carousel || [], triples: project.triples || 0, fulls: project.fulls || [], rows: project.galleryRows || null, quads: project.quads || [], scrollshots: !!project.scrollshots };
 
   // Excerpt for the scroll-lit preview: first sentence(s) up to ~240 chars
   function excerpt(text, limit = 240) {

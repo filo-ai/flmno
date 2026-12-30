@@ -1053,6 +1053,10 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
     target = Math.max(0, Math.min(max, base + dy * 0.7));
     if (!raf) raf = requestAnimationFrame(step);
   }, { passive: false });
+  // Deep link: ?post=<card id without "post-"> opens that post
+  const wantPost = new URLSearchParams(location.search).get('post');
+  const deepCard = wantPost && document.getElementById('post-' + wantPost);
+  if (deepCard && wall.contains(deepCard)) requestAnimationFrame(() => { deepCard.scrollIntoView({ block: 'center' }); deepCard.querySelector('.ig-card__more').click(); });
 })();
 
 /* title-bar fade: only after the visitor scrolls (so it never covers the intro at load) */
