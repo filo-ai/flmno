@@ -694,11 +694,11 @@
       },
       "gallery": [
         "/assets/images/eggslut-hbo--bus-stop-poster.webp",
-        "/media/4d1bdb_bbde9b96eba7463e97cd1e5fcc4cd791~mv2.png",
+        "/assets/images/eggslut-hbo--logo-lockup.webp",
         "/assets/images/eggslut-hbo--omelette-poster.webp",
-        "/media/4d1bdb_2b3c4eaa9076473abbd24d1a578b1d31~mv2.png",
-        "/media/4d1bdb_a9e4358fe80345909f7dda5de106b651~mv2.png",
-        "/media/4d1bdb_b2791b92c3a043c7875d60719f2cfe39~mv2.png",
+        "/assets/images/eggslut-hbo--what-came-first-poster.webp",
+        "/assets/images/eggslut-hbo--tshirt.webp",
+        "/assets/images/eggslut-hbo--poster-concrete-wall.webp",
         "/media/4d1bdb_bd58ac4404bf42b5b9087c3238a7b6e4~mv2.png",
         "/assets/images/eggslut-hbo--holding-egg.webp",
         "/assets/images/eggslut-hbo--yolk-smiley.webp"
@@ -1827,7 +1827,7 @@
         "/assets/images/pip--postcards.webp",
         "/assets/images/poetry--ada-limon-paradise.webp",
         "/assets/images/poetry--ada-limon-conversation.webp",
-        "/media/4d1bdb_aa0a991106fb4bd9861203ef05acbf4f~mv2.jpg",
+        "/assets/images/pip--signed-postcard.webp",
         "/assets/images/poetry--unveiling.webp",
         "/assets/images/poetry--uppermost-poster.webp",
         "/assets/images/poetry--you-are-here-book.webp",
@@ -1877,7 +1877,7 @@
         "/assets/images/pip--postcards.webp": "Poetry in Parks: Poetry in Parks Postcard",
         "/assets/images/poetry--ada-limon-paradise.webp": "Poetry in Parks: Ada Limón, U.S. Poet Laureate, Set Against the Mountains That Inspired Her",
         "/assets/images/poetry--ada-limon-conversation.webp": "Poetry in Parks: Ada Limón Addressing the Crowd and My Questions",
-        "/media/4d1bdb_aa0a991106fb4bd9861203ef05acbf4f~mv2.jpg": "Poetry in Parks: Her Autograph for Me",
+        "/assets/images/pip--signed-postcard.webp": "Poetry in Parks: Her Autograph for Me",
         "/assets/images/poetry--unveiling.webp": "Poetry in Parks: The Unveiling",
         "/assets/images/poetry--uppermost-poster.webp": "Poetry in Parks: Uppermost by A. R. Ammons, the Table Artwork",
         "/assets/images/poetry--you-are-here-book.webp": "Poetry in Parks: You Are Here, Edited by Ada Limón, and a Ranger Hat",
@@ -2199,10 +2199,11 @@
         "Skills & Tools": "—"
       },
       "gallery": [
-        "/media/4d1bdb_471480e1417d4f7a9532d79ebed60ef3~mv2.jpg",
+        "/assets/images/ter--sandwich-board.webp",
+        "/assets/images/ter--binder-icons-palette.webp",
         "/assets/images/ter--identity-cover.webp",
         "/assets/images/ter--color-palette.webp",
-        "/media/4d1bdb_1bc995c897d64c9b8f7b10942cf7bd52~mv2.png",
+        "/assets/images/ter--icons.webp",
         "/assets/images/ter--signs.webp",
         "/assets/images/ter--roadside-signs.webp",
         "/assets/images/ter--social-media.webp",
@@ -2234,7 +2235,10 @@
           "href": "../editorial-rhythm/",
           "image": "/assets/images/lettering--a_metal.webp"
         }
-      ]
+      ],
+      "alts": {
+        "/assets/images/ter--binder-icons-palette.webp": "Timed Entry Reservation Campaign: Identity Guide in a Binder"
+      }
     },
     "trees-of-yosemite": {
       "title": "Trees of Yosemite",
