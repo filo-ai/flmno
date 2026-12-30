@@ -19,7 +19,7 @@ function renderHeadline(charsVisible){
   headline.innerHTML=fullText.split("").map((char,index)=>{
     const visible=index<charsVisible;
     const safeChar=char==="&"?"&amp;":char==="<"?"&lt;":char===">"?"&gt;":char;
-    return `<span class="scroll-char ${visible?"visible":""}${flourishAt[index]?" flourish":""}">${safeChar}</span>`;
+    return `<span class="scroll-char ${visible?"visible":""}${flourishAt[index]?" flourish fw"+flourishAt[index].w:""}">${safeChar}</span>`;
   }).join("");
 }
 
