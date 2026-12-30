@@ -366,6 +366,12 @@ function renderStorySheet(title, story, meta, inspo = [], key = "story", inspoTi
     if (it.h) return `        <h3 class="cs-read__h">${esc(it.h)}</h3>`;
     if (it.epigraph) return `        <p class="cs-read__epigraph">${it.epigraph.map(esc).join("<br>")}</p>`;
     if (it.lines) return `        <p class="cs-read__lines">${it.lines.map(esc).join("<br>")}</p>`;
+    if (it.specimen) {
+      const sp = it.specimen;
+      const cards = sp.marks.map((m) => `<li class="cs-spec__card"><span class="cs-spec__g" lang="lut">${esc(m.g)}</span><span class="cs-spec__name">${esc(m.name)}</span><span class="cs-spec__say">${esc(m.say)}</span><span class="cs-spec__ex" lang="lut">${esc(m.ex)}</span></li>`).join("");
+      const words = (sp.words || []).map(([w, g]) => `<span class="cs-spec__word"><b lang="lut">${esc(w)}</b><i>${esc(g)}</i></span>`).join("");
+      return `        <figure class="cs-spec"><figcaption class="cs-spec__head"><span class="cs-spec__title">${esc(sp.title)}</span><span class="cs-spec__sub">${esc(sp.sub)}</span></figcaption><ul class="cs-spec__grid">${cards}</ul>${words ? `<div class="cs-spec__words">${words}</div>` : ""}</figure>`;
+    }
     if (it.pull) return `        <p class="cs-read__pull">${it.pull.map(esc).join("<br>")}</p>`;
     if (it.links) return `        <p class="cs-read__links">${it.links.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} <svg class="ext-arrow" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>`).join("")}</p>`;
     if (it.download) return it.next

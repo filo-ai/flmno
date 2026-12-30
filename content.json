@@ -1924,7 +1924,90 @@
         },
         "There was, it turned out, exactly one Lushootseed font, and beside Frutiger, one of the National Park Service’s house typefaces, it looked like a guest who had misread the dress code. So I made another, modifying Monotype’s Frutiger. I studied the glyphs. I curated the marks. I aligned them. The language school was delighted, and the words now sit on the panel as if they had always been there.",
         {
-          "wide": "/assets/images/way--lushootseed-specimen.webp"
+          "specimen": {
+            "title": "Lushootseed Proto",
+            "sub": "A modified Frutiger, so every mark sits in the same key as the rest of the panel",
+            "marks": [
+              {
+                "g": "ʔ",
+                "name": "Glottal stop",
+                "say": "The catch in “uh-oh.”",
+                "ex": "qʷuʔ"
+              },
+              {
+                "g": "ə",
+                "name": "Schwa",
+                "say": "The soft “uh” in “sofa.”",
+                "ex": "təqʷubəʔ"
+              },
+              {
+                "g": "ʷ",
+                "name": "Raised w",
+                "say": "Rounds the lips on the sound before it.",
+                "ex": "kʷ  qʷ  xʷ"
+              },
+              {
+                "g": "q̓",
+                "name": "Ejective comma",
+                "say": "A popped, pressurized consonant.",
+                "ex": "p̓  t̓  c̓  q̓"
+              },
+              {
+                "g": "ƛ̕",
+                "name": "Barred lambda",
+                "say": "“Tl” in a single burst.",
+                "ex": "ƛ̕"
+              },
+              {
+                "g": "ɬ",
+                "name": "Belted l",
+                "say": "A breathy “l,” like Welsh “ll.”",
+                "ex": "ɬ"
+              },
+              {
+                "g": "x̌",
+                "name": "Wedge on x",
+                "say": "A rasp from the back of the throat.",
+                "ex": "x̌  x̌ʷ"
+              },
+              {
+                "g": "č",
+                "name": "Wedges",
+                "say": "“Ch,” “sh” and “j.”",
+                "ex": "č  š  ǰ"
+              },
+              {
+                "g": "ᶻ",
+                "name": "Raised z",
+                "say": "Turns d into “dz.”",
+                "ex": "dᶻ"
+              },
+              {
+                "g": "á",
+                "name": "Stress accent",
+                "say": "Marks the beat of the word.",
+                "ex": "báqʷuʔ  pədt’ás"
+              }
+            ],
+            "words": [
+              [
+                "qʷuʔ",
+                "water"
+              ],
+              [
+                "báqʷuʔ",
+                "ground snow"
+              ],
+              [
+                "təqʷubəʔ",
+                "snowy mountain"
+              ],
+              [
+                "pədt’ás",
+                "winter"
+              ]
+            ]
+          }
         },
         "Setting Lushootseed alongside Frutiger? [Ask me for the font.](/#contact)",
         "Which one would you have picked?",
@@ -1985,8 +2068,7 @@
         "/assets/images/way--option-3-afloat.webp": "NPS Waysides: No. 3, afloat",
         "/assets/images/way--option-4-swim.webp": "NPS Waysides: No. 4, the swim",
         "/assets/images/way--option-5-two-bears.webp": "NPS Waysides: No. 5, three bears",
-        "/assets/images/way--panel-lushootseed.webp": "NPS Waysides: the final “Taste the Mountain / Saborea la Montaña” panel, with Lushootseed words in the English and Spanish text",
-        "/assets/images/way--lushootseed-specimen.webp": "NPS Waysides: The glottal stop and the schwa, two Lushootseed letters Frutiger never had, drawn to match it"
+        "/assets/images/way--panel-lushootseed.webp": "NPS Waysides: the final “Taste the Mountain / Saborea la Montaña” panel, with Lushootseed words in the English and Spanish text"
       },
       "inspiration": [
         {
