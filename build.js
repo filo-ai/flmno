@@ -352,10 +352,10 @@ ${figs}
   </dialog>`;
 }
 
-function renderStorySheet(title, story, meta, inspo = [], key = "story") {
+function renderStorySheet(title, story, meta, inspo = [], key = "story", inspoTitle = "Inspiration") {
   if (!story?.length) return "";
   let firstDone = false, inspoUsed = false;
-  const inspoHtml = inspo.length ? `\n        <h3 class="cs-read__h">Inspiration</h3>\n${renderRelated(inspo, { linked: false, bare: true, cls: "cs-more--inspo" })}` : "";
+  const inspoHtml = inspo.length ? `\n        <h3 class="cs-read__h">${esc(inspoTitle)}</h3>\n${renderRelated(inspo, { linked: false, bare: true, cls: "cs-more--inspo" })}` : "";
   const zoomCount = story.reduce((n, it) => n + [...(it.strip || []), ...(it.grid || []), ...(it.pages || []), it.hero, it.wide, it.tour?.img].filter((src) => src && !isVideo(src)).length, inspo.length);
   const paras = story.map((it) => {
     if (typeof it === "string") {
@@ -623,7 +623,7 @@ ${renderImpact(impact, testimonials)}
 ${renderRelated(relatedByTags(slug, related))}
   </main>
 ${project.grid || project.guides ? "" : renderGallerySheet(title, gallery)}
-${renderStorySheet(title, story, meta, (project.inspiration || []).map(n => ({ title: n.title, eyebrow: n.source, image: n.image })))}${(project.guides || []).map(g => renderStorySheet(g.name, g.story, meta, [], g.key)).join("")}
+${renderStorySheet(title, story, meta, (project.inspiration || []).map(n => ({ title: n.title, eyebrow: n.source, image: n.image })), "story", project.inspirationTitle || "Inspiration")}${(project.guides || []).map(g => renderStorySheet(g.name, g.story, meta, [], g.key)).join("")}
   <script src="../case-study.js?v=${ASSET_V.js}"></script>
 </body>
 </html>

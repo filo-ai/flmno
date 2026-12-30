@@ -1798,7 +1798,10 @@
         "Yes, there are glaciers. No, they’re not an option. Glacier-fed rivers clog filters. Siphoning off alpine lakes and shallow aquifers? A can of ecological worms. A new supply is still about a decade away.",
         "Years earlier, before anyone had reason to worry, Zero Waste Washington had funded new waterlines, spigots, bottle stations and a wayside to stand beside one. The brief was cheerful: here’s water, fill up. By the time it reached me, it had curdled into something closer to a paradox. I was to advertise a spigot in a park that might run out of water. Come and get it, but go easy.",
         "We started small, with a pilot at Longmire, where the odds of running dry are kinder than up in the subalpine zones.",
-        "The constraints arrived the way constraints do, all at once. Harpers Ferry Center, which sets the rules for park waysides, gives a sign about forty seconds before its reader wanders off, and a generous but limited 24-by-36-inch panel had to make its case in that time. Spanish would share the headline as an equal, not a footnote: “Taste the Mountain,” “Saboree la Montaña.” The nonprofit wanted more words. My colleagues wanted fewer worries; telling the public the park’s water future was uncertain, with a new supply barely on the drawing board, struck some as unwise.",
+        {
+          "inspiration": true
+        },
+        "The constraints arrived the way constraints do, all at once. Harpers Ferry Center, which sets the rules for park waysides, gives a sign about forty seconds before its reader wanders off, and a generous but limited 24-by-36-inch panel had to make its case in that time. Spanish would share the headline as an equal, not a footnote: “Taste the Mountain,” “Saborea la Montaña.” The nonprofit wanted more words. My colleagues wanted fewer worries; telling the public the park’s water future was uncertain, with a new supply barely on the drawing board, struck some as unwise.",
         {
           "tour": {
             "img": "/assets/images/way--waysides-panel.webp",
@@ -1849,7 +1852,7 @@
                 "x": 0.2,
                 "y": 0.56,
                 "w": 0.22,
-                "cap": "Silhouette at sunrise"
+                "cap": "Paddling a pool"
               },
               {
                 "x": 0.456,
@@ -1876,7 +1879,7 @@
         "The pilot sits along the Nisqually River, so I wrote to the Nisqually Indian Tribe’s language school. A full translation would never fit, so together we chose four Lushootseed words to run through both languages: qʷuʔ (water), báqʷuʔ (ground snow), təqʷubəʔ (snowy mountain) and pədt’ás (winter). The panel signs off with an invitation: Speak in Lushootseed.",
         {
           "tour": {
-            "img": "/assets/images/way--waysides-bear-sunrise.webp",
+            "img": "/assets/images/way--waysides-bear-swimming.webp",
             "stops": [
               {
                 "x": 0.5,
@@ -1898,7 +1901,7 @@
                 "cap": "And into the Spanish"
               },
               {
-                "x": 0.33,
+                "x": 0.345,
                 "y": 0.735,
                 "w": 0.17,
                 "cap": "Decoded at the foot of the panel"
@@ -1915,6 +1918,16 @@
         },
         "There was, it turned out, exactly one Lushootseed font, and beside Frutiger, the typeface of the National Park Service, it looked like a guest who had misread the dress code. So I made another, modifying Monotype’s Frutiger. I studied the glyphs. I curated the marks. I aligned them. The language school was delighted, and the words now sit on the panel as if they had always been there.",
         "Setting Lushootseed alongside Frutiger? [Ask me for the font.](/#contact)",
+        "Which one would you have picked?",
+        {
+          "strip": [
+            "/assets/images/way--option-1-splash.webp",
+            "/assets/images/way--option-2-meadow-pool.webp",
+            "/assets/images/way--option-3-afloat.webp",
+            "/assets/images/way--option-4-swim.webp",
+            "/assets/images/way--option-5-two-bears.webp"
+          ]
+        },
         "The result is a single wayside, in three versions, that visitors, park colleagues and the nonprofit alike could live with, and maybe even enjoy.",
         "Not yet installed, these images are purely for presentation."
       ],
@@ -1927,7 +1940,7 @@
       },
       "gallery": [
         "/assets/images/way--waysides-trio.webp",
-        "/assets/images/way--waysides-bear-sunrise.webp",
+        "/assets/images/way--waysides-bear-swimming.webp",
         "/assets/images/way--waysides-bear-in-water-2.webp"
       ],
       "related": [
@@ -1953,11 +1966,74 @@
         }
       ],
       "alts": {
-        "/assets/images/way--waysides-trio.webp": "NPS Waysides: Three versions of “Taste the Mountain” side by side, each with a different bear",
-        "/assets/images/way--waysides-bear-sunrise.webp": "NPS Waysides: “Taste the Mountain” wayside with a bear silhouetted at sunrise",
-        "/assets/images/way--waysides-bear-in-water-2.webp": "NPS Waysides: “Taste the Mountain” wayside with a bear in sunlit water, beside a doorway",
-        "/assets/images/way--waysides-panel.webp": "NPS Waysides: “Taste the Mountain / Saboree la Montaña” wayside with Lushootseed words"
-      }
+        "/assets/images/way--waysides-trio.webp": "NPS Waysides: three versions of the “Taste the Mountain” wayside, each with a different black bear",
+        "/assets/images/way--waysides-bear-in-water-2.webp": "NPS Waysides: “Taste the Mountain / Saborea la Montaña” wayside with a black bear wading a sunlit meadow pool",
+        "/assets/images/way--waysides-panel.webp": "NPS Waysides: “Taste the Mountain / Saborea la Montaña” wayside with Lushootseed words",
+        "/assets/images/way--waysides-bear-swimming.webp": "NPS Waysides: “Taste the Mountain / Saborea la Montaña” wayside with a black bear swimming",
+        "/assets/images/way--option-1-splash.webp": "NPS Waysides: No. 1, the splash",
+        "/assets/images/way--option-2-meadow-pool.webp": "NPS Waysides: No. 2, the meadow pool",
+        "/assets/images/way--option-3-afloat.webp": "NPS Waysides: No. 3, afloat",
+        "/assets/images/way--option-4-swim.webp": "NPS Waysides: No. 4, the swim",
+        "/assets/images/way--option-5-two-bears.webp": "NPS Waysides: No. 5, two bears"
+      },
+      "inspiration": [
+        {
+          "title": "“Water Filling Station”",
+          "source": "Grand Teton National Park",
+          "image": "/assets/images/way--research-grte-moose.webp"
+        },
+        {
+          "title": "The same moose, on a cabin wall",
+          "source": "Grand Teton National Park",
+          "image": "/assets/images/way--research-grte-cabin.webp"
+        },
+        {
+          "title": "Hinged, padlocked and dripping",
+          "source": "Grand Teton National Park",
+          "image": "/assets/images/way--research-grte-locked.webp"
+        },
+        {
+          "title": "A small version on a post",
+          "source": "Grand Teton National Park",
+          "image": "/assets/images/way--research-grte-post.webp"
+        },
+        {
+          "title": "“Zion Spring Water”",
+          "source": "Zion National Park",
+          "image": "/assets/images/way--research-zion.webp"
+        },
+        {
+          "title": "“Grand Canyon Spring Water”",
+          "source": "Grand Canyon National Park",
+          "image": "/assets/images/way--research-grca.webp"
+        },
+        {
+          "title": "“Swinging Bridge Canyon Spring Water”",
+          "source": "",
+          "image": "/assets/images/way--research-swbr.webp"
+        },
+        {
+          "title": "“Water Filling Station”",
+          "source": "Yellowstone National Park",
+          "image": "/assets/images/way--research-yell.webp"
+        },
+        {
+          "title": "“Free Water / Agua gratis”",
+          "source": "White Sands National Park",
+          "image": "/assets/images/way--research-whsa.webp"
+        },
+        {
+          "title": "“Water Bottle Refill Station”",
+          "source": "",
+          "image": "/assets/images/way--research-refill.webp"
+        },
+        {
+          "title": "A refill sign that was taken down",
+          "source": "Fort Sumter National Monument, via The Guardian",
+          "image": "/assets/images/way--research-fosu.webp"
+        }
+      ],
+      "inspirationTitle": "Research: other parks’ refill signs"
     },
     "mountain-as-a-muse": {
       "title": "Mountain as a Muse",
