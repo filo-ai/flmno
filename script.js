@@ -5,7 +5,7 @@ reveals.forEach(el=>observer.observe(el));
 
 document.querySelectorAll('a[href^="#"]').forEach(link=>{link.addEventListener("click",event=>{const target=document.querySelector(link.getAttribute("href"));if(!target)return;event.preventDefault();target.scrollIntoView({behavior: __RM ? 'auto' : 'smooth',block:"start"});closeAllModals?.();})});
 
-const fullText="I am a multidisciplinary graphic designer bringing magic to the mundane with insight & imagination at the center of my practice.";
+const fullText="I'm a multidisciplinary designer who brings magic to the mundane.";
 /* Words set in italics for a touch of magic (character positions, since the headline is revealed letter by letter) */
 const flourishAt=(()=>{const m=new Array(fullText.length).fill(null);["multidisciplinary","magic","insight","imagination"].forEach((w,wi)=>{const i=fullText.indexOf(w);if(i>-1)for(let k=0;k<w.length;k++)m[i+k]={w:wi,i:k}});return m})();
 const headline=document.getElementById("scrollHeadline");
