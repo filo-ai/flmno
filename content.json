@@ -1793,16 +1793,16 @@
       "teaser": "For a mountain famous for its glaciers, water was scarce.",
       "story": [
         "Paradise ran dry.",
-        "On a Saturday in September, easily the busiest weekend on record, the water at Paradise stopped flowing. Not slowed. Stopped. The kind of silence nobody wants to hear. Long story short: a disastrous surprise, and one the park has dreaded repeating ever since.",
-        "Funny thing about a mountain wrapped in glaciers: water is what it’s short on. A string of droughts had left the Pacific Northwest with winter after winter of scant snowpack, and the park’s water facilities were feeling the strain. Meanwhile, about two million visitors, plus employees and the public, were all counting on a handful of spigots.",
-        "The water is out there. Reaching it is another story. The park’s infrastructure is decades old, and glacier-fed rivers can clog even the best filters, which makes them a difficult and expensive option. A new supply is still about a decade away.",
+        "On a Saturday in September, one of the busiest weekends of the fall, the water at Paradise stopped flowing. Not a drop. The kind of silence nobody, ranger or visitor, wants to hear. It was a disaster (some of us called it “poop-gate”), and one that will haunt the park forever.",
+        "Funny thing about a mountain wrapped in glaciers: water is what it’s short on. In fact, we had to treat the park like a desert: use only what we need. A string of droughts had left the Pacific Northwest with winter after winter of scant snowpack, and the park’s water facilities were feeling the strain. Meanwhile, the 2 million people who visit every summer were all counting on a few water bottle stations and spigots.",
+        "That’s not to say there’s no water at all. Reaching it is another story. The park’s infrastructure is decades old, and glacier-fed rivers can clog even the best filters, which makes them a difficult and expensive option. A new supply is still about a decade away.",
         "Enter Zero Waste Washington. The nonprofit knew how short the park was on spigots and funded a wayside to stand beside one, working alongside high school students from the Duwamish Tribe. The score called for a tricky key change: invite people to fill up at a spigot that’s desperately needed, while warning them that demand may outlast supply. Come and get it, but go easy.",
         "That’s where I picked up the baton.",
         "We opened with a single movement: a pilot at Longmire, where the risk of running dry is lower than up in the subalpine zones.",
-        "The melody was the hardest part to write. Yes, there’s water in this park. No, it’s not unlimited. And the reason the snowpack keeps thinning? That was the one note I couldn’t play. Under the administration’s [order to strip interpretive media of anything that “disparages Americans,”](https://www.wlrn.org/government-politics/2025-07-24/trump-told-park-workers-to-report-displays-that-disparage-americans-heres-what-they-flagged) the words “climate change” were off the sheet music. The sign had to carry the tune without them.",
+        "The melody was the hardest part to write. Yes, there’s water in this park. No, it’s not unlimited. And the reason the snowpack keeps thinning? That was the one note I couldn’t play. Under the administration’s [order to strip interpretive media of anything that “disparages Americans,”](https://www.nytimes.com/2025/07/22/climate/trump-national-park-service-history-changes.html) the words “climate change” were off the sheet music. The sign had to carry the tune without them.",
         "Every section wanted a solo. The nonprofit wanted far more text. My colleagues worried about telling the public the park’s water future was uncertain when plans for another supply were barely in development. And everyone, and I mean everyone, had a favorite bear photo. My job was to keep them all in harmony.",
         "And the whole piece had to fit on one panel. Harpers Ferry Center’s guidelines set the key signature for park waysides, and a wayside gets about 40 seconds before its audience walks on. Every word had to land on the beat, and Spanish had to play in unison with English, not as backup.",
-        "Then came auditions. A survey on which animal to feature narrowed it to two finalists: bears and marmots. But the nonprofit’s biggest requirement was an animal drinking water, and the marmots missed their cue. Ursus americanus took the solo. One photo is mine. For the other, I went hunting for stock, because “wildlife drinking water” turns out to be a delightfully niche search.",
+        "Then came auditions. The Duwamish students surveyed which animal to feature, and it came down to two finalists: bears and marmots. But the nonprofit’s biggest requirement was an animal drinking water, and the marmots missed their cue. Ursus americanus took the solo. One photo is mine. For the others, I went hunting for stock, because “wildlife drinking water” turns out to be a delightfully niche search.",
         {
           "tour": {
             "img": "/assets/images/way--water-spigot-thirsty.webp",
@@ -1833,12 +1833,6 @@
                 "cap": "Wildlife, meet water"
               },
               {
-                "x": 0.14,
-                "y": 0.9,
-                "w": 0.36,
-                "cap": "Refill to refresh. Reuse to protect."
-              },
-              {
                 "x": 0.5,
                 "y": 0.5,
                 "w": 1,
@@ -1848,14 +1842,15 @@
             ]
           }
         },
-        "One more voice belonged in the arrangement. With Duwamish students in the ensemble, including something tribal mattered. Six tribes are associated with the mountain, and with the pilot sitting along the Nisqually River, we focused on Lushootseed, the language of the Nisqually Indian Tribe, the People of the River, People of the Grass. I reached out to the tribe’s language school for ideas on weaving the language through the piece, since translating the whole wayside would have meant far more words than could ever fit. Together, we found phrasing that fit the story.",
+        "One more voice belonged in the arrangement. With Duwamish students in the ensemble, including something tribal mattered. Six tribes are associated with the mountain, and with the pilot sitting along the Nisqually River, we focused on Lushootseed, the language of the Nisqually Indian Tribe, the People of the River. I reached out to the tribe’s language school for ideas on weaving the language through the piece, since translating the whole wayside would have meant far more words than could ever fit. Together, we found phrasing that fit the story.",
+        "But it turns out there’s only one font for Lushootseed, with its glottal marks and distinct letters. So I set out to create one that would stay in harmony with the rest of the display. The language school was delighted to see us putting our resources toward inviting the public into their language. Now Lushootseed doesn’t just appear on the sign. It sings in the same key as everything around it.",
         "A big ensemble, a small stage and a short clock. Rehearsal after rehearsal, round after round of iterations, until every part came in on time. The result: a wayside that visitors and the nonprofit alike could experience and enjoy. Bravo, Ursus."
       ],
       "meta": {
         "Client": "Mount Rainier National Park",
         "Funded by": "Zero Waste Washington",
         "Year": "2026",
-        "Role": "Solo: design, copywriting and photography (plus one stock wildlife photo I tracked down)",
+        "Role": "Solo: design, copywriting and photography (plus a few stock wildlife photos I tracked down)",
         "Skills & Tools": "—"
       },
       "gallery": [
