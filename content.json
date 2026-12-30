@@ -143,7 +143,7 @@
             {
               "download": {
                 "label": "Download Guide",
-                "url": "/assets/pdfs/wild-berry-guide.pdf?v=4"
+                "url": "/assets/pdfs/wild-berry-guide.pdf?v=5"
               },
               "next": "mushroom"
             }
@@ -207,7 +207,7 @@
             {
               "download": {
                 "label": "Download Guide",
-                "url": "/assets/pdfs/mushroom-fungi-guide.pdf?v=4"
+                "url": "/assets/pdfs/mushroom-fungi-guide.pdf?v=5"
               },
               "next": "close"
             }
