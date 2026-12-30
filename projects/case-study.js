@@ -1174,3 +1174,37 @@ document.querySelectorAll('.cs-guides').forEach((row) => {
   const seen = new IntersectionObserver(queue);
   figs.forEach((f) => seen.observe(f));
 })();
+
+/* ── Word-linked photos: hover on desktop, tap on phones, Enter/Space on keyboard ── */
+(() => {
+  const place = (el) => {
+    const card = el.querySelector(".cs-peek__card"); if (!card) return;
+    el.style.setProperty("--peek-shift", "0px"); el.classList.remove("is-below");
+    const w = card.offsetWidth, h = card.offsetHeight || w * 0.75, r = el.getBoundingClientRect();
+    const box = (el.closest(".cs-read, .cs-sheet, [role=dialog]") || document.documentElement).getBoundingClientRect();
+    const top = Math.max(box.top, 0) + 64;                       // keep clear of the title bar
+    if (r.top - h - 12 < top) el.classList.add("is-below");
+    const mid = r.left + r.width / 2, pad = 12;
+    const minL = Math.max(box.left, 0) + pad, maxR = Math.min(box.right, innerWidth) - pad;
+    let shift = 0;
+    if (mid - w / 2 < minL) shift = minL - (mid - w / 2);
+    else if (mid + w / 2 > maxR) shift = maxR - (mid + w / 2);
+    el.style.setProperty("--peek-shift", shift + "px");
+  };
+  const open = (el) => { document.querySelectorAll(".cs-peek.is-open").forEach(o => o !== el && close(o)); place(el); el.classList.add("is-open"); el.setAttribute("aria-expanded", "true"); };
+  const close = (el) => { el.classList.remove("is-open"); el.setAttribute("aria-expanded", "false"); };
+  const hover = matchMedia("(hover: hover) and (pointer: fine)");
+  document.addEventListener("pointerover", (e) => { const el = e.target.closest?.(".cs-peek"); if (el && e.pointerType === "mouse") open(el); });
+  document.addEventListener("pointerout", (e) => { const el = e.target.closest?.(".cs-peek"); if (el && e.pointerType === "mouse" && !el.contains(e.relatedTarget)) close(el); });
+  document.addEventListener("click", (e) => {
+    const el = e.target.closest?.(".cs-peek");
+    if (el) { e.preventDefault(); if (e.pointerType === "mouse") { open(el); return; } el.classList.contains("is-open") ? close(el) : open(el); return; }
+    document.querySelectorAll(".cs-peek.is-open").forEach(close);
+  });
+  document.addEventListener("keydown", (e) => {
+    const el = e.target.closest?.(".cs-peek");
+    if (el && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); el.classList.contains("is-open") ? close(el) : open(el); }
+    if (e.key === "Escape") document.querySelectorAll(".cs-peek.is-open").forEach(close);
+  });
+  document.addEventListener("scroll", () => document.querySelectorAll(".cs-peek.is-open").forEach(el => el.matches(":hover") ? place(el) : close(el)), { capture: true, passive: true });
+})();

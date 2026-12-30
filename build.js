@@ -95,9 +95,11 @@ function altFor(src, i) {
 
 
 // ── One label for every image: small eyebrow + Reckless title ──
-const imgLabel = (eyebrow, title, tag = "span", note = "") =>
+const imgLabel = (eyebrow, title, tag = "span", note = "") => (!eyebrow && !title && !note) ? "" :
   `<${tag} class="img-label"${tag === "span" ? ' aria-hidden="true"' : ""}>${eyebrow ? `<span class="img-label__eyebrow">${esc(eyebrow)}</span>` : ""}<span class="img-label__title">${esc(title)}</span>${note ? `<span class="img-label__note">${esc(note)}</span>` : ""}</${tag}>`;
-const descFor = (src, i) => { const a = altFor(src, i); return a.includes(": ") ? a.split(": ").slice(1).join(": ") : `Image ${i + 1}`; };
+// Word-linked photo: a word in a story that shows its photo on hover (tap on phones)
+const peek = (t, src) => { const z = SIZES[src]; const small = z && (z.v || []).includes(800) ? src.replace(/\.webp$/, "-800.webp") : src; return `<span class="cs-peek" tabindex="0" role="button" aria-expanded="false">${t}<span class="cs-peek__card" aria-hidden="true"><img src="${small}" alt="" loading="lazy" draggable="false"></span></span>`; };
+const descFor = (src, i) => { const a = altFor(src, i); return a.includes(": ") ? a.split(": ").slice(1).join(": ") : ""; };
 const tagsFor = (href) => {
   const m = String(href || "").match(/projects\/([^/"]+)|^\.\.\/([^/"]+)\//);
   const slug = m && (m[1] || m[2]);
@@ -356,7 +358,7 @@ function renderStorySheet(title, story, meta, inspo = [], key = "story") {
   const paras = story.map((it) => {
     if (typeof it === "string") {
       const cls = firstDone ? "" : ' class="first"'; firstDone = true;
-      return `        <p${cls}>${esc(it).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, t, u) => /^https?:/.test(u) ? `<a href="${u}" target="_blank" rel="noopener">${t}</a>` : `<a href="${u}">${t}</a>`).replace(/\*([^*\s][^*]*?)\*/g, "<em>$1</em>")}</p>`;
+      return `        <p${cls}>${esc(it).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, t, u) => u.startsWith("img:") ? peek(t, u.slice(4)) : /^https?:/.test(u) ? `<a href="${u}" target="_blank" rel="noopener">${t}</a>` : `<a href="${u}">${t}</a>`).replace(/\*([^*\s][^*]*?)\*/g, "<em>$1</em>")}</p>`;
     }
     if (it.inspiration) { inspoUsed = true; return inspoHtml; }
     if (it.h) return `        <h3 class="cs-read__h">${esc(it.h)}</h3>`;
@@ -632,7 +634,7 @@ for (const [slug, project] of Object.entries(projects)) {
   }
 
   const html = buildPage(slug, project);
-  fs.writeFileSync(path.join(dir, "index.html"), html, "utf8");
+  fs.writeFileSync(path.join(dir, "index.html"), html.replace(/<figcaption><\/figcaption>/g, ""), "utf8");
   console.log(`  built  ${slug}`);
   built++;
   builtSlugs.push(slug);

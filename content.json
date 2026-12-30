@@ -2356,8 +2356,8 @@
       "teaser": "A Guide",
       "lede": "A taste of the mountain, in a brand new guide.",
       "story": [
-        "I'd spent enough time in cities to assume berries were born in plastic clamshells, neatly stacked in a refrigerated aisle. Turns out they also grow on bushes. Abundant. And free.",
-        "Huckleberries were my entry-level berry. It started with a lunch walk with my team down in Longmire. Soon, nobody was walking much. We were grazing."
+        "I'd spent enough time in cities to assume berries were born in plastic clamshells, neatly stacked in a refrigerated aisle. Turns out they also grow on [bushes](img:/assets/images/wbg--salmonberry.webp). Abundant. And free.",
+        "[Huckleberries](img:/assets/images/wbg--huckleberry-picking.webp) were my entry-level berry. It started with a lunch walk with my team down in Longmire. Soon, nobody was walking much. We were grazing."
       ],
       "meta": {
         "Client": "Mount Rainier National Park",
@@ -3869,7 +3869,7 @@
         "/assets/images/bwm--cascade-red-fox.webp": "A Cascade red fox in its dark silver phase, standing in the snow at Paradise",
         "/assets/images/bwm--guide-house-at-dusk.webp": "The Paradise Guide House at dusk, its windows lit, framed by subalpine firs",
         "/assets/images/bwm--marmot-in-the-lupine.webp": "A hoary marmot peeking out of a patch of blooming lupine",
-        "/assets/images/bwm--fall-print-red-cutout.webp": "Peak Season: my fall foliage print hanging above a plaid-covered table, seen through a red cutout"
+        "/assets/images/bwm--fall-print-red-cutout.webp": "Peak Season: Fall Print, Framed in Red"
       }
     },
     "personal-photography": {
