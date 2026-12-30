@@ -286,7 +286,7 @@
         {
           "title": "JR.com",
           "href": "../jackraisanen-com/",
-          "image": "/assets/images/jr-com--jr-com-mobile.gif"
+          "image": "/assets/images/jr-com--tile.webp"
         }
       ],
       "lede": "Tuning into nature all around me.",
@@ -388,10 +388,14 @@
         "/assets/images/coc--seed-heads-twilight.webp",
         "/assets/images/coc--black-tailed-deer.webp",
         "/assets/images/coc--bear-sparkling-water.webp",
-        "/media/4d1bdb_3cfa7850ad574bdbac138bc394475b27~mv2.jpg",
-        "/media/4d1bdb_cd4682afcba548bf9c6dd8a256199637~mv2.jpg",
-        "/media/4d1bdb_6e0cffafeda74e4f947b7ab3f39e82cb~mv2.jpg",
-        "/media/4d1bdb_021b5cf7661c4fa48ea15e49e6bdce00~mv2.jpg",
+        "/assets/images/coc--black-bear-roaming-paradise.webp",
+        "/assets/images/coc--mountain-goats-burroughs.webp",
+        "/assets/images/coc--mountain-goat-sunrise.webp",
+        "/assets/images/coc--paradise-inn-entrance.webp",
+        "/assets/images/coc--sunrise-visitor-center.webp",
+        "/assets/images/coc--beargrass.webp",
+        "/assets/images/coc--western-tanager.webp",
+        "/assets/images/coc--warbler.webp",
         "/assets/images/bwm--bear-on-the-move.webp",
         "/assets/images/bwm--two-cubs.webp",
         "/assets/images/bwm--mama-and-cubs.webp"
@@ -427,7 +431,15 @@
         "/assets/images/bwm--bear-on-the-move.webp": "Cathedral of the Cascades: Black Bear, On the Move",
         "/assets/images/bwm--two-cubs.webp": "Cathedral of the Cascades: Two Cubs",
         "/assets/images/bwm--mama-and-cubs.webp": "Cathedral of the Cascades: Mama Bear and Cubs",
-        "/assets/images/coc--tipsoo-sunset-framed.webp": "Tipsoo Lake sunset print of Mount Rainier in a black frame on a wood floor"
+        "/assets/images/coc--tipsoo-sunset-framed.webp": "Tipsoo Lake sunset print of Mount Rainier in a black frame on a wood floor",
+        "/assets/images/coc--black-bear-roaming-paradise.webp": "Cathedral of the Cascades: Black Bear Roaming Paradise",
+        "/assets/images/coc--mountain-goats-burroughs.webp": "Cathedral of the Cascades: Mountain Goats on Burroughs",
+        "/assets/images/coc--mountain-goat-sunrise.webp": "Cathedral of the Cascades: Mountain Goat at Sunrise",
+        "/assets/images/coc--paradise-inn-entrance.webp": "Cathedral of the Cascades: Paradise Inn",
+        "/assets/images/coc--sunrise-visitor-center.webp": "Cathedral of the Cascades: Sunrise Visitor Center",
+        "/assets/images/coc--beargrass.webp": "Cathedral of the Cascades: Beargrass",
+        "/assets/images/coc--western-tanager.webp": "Cathedral of the Cascades: Western Tanager",
+        "/assets/images/coc--warbler.webp": "Cathedral of the Cascades: Warbler"
       }
     },
     "colorado-symphony-orchestra": {
@@ -476,7 +488,7 @@
         {
           "title": "Lunar Trailblazer Science",
           "href": "../lunar-trailblazer-science/",
-          "image": "/media/4d1bdb_ea874cfda78549aeb92c98e66a860b95~mv2.png"
+          "image": "/assets/images/ltb--conference-stage.webp"
         },
         {
           "title": "Maccheroni Republic",
@@ -657,7 +669,7 @@
         {
           "title": "Lunar Trailblazer Science",
           "href": "../lunar-trailblazer-science/",
-          "image": "/media/4d1bdb_ea874cfda78549aeb92c98e66a860b95~mv2.png"
+          "image": "/assets/images/ltb--conference-stage.webp"
         }
       ],
       "alts": {
@@ -705,7 +717,7 @@
         {
           "title": "Lunar Trailblazer Science",
           "href": "../lunar-trailblazer-science/",
-          "image": "/media/4d1bdb_ea874cfda78549aeb92c98e66a860b95~mv2.png"
+          "image": "/assets/images/ltb--conference-stage.webp"
         },
         {
           "title": "Park Protest",
@@ -1142,7 +1154,7 @@
         "Skills & Tools": "web design, branding"
       },
       "gallery": [
-        "/assets/images/jr-com--jr-com-mobile.gif",
+        "/assets/images/jr-com--mobile-mockup.mp4",
         "/assets/images/jr-com--jr-com-main.webp",
         "/assets/images/jr-com--jr-com-m-v.webp",
         "/assets/images/jr-com--jr-com_flmno.gif",
@@ -1177,12 +1189,12 @@
         }
       ],
       "alts": {
-        "/assets/images/jr-com--jr-com-mobile.gif": "JR.com: Mobile Site, Animated",
         "/assets/images/jr-com--jr-com-main.webp": "JR.com: Homepage, Advocate and Activist",
         "/assets/images/jr-com--jr-com-m-v.webp": "JR.com: Mission and Values",
         "/assets/images/jr-com--jr-com_flmno.gif": "JR.com: Homepage, Writer and Editor, Animated",
         "/assets/images/jr-com--jr-com_logo__flmno.webp": "JR.com: JR Logo",
-        "/assets/images/jr-com--site-video.mp4": "JR.com: Mobile Site, Scroll-through"
+        "/assets/images/jr-com--site-video.mp4": "JR.com: Mobile Site, Scroll-through",
+        "/assets/images/jr-com--mobile-mockup.mp4": "JR.com: Mobile Site, Animated"
       }
     },
     "lunar-trailblazer-science": {
@@ -1305,7 +1317,7 @@
         "Skills & Tools": "branding, identity, illustration, science communication, poster, cartography"
       },
       "gallery": [
-        "/media/4d1bdb_ea874cfda78549aeb92c98e66a860b95~mv2.png",
+        "/assets/images/ltb--conference-stage.webp",
         "/assets/images/ltb--binder.webp",
         "/assets/images/ltb--business-cards.webp",
         "/assets/images/ltb--booklet.webp",
@@ -1349,7 +1361,7 @@
         "/assets/images/ltb--science-communication.webp": "/assets/docs/lunar-trailblazer-science-communication.pdf"
       },
       "alts": {
-        "/media/4d1bdb_ea874cfda78549aeb92c98e66a860b95~mv2.png": "Lunar Trailblazer Science: Lunar Trailblazer Hero",
+        "/assets/images/ltb--conference-stage.webp": "Lunar Trailblazer Science: Lunar Trailblazer Hero",
         "/assets/images/ltb--booklet.webp": "Lunar Trailblazer Science: Mission Branding",
         "/assets/images/ltb--binder.webp": "Lunar Trailblazer Science: Trailblazer Instrument Manual",
         "/assets/images/ltb--infographic.webp": "Lunar Trailblazer Science: Data Acquisition Strategy Poster",
@@ -1453,7 +1465,7 @@
         {
           "title": "Lunar Trailblazer Science",
           "href": "../lunar-trailblazer-science/",
-          "image": "/media/4d1bdb_ea874cfda78549aeb92c98e66a860b95~mv2.png"
+          "image": "/assets/images/ltb--conference-stage.webp"
         },
         {
           "title": "Reproduction in the Age of Extinction",
@@ -1499,9 +1511,9 @@
       },
       "inspiration": [
         {
-          "title": "Inspiration 1",
+          "title": "The Classic Red Fiat",
           "source": "",
-          "image": "/media/4d1bdb_6a3bb0753c674ee9bddbb57d0239e874~mv2.jpg"
+          "image": "/assets/images/mr--fiat.webp"
         },
         {
           "title": "Inspiration 2",
@@ -1511,17 +1523,17 @@
         {
           "title": "Inspiration 3",
           "source": "",
-          "image": "/media/4d1bdb_2a5423a659e24230b8d48f48b7c706fa~mv2.jpeg"
+          "image": "/assets/images/mr--pastificio-sign.webp"
+        },
+        {
+          "title": "Inspiration 5",
+          "source": "",
+          "image": "/assets/images/mr--pastificio-storefront.webp"
         },
         {
           "title": "Inspiration 4",
           "source": "",
           "image": "/assets/images/mr--door-plate.webp"
-        },
-        {
-          "title": "The Classic Red Fiat",
-          "source": "",
-          "image": "/assets/images/mr--fiat.webp"
         }
       ]
     },
@@ -1548,7 +1560,7 @@
         {
           "title": "Mountain in Motion",
           "href": "../mount-rainier-in-motion/",
-          "image": "/media/4d1bdb_f3d3908b2bbf4ca39e78322ef0eae496~mv2.gif"
+          "image": "/assets/images/mora--intro-tile.webp"
         },
         {
           "title": "Atmospheric Images",
@@ -1595,7 +1607,7 @@
         "Skills & Tools": "motion graphics, videos, digital"
       },
       "gallery": [
-        "/media/4d1bdb_f3d3908b2bbf4ca39e78322ef0eae496~mv2.gif",
+        "/assets/images/mora--intro-laptop.mp4",
         "/assets/images/mora--125th-anniversary-brochures.mp4",
         "/assets/images/mora--social-media-videos.mp4",
         "/assets/images/mora--125th-series-intro.mp4"
@@ -1630,7 +1642,8 @@
       "alts": {
         "/assets/images/mora--125th-anniversary-brochures.mp4": "Mountain in Motion: 125th Anniversary: Brochures for Social Media",
         "/assets/images/mora--social-media-videos.mp4": "Mountain in Motion: Social Media Videos",
-        "/assets/images/mora--125th-series-intro.mp4": "Mountain in Motion: 125th Series Intro"
+        "/assets/images/mora--125th-series-intro.mp4": "Mountain in Motion: 125th Series Intro",
+        "/assets/images/mora--intro-laptop.mp4": "Mountain in Motion: 125th Anniversary Intro"
       }
     },
     "mount-rainier-visitor-center-winter-and-spring-panels": {
@@ -1653,7 +1666,7 @@
         "/media/4d1bdb_eb1052fc503644618c930aace77ee373~mv2.jpg",
         "/assets/images/jvc--three-panels.webp",
         "/assets/images/mora--tatoosh-black-and-white.webp",
-        "/media/4d1bdb_cee71eccfa624fbf9dc262bda3075207~mv2.jpeg",
+        "/assets/images/muse--tipsoo-late-fall.webp",
         "/assets/images/jvc--panels-with-plants.webp"
       ],
       "related": [
@@ -1700,7 +1713,7 @@
         "Skills & Tools": "photography"
       },
       "gallery": [
-        "/media/4d1bdb_cee71eccfa624fbf9dc262bda3075207~mv2.jpeg",
+        "/assets/images/muse--tipsoo-late-fall.webp",
         "/assets/images/mora--bear-in-mountain-ash.webp",
         "/assets/images/mora--tatoosh-black-and-white.webp",
         "/media/4d1bdb_a8cb89f817af4eaa8b7a128e2719fafc~mv2.jpg",
@@ -1708,7 +1721,8 @@
         "/assets/images/muse--tipsoo.webp",
         "/assets/images/muse--paradise-snow-day.webp",
         "/assets/images/bwm--fall-color-study.webp",
-        "/assets/images/bwm--milky-way-rainier.webp"
+        "/assets/images/bwm--milky-way-rainier.webp",
+        "/assets/images/muse--sunrise-lodge-lupine.webp"
       ],
       "related": [
         {
@@ -1742,7 +1756,9 @@
         "/assets/images/muse--tipsoo.webp": "Mountain as a Muse: Tipsoo Lake",
         "/assets/images/muse--paradise-snow-day.webp": "Mountain as a Muse: Paradise Snow Day",
         "/assets/images/bwm--fall-color-study.webp": "Mountain as a Muse: A sea of huckleberry plants setting a blaze to Paradise meadows",
-        "/assets/images/bwm--milky-way-rainier.webp": "Mountain as a Muse: Milky Way over Rainier"
+        "/assets/images/bwm--milky-way-rainier.webp": "Mountain as a Muse: Milky Way over Rainier",
+        "/assets/images/muse--tipsoo-late-fall.webp": "Mountain as a Muse: Tipsoo Lake, Late Fall",
+        "/assets/images/muse--sunrise-lodge-lupine.webp": "Mountain as a Muse: Sunrise"
       }
     },
     "park-protest": {
@@ -1901,7 +1917,7 @@
         {
           "title": "Lunar Trailblazer Science",
           "href": "../lunar-trailblazer-science/",
-          "image": "/media/4d1bdb_ea874cfda78549aeb92c98e66a860b95~mv2.png"
+          "image": "/assets/images/ltb--conference-stage.webp"
         },
         {
           "title": "Eggslut",
@@ -1953,7 +1969,7 @@
         {
           "title": "Lunar Trailblazer Science",
           "href": "../lunar-trailblazer-science/",
-          "image": "/media/4d1bdb_ea874cfda78549aeb92c98e66a860b95~mv2.png"
+          "image": "/assets/images/ltb--conference-stage.webp"
         },
         {
           "title": "Park Protest",
@@ -2027,7 +2043,7 @@
         {
           "title": "Lunar Trailblazer Science",
           "href": "../lunar-trailblazer-science/",
-          "image": "/media/4d1bdb_ea874cfda78549aeb92c98e66a860b95~mv2.png"
+          "image": "/assets/images/ltb--conference-stage.webp"
         },
         {
           "title": "Park Protest",
@@ -3785,15 +3801,18 @@
         "/assets/images/bwm--fall-hillside-firs.webp",
         "/assets/images/bwm--pastel-sky-tipsoo.webp",
         "/assets/images/bwm--golden-hour-tipsoo.webp",
+        "/assets/images/bwm--tipsoo-sunset-framed.webp",
         "/assets/images/bwm--garter-snake.webp",
         "/assets/images/bwm--crystal-lake-rainier.webp",
         "/assets/images/bwm--lupine-meadow.webp",
         "/assets/images/bwm--tatoosh-stars.webp",
         "/assets/images/bwm--paradise-fog.webp",
         "/assets/images/bwm--black-tailed-deer-fawn.webp",
+        "/assets/images/bwm--cascade-red-fox-framed.webp",
         "/assets/images/bwm--cascade-red-fox.webp",
         "/assets/images/bwm--guide-house-at-dusk.webp",
-        "/assets/images/bwm--marmot-in-the-lupine.webp"
+        "/assets/images/bwm--marmot-in-the-lupine.webp",
+        "/assets/images/bwm--pinnacle-peak-trail.webp"
       ],
       "related": [],
       "alts": {
@@ -3810,7 +3829,10 @@
         "/assets/images/bwm--cascade-red-fox.webp": "A Cascade red fox in its dark silver phase, standing in the snow at Paradise",
         "/assets/images/bwm--guide-house-at-dusk.webp": "The Paradise Guide House at dusk, its windows lit, framed by subalpine firs",
         "/assets/images/bwm--marmot-in-the-lupine.webp": "A hoary marmot peeking out of a patch of blooming lupine",
-        "/assets/images/bwm--fall-print-red-cutout.webp": "Peak Season: Kaleidoscope of foliage at Paradise"
+        "/assets/images/bwm--fall-print-red-cutout.webp": "Peak Season: Kaleidoscope of foliage at Paradise",
+        "/assets/images/bwm--tipsoo-sunset-framed.webp": "Peak Season: Tipsoo Lake Sunset, Framed",
+        "/assets/images/bwm--cascade-red-fox-framed.webp": "Peak Season: Cascade Red Fox, Framed",
+        "/assets/images/bwm--pinnacle-peak-trail.webp": "Peak Season: Pinnacle Peak Trail"
       }
     },
     "personal-photography": {
@@ -3826,6 +3848,7 @@
         "/assets/images/personal--los-angeles.webp",
         "/assets/images/personal--boats-on-bde-maka-ska.webp",
         "/assets/images/personal--saguaro-sunset.webp",
+        "/assets/images/personal--joshua-tree-new-moon-framed.webp",
         "/assets/images/personal--enchantments-sunrise-2026.webp",
         "/assets/images/personal--enchantments-golden-hour-peaks.webp",
         "/assets/images/personal--enchantments-layered-ridges.webp",
@@ -3843,7 +3866,8 @@
         "/assets/images/personal--enchantments-lookout-larches.webp": "Personal Photography: Lookout in the Larches, The Enchantments",
         "/assets/images/personal--alabama-hills-moonrise.webp": "Personal Photography: Moonrise, Alabama Hills",
         "/assets/images/personal--enchantments-framed.webp": "The Enchantments print in a black frame leaning against a warm wood wall in evening sun",
-        "/assets/images/personal--sequoia-winter-morning.webp": "Giant sequoias dusted with fresh snow on a winter morning"
+        "/assets/images/personal--sequoia-winter-morning.webp": "Giant sequoias dusted with fresh snow on a winter morning",
+        "/assets/images/personal--joshua-tree-new-moon-framed.webp": "Personal Photography: New Moon, Joshua Tree, 2024"
       },
       "related": [
         {
