@@ -2208,7 +2208,7 @@
       },
       "gallery": [
         "/assets/images/ter--sandwich-board.webp",
-        "/assets/images/ter--identity-guide-binder-navy.webp",
+        "/assets/images/ter--identity-guide-binder-yellow.webp",
         "/assets/images/ter--identity-cover.webp",
         "/assets/images/ter--color-palette.webp",
         "/assets/images/ter--icons.webp",
@@ -2245,7 +2245,7 @@
         }
       ],
       "alts": {
-        "/assets/images/ter--identity-guide-binder-navy.webp": "Timed Entry Reservation Campaign: Identity Guide, Bound"
+        "/assets/images/ter--identity-guide-binder-yellow.webp": "Timed Entry Reservation Campaign: Identity Guide, Bound"
       }
     },
     "trees-of-yosemite": {
