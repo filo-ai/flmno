@@ -1801,6 +1801,51 @@
         "Copywriting was the hardest part. Yes, there’s water in this park. No, it’s not unlimited. I also had to help visitors understand that a changing climate is thinning the snowpack, without ever saying “climate change.” Under the administration’s [order to strip interpretive media of anything that “disparages Americans,”](https://www.wlrn.org/government-politics/2025-07-24/trump-told-park-workers-to-report-displays-that-disparage-americans-heres-what-they-flagged) those words were off the table.",
         "It demanded diplomacy. The nonprofit wanted far more text. My colleagues worried about telling the public the park’s water future was uncertain when plans for another supply were barely in development. And all of us had opinions on which bear photo was best.",
         "It also meant fitting a lot into very little. Harpers Ferry Center’s guidelines give park waysides their distinctive style, and a wayside has to make its point in 40 seconds. The image had to be magnetic and relevant, with wildlife interacting with water. One photo is mine. For the other, I went hunting for stock of wildlife drinking water, a niche I thoroughly enjoyed. Every word had to count, and Spanish got equal billing with English.",
+        {
+          "tour": {
+            "img": "/assets/images/way--water-spigot-thirsty.webp",
+            "stops": [
+              {
+                "x": 0.5,
+                "y": 0.5,
+                "w": 1,
+                "cap": "Water Spigot Wayside, Longmire",
+                "full": true
+              },
+              {
+                "x": 0.5,
+                "y": 0.12,
+                "w": 0.95,
+                "cap": "English and Spanish, equal billing"
+              },
+              {
+                "x": 0.5,
+                "y": 0.21,
+                "w": 0.95,
+                "cap": "Every word has to count"
+              },
+              {
+                "x": 0.42,
+                "y": 0.43,
+                "w": 0.6,
+                "cap": "Wildlife, meet water"
+              },
+              {
+                "x": 0.14,
+                "y": 0.9,
+                "w": 0.36,
+                "cap": "Refill to refresh. Reuse to protect."
+              },
+              {
+                "x": 0.5,
+                "y": 0.5,
+                "w": 1,
+                "cap": "40 seconds to make the point",
+                "full": true
+              }
+            ]
+          }
+        },
         "Six tribes are associated with the mountain. With the pilot at Longmire, along the Nisqually River, we focused on Lushootseed, the language of the Nisqually Indian Tribe, who call themselves the People of the River, People of the Grass. I reached out to the tribe’s language school for ideas on weaving the language in without translating the whole wayside, which would have been far more words than could ever fit. Together we arrived at solutions that best fit the story.",
         "A lot of demands, a small space and a short clock. Round after round of iterations later, I was thrilled to meet the challenge: a high-quality wayside that visitors and the nonprofit alike could experience and enjoy."
       ],
