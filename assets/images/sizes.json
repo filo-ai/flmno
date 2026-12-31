@@ -3126,5 +3126,59 @@
       1400
     ],
     "c": "#3f4927"
+  },
+  "/assets/images/npsb--wild-berry--mockup-sunlit.webp": {
+    "w": 2400,
+    "h": 1800,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#999181"
+  },
+  "/assets/images/npsb--wildflower--mockup-yellow-flowers.webp": {
+    "w": 1700,
+    "h": 2550,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#505633"
+  },
+  "/assets/images/npsb--wildflower--hoverfly-daisy.webp": {
+    "w": 1800,
+    "h": 1200,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#586442"
+  },
+  "/assets/images/npsb--wildflower--fireweed.webp": {
+    "w": 1365,
+    "h": 2048,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#617345"
+  },
+  "/assets/images/npsb--wildflower--guide-front-v1.webp": {
+    "w": 1700,
+    "h": 2800,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#b0b2a0"
+  },
+  "/assets/images/npsb--wildflower--guide-back-v1.webp": {
+    "w": 1700,
+    "h": 2800,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#d0cbc8"
   }
 }

@@ -3,15 +3,7 @@
     "nps-brochures": {
       "title": "NPS Brochures",
       "teaser": "Field guides to the mountain's smaller celebrities.",
-      "lede": "The mountain may be the headline at Mount Rainier National Park, but the fine print is where it gets good. Berries punctuate the understory. Mushrooms footnote the forest floor after a downpour. Lichens scribble across every limb and rock.\n\nShort on time, most of us skim. At national parks, I call this headline hiking: chasing a few viewpoints in hopes we've seen it all, when really we've only glanced at the cover. I was a repeat offender. Fortunately, three seasons in a row at the mountain gave me time to read between the lines, and witness secrets in plain (and not-so-plain) sight.\n\nBelieve it or not, even three seasons barely scratches the surface. Consider these field guides my annotated findings: more than a teaser, less than a book. What you're looking at, what it's up to, and the so-what. Enjoy the cliff notes.",
-      "story": [
-        {
-          "img": "/assets/images/npsb--guides-stack.webp"
-        },
-        "The mountain may be the headline at Mount Rainier National Park, but the fine print is where it gets good. Berries punctuate the understory. Mushrooms footnote the forest floor after a downpour. Lichens scribble across every limb and rock.",
-        "Short on time, most of us skim. At national parks, I call this headline hiking: chasing a few viewpoints in hopes we've seen it all, when really we've only glanced at the cover. I was a repeat offender. Fortunately, three seasons in a row at the mountain gave me time to read between the lines, and witness secrets in plain (and not-so-plain) sight.",
-        "Believe it or not, even three seasons barely scratches the surface. Consider these field guides my annotated findings: more than a teaser, less than a book. What you're looking at, what it's up to, and the so-what. Enjoy the cliff notes."
-      ],
+      "lede": "The mountain may be the headline at Mount Rainier National Park, but the fine print is where it gets good. Berries punctuate the understory. Mushrooms footnote the forest floor after a downpour. Lichens scribble across every limb and rock.",
       "meta": {
         "Client": "Mount Rainier National Park",
         "Year": "2026",
@@ -25,7 +17,9 @@
         "/assets/images/npsb--mushroom--mockup-sunlit-pair.webp",
         "/assets/images/npsb--mushroom--guide-front-v11.webp",
         "/assets/images/npsb--wildflower-berry--mockup-sunlit.webp",
-        "/assets/images/npsb--wild-berry--guide-front-v9.webp",
+        "/assets/images/npsb--wild-berry--mockup-sunlit.webp",
+        "/assets/images/npsb--wildflower--mockup-yellow-flowers.webp",
+        "/assets/images/npsb--wildflower--guide-front-v1.webp",
         "/assets/images/npsb--paradise-meadows.webp",
         "/assets/images/npsb--lichen--guide-on-moss.webp",
         "/assets/images/npsb--black-bear-mountain-ash.webp",
@@ -36,7 +30,9 @@
         "/assets/images/npsb--aster.webp",
         "/assets/images/npsb--mushroom--chicken-shelves.webp",
         "/assets/images/npsb--mountain-ash-cluster.webp",
-        "/assets/images/npsb--asters-meadow.webp"
+        "/assets/images/npsb--asters-meadow.webp",
+        "/assets/images/npsb--wildflower--fireweed.webp",
+        "/assets/images/npsb--wildflower--hoverfly-daisy.webp"
       ],
       "related": [],
       "alts": {
@@ -83,7 +79,13 @@
         "/assets/images/npsb--mushroom--mockup-sunlit-pair.webp": "NPS Brochures: Mushroom and Fungi Guide, front and back, in window light",
         "/assets/images/npsb--marmot-flowers.webp": "NPS Brochures: Hoary marmot snacking on wildflowers. NPS / Filo Merid",
         "/assets/images/npsb--aster.webp": "NPS Brochures: Aster in a subalpine meadow. NPS / Filo Merid",
-        "/assets/images/npsb--asters-meadow.webp": "NPS Brochures: Asters in a subalpine meadow. NPS / Filo Merid"
+        "/assets/images/npsb--asters-meadow.webp": "NPS Brochures: Asters in a subalpine meadow. NPS / Filo Merid",
+        "/assets/images/npsb--wild-berry--mockup-sunlit.webp": "NPS Brochures: Wild Berry Guide in afternoon sun",
+        "/assets/images/npsb--wildflower--mockup-yellow-flowers.webp": "NPS Brochures: Subalpine Wildflowers Guide resting on yellow blooms",
+        "/assets/images/npsb--wildflower--hoverfly-daisy.webp": "NPS Brochures: A hoverfly on a subalpine daisy. NPS / Filo Merid",
+        "/assets/images/npsb--wildflower--fireweed.webp": "NPS Brochures: Fireweed in bloom. NPS / Filo Merid",
+        "/assets/images/npsb--wildflower--guide-front-v1.webp": "NPS Brochures: Subalpine Wildflowers Guide, front",
+        "/assets/images/npsb--wildflower--guide-back-v1.webp": "NPS Brochures: Subalpine Wildflowers Guide, back"
       },
       "guides": [
         {
@@ -122,12 +124,12 @@
               "next": "wild-berry"
             }
           ],
-          "pill": "Coming soon"
+          "pill": "New"
         },
         {
           "key": "wild-berry",
           "name": "Wild Berry Guide",
-          "image": "/assets/images/npsb--wild-berry--guide-front-v9.webp",
+          "image": "/assets/images/npsb--wild-berry--mockup-sunlit.webp",
           "story": [
             {
               "hero": "/assets/images/npsb--guide-on-moss.webp",
@@ -247,7 +249,7 @@
                 "label": "Download Guide",
                 "url": "/assets/pdfs/mushroom-fungi-guide.pdf?v=11"
               },
-              "next": "close",
+              "next": "wildflower",
               "watch": [
                 [
                   "Watch the UFO video",
@@ -256,7 +258,54 @@
               ]
             }
           ],
-          "pill": "Coming soon"
+          "pill": "New"
+        },
+        {
+          "key": "wildflower",
+          "name": "Subalpine Wildflowers Guide",
+          "image": "/assets/images/npsb--wildflower--mockup-yellow-flowers.webp",
+          "pill": "New",
+          "story": [
+            {
+              "hero": "/assets/images/npsb--asters-meadow.webp",
+              "pos": "50%"
+            },
+            "The wildflower meadows are probably the most popular attraction at Mount Rainier. Everyone has seen them. Everyone has a photo of them. Which made photographing them a fun challenge: how do you show people something fresh in a place they think they already know?",
+            "They're beautiful, obviously. They're also more fragile than they look. About 2 million people visit the park each year, and a lot of them head straight for the flowers. Every step off the trail crushes about 17 plants, and five people cutting across a meadow can wear a path that takes 25 to 30 years to recover.",
+            {
+              "grid": [
+                "/assets/images/npsb--marmot-flowers.webp",
+                "/assets/images/npsb--wildflower--hoverfly-daisy.webp",
+                "/assets/images/npsb--aster.webp"
+              ],
+              "cols": 3
+            },
+            "So this guide does two jobs. It introduces the flowers, and it asks visitors to meet them from the trail.",
+            "If you want to get to know them, here's a challenge in four steps. Step one: notice them. Slow down long enough to see more than a blur of color. Step two: learn their common names. Step three: learn their scientific names. Step four: learn who pollinates them. Many of these flowers have coevolved with their pollinators, and once you know who's visiting whom, a meadow starts to look like a very busy neighborhood.",
+            {
+              "wide": "/assets/images/npsb--wildflower--fireweed.webp"
+            },
+            "There's far more blooming up there than one brochure can hold. The next chapter of this project might be wildflowers alone.",
+            {
+              "pages": [
+                "/assets/images/npsb--wildflower--guide-front-v1.webp",
+                "/assets/images/npsb--wildflower--guide-back-v1.webp"
+              ]
+            },
+            {
+              "download": {
+                "label": "Download Guide",
+                "url": "/assets/pdfs/subalpine-wildflowers-guide.pdf?v=1"
+              },
+              "next": "close",
+              "watch": [
+                [
+                  "Watch Law & Order: Meadow Victims Unit",
+                  "https://www.instagram.com/p/DcwCsyCCSuN/"
+                ]
+              ]
+            }
+          ]
         }
       ],
       "impact": [
@@ -279,7 +328,11 @@
         ],
         [
           "/assets/images/npsb--wildflower-berry--mockup-sunlit.webp",
-          "/assets/images/npsb--wild-berry--guide-front-v9.webp"
+          "/assets/images/npsb--wild-berry--mockup-sunlit.webp"
+        ],
+        [
+          "/assets/images/npsb--wildflower--mockup-yellow-flowers.webp",
+          "/assets/images/npsb--wildflower--guide-front-v1.webp"
         ],
         [
           "/assets/images/npsb--paradise-meadows.webp",
@@ -303,14 +356,27 @@
         ],
         [
           "/assets/images/npsb--asters-meadow.webp"
+        ],
+        [
+          "/assets/images/npsb--wildflower--fireweed.webp",
+          "/assets/images/npsb--wildflower--hoverfly-daisy.webp"
         ]
       ],
       "pdfs": {
         "/assets/images/npsb--lichen--guide-front-v11.webp": "/assets/pdfs/lichen-guide.pdf?v=11",
         "/assets/images/npsb--mushroom--guide-front-v11.webp": "/assets/pdfs/mushroom-fungi-guide.pdf?v=11",
-        "/assets/images/npsb--wild-berry--guide-front-v9.webp": "/assets/pdfs/wild-berry-guide.pdf?v=10"
+        "/assets/images/npsb--wild-berry--guide-front-v9.webp": "/assets/pdfs/wild-berry-guide.pdf?v=10",
+        "/assets/images/npsb--wildflower--guide-front-v1.webp": "/assets/pdfs/subalpine-wildflowers-guide.pdf?v=1"
       },
-      "pdfLabel": "View the full guide (PDF)"
+      "pdfLabel": "View the full guide (PDF)",
+      "_storyHidden": [
+        {
+          "img": "/assets/images/npsb--guides-stack.webp"
+        },
+        "The mountain may be the headline at Mount Rainier National Park, but the fine print is where it gets good. Berries punctuate the understory. Mushrooms footnote the forest floor after a downpour. Lichens scribble across every limb and rock.",
+        "Short on time, most of us skim. At national parks, I call this headline hiking: chasing a few viewpoints in hopes we've seen it all, when really we've only glanced at the cover. I was a repeat offender. Fortunately, three seasons in a row at the mountain gave me time to read between the lines, and witness secrets in plain (and not-so-plain) sight.",
+        "Believe it or not, even three seasons barely scratches the surface. Consider these field guides my annotated findings: more than a teaser, less than a book. What you're looking at, what it's up to, and the so-what. Enjoy the cliff notes."
+      ]
     },
     "bird-radio": {
       "title": "Birds of a Frequency",
@@ -374,7 +440,7 @@
         {
           "title": "NPS Brochures",
           "href": "../nps-brochures/",
-          "image": "/assets/images/npsb--guide-on-moss.webp"
+          "image": "/assets/images/npsb--mushroom--mockup-clean.webp"
         },
         {
           "title": "JR.com",
