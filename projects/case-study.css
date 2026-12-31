@@ -3621,3 +3621,9 @@ html:root:root .cs-read.ig-read .cap-list li::before { content: ""; position: ab
 html:root:root .cs-read.ig-read p a { color: inherit; text-decoration: underline; text-decoration-color: rgba(244, 244, 239, 0.4); text-underline-offset: 3px; word-break: break-word; }
 @font-face { font-family: "Apercu"; src: url("/assets/fonts/ApercuPro-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; font-display: swap; }
 html:root:root:root:root:root:root:root .cs-sheet .cs-read p em, html:root:root:root:root:root:root:root .cs-sheet .cs-read p i { font-weight: 400 !important; }
+
+/* body links: bold, no underline */
+html:root:root:root .cs-read p a:not(.cs-pill), html:root:root:root .cs-lede a, html:root:root:root .cs-story__text a,
+html:root:root:root .cs-read.ig-read p a { text-decoration: none !important; font-weight: 500 !important; color: #fff !important; }
+html:root:root:root .cs-read p a:not(.cs-pill):hover, html:root:root:root .cs-lede a:hover, html:root:root:root .cs-story__text a:hover,
+html:root:root:root .cs-read.ig-read p a:hover { opacity: .75; text-decoration: none !important; }

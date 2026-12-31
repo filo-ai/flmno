@@ -114,7 +114,7 @@
             },
             {
               "tour": {
-                "img": "/assets/images/npsb--lichen--guide-front-v11.webp",
+                "img": "/assets/images/npsb--lichen--tour-front.webp",
                 "stops": [
                   {
                     "x": 0.5,
@@ -159,7 +159,7 @@
             },
             {
               "tour": {
-                "img": "/assets/images/npsb--lichen--guide-back-v11.webp",
+                "img": "/assets/images/npsb--lichen--tour-back.webp",
                 "stops": [
                   {
                     "x": 0.5,
@@ -274,7 +274,7 @@
             },
             {
               "tour": {
-                "img": "/assets/images/npsb--wild-berry--guide-front-v9.webp",
+                "img": "/assets/images/npsb--wild-berry--tour-front.webp",
                 "stops": [
                   {
                     "x": 0.5,
@@ -319,7 +319,7 @@
             },
             {
               "tour": {
-                "img": "/assets/images/npsb--wild-berry--guide-back-v9.webp",
+                "img": "/assets/images/npsb--wild-berry--tour-back.webp",
                 "stops": [
                   {
                     "x": 0.5,
@@ -434,7 +434,7 @@
             },
             {
               "tour": {
-                "img": "/assets/images/npsb--mushroom--guide-front-v11.webp",
+                "img": "/assets/images/npsb--mushroom--tour-front.webp",
                 "stops": [
                   {
                     "x": 0.5,
@@ -491,7 +491,7 @@
             },
             {
               "tour": {
-                "img": "/assets/images/npsb--mushroom--guide-back-v11.webp",
+                "img": "/assets/images/npsb--mushroom--tour-back.webp",
                 "stops": [
                   {
                     "x": 0.5,
@@ -584,7 +584,7 @@
             "There's far more blooming up there than one brochure can hold. The next chapter of this project might be wildflowers alone.",
             {
               "tour": {
-                "img": "/assets/images/npsb--wildflower--guide-front-v3.webp",
+                "img": "/assets/images/npsb--wildflower--tour-front.webp",
                 "stops": [
                   {
                     "x": 0.5,
@@ -635,7 +635,7 @@
             },
             {
               "tour": {
-                "img": "/assets/images/npsb--wildflower--guide-back-v2.webp",
+                "img": "/assets/images/npsb--wildflower--tour-back.webp",
                 "stops": [
                   {
                     "x": 0.5,

@@ -3216,5 +3216,53 @@
       1400
     ],
     "c": "#b0b2a0"
+  },
+  "/assets/images/npsb--lichen--tour-front.webp": {
+    "w": 3150,
+    "h": 5188,
+    "v": [],
+    "c": "#f2f2f0"
+  },
+  "/assets/images/npsb--lichen--tour-back.webp": {
+    "w": 3150,
+    "h": 5188,
+    "v": [],
+    "c": "#f2f2f0"
+  },
+  "/assets/images/npsb--mushroom--tour-front.webp": {
+    "w": 3150,
+    "h": 5188,
+    "v": [],
+    "c": "#f2f2f0"
+  },
+  "/assets/images/npsb--mushroom--tour-back.webp": {
+    "w": 3150,
+    "h": 5188,
+    "v": [],
+    "c": "#f2f2f0"
+  },
+  "/assets/images/npsb--wild-berry--tour-front.webp": {
+    "w": 3150,
+    "h": 5188,
+    "v": [],
+    "c": "#f2f2f0"
+  },
+  "/assets/images/npsb--wild-berry--tour-back.webp": {
+    "w": 3150,
+    "h": 5188,
+    "v": [],
+    "c": "#f2f2f0"
+  },
+  "/assets/images/npsb--wildflower--tour-front.webp": {
+    "w": 3150,
+    "h": 5188,
+    "v": [],
+    "c": "#f2f2f0"
+  },
+  "/assets/images/npsb--wildflower--tour-back.webp": {
+    "w": 3150,
+    "h": 5188,
+    "v": [],
+    "c": "#f2f2f0"
   }
 }
