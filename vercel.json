@@ -11,6 +11,11 @@
   ],
   "redirects": [
     {
+      "source": "/projects/nps-waysides/:path*",
+      "destination": "/projects/wayside-for-a-watershed-moment/",
+      "permanent": true
+    },
+    {
       "source": "/projects/wild-berry-guide/:path*",
       "destination": "/projects/nps-brochures/",
       "permanent": true

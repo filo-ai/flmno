@@ -2384,7 +2384,7 @@
         "/assets/images/jvc--panel-deceptive-dangers.webp": "Deceptive Dangers! winter safety panel with hazards, a planning checklist and the ten essentials"
       }
     },
-    "nps-waysides": {
+    "wayside-for-a-watershed-moment": {
       "title": "Wayside for a Watershed Moment",
       "teaser": "For a mountain famous for its glaciers, water was scarce.",
       "story": [
@@ -2629,10 +2629,10 @@
       },
       "gallery": [
         "/assets/images/way--waysides-trio.webp",
-        "/assets/images/way--door-splash.webp",
-        "/assets/images/way--flat-splash.webp",
         "/assets/images/way--flat-meadow.webp",
         "/assets/images/way--slat-meadow.webp",
+        "/assets/images/way--door-splash.webp",
+        "/assets/images/way--flat-splash.webp",
         "/assets/images/way--slat-splash.webp",
         "/assets/images/way--flat-swim.webp",
         "/assets/images/way--waysides-trio-early.webp"
@@ -2675,11 +2675,11 @@
         "/assets/images/way--slat-swim.webp": "Wayside for a Watershed Moment: The wayside on a slatted wall, bear afloat",
         "/assets/images/way--slat-meadow.webp": "Wayside for a Watershed Moment: The wayside on a slatted wall, bear wading a sunlit meadow pool",
         "/assets/images/way--waysides-trio-early.webp": "Wayside for a Watershed Moment: An earlier round of the three waysides",
-        "/assets/images/way--flat-splash.webp": "Wayside for a Watershed Moment: The final panel: bear mid-splash",
-        "/assets/images/way--flat-meadow.webp": "Wayside for a Watershed Moment: The final panel: bear wading a sunlit meadow pool",
-        "/assets/images/way--flat-afloat.webp": "Wayside for a Watershed Moment: The final panel: bear afloat",
-        "/assets/images/way--flat-swim.webp": "Wayside for a Watershed Moment: The final panel: bear swimming",
-        "/assets/images/way--flat-three-bears.webp": "Wayside for a Watershed Moment: The final panel: three bears"
+        "/assets/images/way--flat-splash.webp": "Wayside for a Watershed Moment: A panel candidate: bear mid-splash",
+        "/assets/images/way--flat-meadow.webp": "Wayside for a Watershed Moment: A panel candidate: bear wading a sunlit meadow pool",
+        "/assets/images/way--flat-afloat.webp": "Wayside for a Watershed Moment: A panel candidate: bear afloat",
+        "/assets/images/way--flat-swim.webp": "Wayside for a Watershed Moment: A panel candidate: bear swimming",
+        "/assets/images/way--flat-three-bears.webp": "Wayside for a Watershed Moment: A panel candidate: three bears"
       },
       "inspiration": [
         {
@@ -2744,12 +2744,12 @@
           "/assets/images/way--waysides-trio.webp"
         ],
         [
-          "/assets/images/way--door-splash.webp",
-          "/assets/images/way--flat-splash.webp"
-        ],
-        [
           "/assets/images/way--flat-meadow.webp",
           "/assets/images/way--slat-meadow.webp"
+        ],
+        [
+          "/assets/images/way--door-splash.webp",
+          "/assets/images/way--flat-splash.webp"
         ],
         [
           "/assets/images/way--slat-splash.webp",
