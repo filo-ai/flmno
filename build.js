@@ -396,7 +396,7 @@ function renderStorySheet(title, story, meta, inspo = [], key = "story", inspoTi
     if (it.pull) return `        <p class="cs-read__pull">${it.pull.map(esc).join("<br>")}</p>`;
     if (it.links) return `        <p class="cs-read__links">${it.links.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} <svg class="ext-arrow" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>`).join("")}</p>`;
     if (it.download) return it.next
-      ? `        <div class="cs-g-actions">${downloadPill(it.download)}<button type="button" class="cs-pill" data-next="${esc(it.next)}">${it.next === "close" ? "Back to all guides" : `Next guide <span aria-hidden="true">→</span>`}</button>${(it.watch || []).map(([t, u]) => `<a class="cs-pill cs-pill--watch" href="${esc(u)}">${esc(t)}</a>`).join("")}</div>`
+      ? `        <div class="cs-g-actions">${downloadPill(it.download)}<button type="button" class="cs-pill" data-next="${esc(it.next)}">${it.next === "close" ? "Back to all guides" : `Next guide <span aria-hidden="true">→</span>`}</button>${(it.watch || []).map(([t, u]) => `<a class="cs-pill cs-pill--watch" href="${esc(u)}">${esc(t)} <span aria-hidden="true">→</span></a>`).join("")}</div>`
       : `        <p>${downloadPill(it.download)}</p>`;
     if (it.quote) return `        <blockquote class="cs-read__quote">${esc(it.quote)}</blockquote>`;
     if (it.terms) return `        <dl class="cs-read__terms">${it.terms.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join("")}</dl>`;
