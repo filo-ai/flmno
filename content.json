@@ -112,10 +112,74 @@
               "wide": "/assets/images/npsb--lichen--alpine.webp"
             },
             {
-              "pages": [
-                "/assets/images/npsb--lichen--guide-front-v11.webp",
-                "/assets/images/npsb--lichen--guide-back-v11.webp"
-              ]
+              "tour": {
+                "img": "/assets/images/npsb--lichen--guide-front-v11.webp",
+                "stops": [
+                  {
+                    "x": 0.5,
+                    "y": 0.5,
+                    "w": 1,
+                    "cap": "Lichen Guide",
+                    "full": true
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.3,
+                    "w": 1,
+                    "cap": "Not moss. Not a plant. A partnership."
+                  },
+                  {
+                    "x": 0.6,
+                    "y": 0.51,
+                    "w": 0.78,
+                    "cap": "Shrubby: the ones that branch out"
+                  },
+                  {
+                    "x": 0.6,
+                    "y": 0.83,
+                    "w": 0.78,
+                    "cap": "Leafy: a top, an underside and lobes"
+                  }
+                ]
+              }
+            },
+            {
+              "tour": {
+                "img": "/assets/images/npsb--lichen--guide-back-v11.webp",
+                "stops": [
+                  {
+                    "x": 0.5,
+                    "y": 0.5,
+                    "w": 1,
+                    "cap": "Crusty, rare and slow",
+                    "full": true
+                  },
+                  {
+                    "x": 0.6,
+                    "y": 0.18,
+                    "w": 0.78,
+                    "cap": "Crusty: practically painted on"
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.49,
+                    "w": 1,
+                    "cap": "Slow to grow, slow to mend"
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.72,
+                    "w": 1,
+                    "cap": "Rare and remarkable"
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.88,
+                    "w": 1,
+                    "cap": "By the numbers"
+                  }
+                ]
+              }
             },
             {
               "download": {
@@ -176,10 +240,68 @@
               "cols": 2
             },
             {
-              "pages": [
-                "/assets/images/npsb--wild-berry--guide-front-v9.webp",
-                "/assets/images/npsb--wild-berry--guide-back-v9.webp"
-              ]
+              "tour": {
+                "img": "/assets/images/npsb--wild-berry--guide-front-v9.webp",
+                "stops": [
+                  {
+                    "x": 0.5,
+                    "y": 0.5,
+                    "w": 1,
+                    "cap": "Wild Berry Guide",
+                    "full": true
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.31,
+                    "w": 1,
+                    "cap": "A taste of the mountain"
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.44,
+                    "w": 1,
+                    "cap": "What to know before you forage"
+                  },
+                  {
+                    "x": 0.6,
+                    "y": 0.77,
+                    "w": 0.78,
+                    "cap": "Edible, sour or a very bad idea"
+                  }
+                ]
+              }
+            },
+            {
+              "tour": {
+                "img": "/assets/images/npsb--wild-berry--guide-back-v9.webp",
+                "stops": [
+                  {
+                    "x": 0.5,
+                    "y": 0.5,
+                    "w": 1,
+                    "cap": "Look, don’t taste",
+                    "full": true
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.15,
+                    "w": 1,
+                    "cap": "Warning: dangerous, toxic or poisonous"
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.5,
+                    "w": 1,
+                    "cap": "How berries shape life and landscape"
+                  },
+                  {
+                    "x": 0.75,
+                    "y": 0.78,
+                    "w": 0.55,
+                    "cap": "Hyperphagia: non-stop feasting"
+                  }
+                ]
+              }
             },
             {
               "download": {
@@ -246,10 +368,74 @@
               "cols": 4
             },
             {
-              "pages": [
-                "/assets/images/npsb--mushroom--guide-front-v11.webp",
-                "/assets/images/npsb--mushroom--guide-back-v11.webp"
-              ]
+              "tour": {
+                "img": "/assets/images/npsb--mushroom--guide-front-v11.webp",
+                "stops": [
+                  {
+                    "x": 0.5,
+                    "y": 0.5,
+                    "w": 1,
+                    "cap": "Mushroom & Fungi Guide",
+                    "full": true
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.33,
+                    "w": 1,
+                    "cap": "The mushroom is only the fruit"
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.43,
+                    "w": 1,
+                    "cap": "Unidentified Fungal Objects"
+                  },
+                  {
+                    "x": 0.6,
+                    "y": 0.65,
+                    "w": 0.78,
+                    "cap": "Partners: the dealmakers"
+                  },
+                  {
+                    "x": 0.6,
+                    "y": 0.9,
+                    "w": 0.78,
+                    "cap": "Takers: the outlaws"
+                  }
+                ]
+              }
+            },
+            {
+              "tour": {
+                "img": "/assets/images/npsb--mushroom--guide-back-v11.webp",
+                "stops": [
+                  {
+                    "x": 0.5,
+                    "y": 0.5,
+                    "w": 1,
+                    "cap": "Recyclers and oddballs",
+                    "full": true
+                  },
+                  {
+                    "x": 0.6,
+                    "y": 0.17,
+                    "w": 0.78,
+                    "cap": "Recyclers: the undertakers"
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.45,
+                    "w": 1,
+                    "cap": "A fungus among the Pinus genus"
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.74,
+                    "w": 1,
+                    "cap": "The fungus that wakes the bats"
+                  }
+                ]
+              }
             },
             {
               "download": {
@@ -294,10 +480,68 @@
             },
             "There's far more blooming up there than one brochure can hold. The next chapter of this project might be wildflowers alone.",
             {
-              "pages": [
-                "/assets/images/npsb--wildflower--guide-front-v1.webp",
-                "/assets/images/npsb--wildflower--guide-back-v1.webp"
-              ]
+              "tour": {
+                "img": "/assets/images/npsb--wildflower--guide-front-v1.webp",
+                "stops": [
+                  {
+                    "x": 0.5,
+                    "y": 0.5,
+                    "w": 1,
+                    "cap": "Subalpine Wildflowers",
+                    "full": true
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.33,
+                    "w": 1,
+                    "cap": "No time to waste, and no shortcuts"
+                  },
+                  {
+                    "x": 0.6,
+                    "y": 0.62,
+                    "w": 0.78,
+                    "cap": "Yellow / White"
+                  },
+                  {
+                    "x": 0.18,
+                    "y": 0.86,
+                    "w": 0.4,
+                    "cap": "Don’t feed the marmots"
+                  }
+                ]
+              }
+            },
+            {
+              "tour": {
+                "img": "/assets/images/npsb--wildflower--guide-back-v1.webp",
+                "stops": [
+                  {
+                    "x": 0.5,
+                    "y": 0.5,
+                    "w": 1,
+                    "cap": "More color, more care",
+                    "full": true
+                  },
+                  {
+                    "x": 0.6,
+                    "y": 0.16,
+                    "w": 0.78,
+                    "cap": "Blue / Violet"
+                  },
+                  {
+                    "x": 0.6,
+                    "y": 0.53,
+                    "w": 0.78,
+                    "cap": "Red / Pink / Orange"
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.84,
+                    "w": 1,
+                    "cap": "Keep an eye out for trail scars"
+                  }
+                ]
+              }
             },
             {
               "download": {
@@ -1464,7 +1708,61 @@
           ]
         },
         {
-          "img": "/assets/images/ltb--infographic.webp"
+          "tour": {
+            "img": "/assets/images/ltb--infographic.webp",
+            "stops": [
+              {
+                "x": 0.5,
+                "y": 0.5,
+                "w": 1,
+                "cap": "The whole mission, one page",
+                "full": true
+              },
+              {
+                "x": 0.47,
+                "y": 0.38,
+                "w": 0.5,
+                "cap": "Follow the trail"
+              },
+              {
+                "x": 0.5,
+                "y": 0.53,
+                "w": 0.4,
+                "cap": "Find the footprint"
+              },
+              {
+                "x": 0.83,
+                "y": 0.2,
+                "w": 0.34,
+                "cap": "Read the fingerprint"
+              },
+              {
+                "x": 0.84,
+                "y": 0.46,
+                "w": 0.3,
+                "cap": "Look for water"
+              },
+              {
+                "x": 0.15,
+                "y": 0.85,
+                "w": 0.34,
+                "cap": "Two instruments, one small spacecraft"
+              },
+              {
+                "x": 0.8,
+                "y": 0.9,
+                "w": 0.42,
+                "cap": "The coldest places in the solar system"
+              },
+              {
+                "x": 0.5,
+                "y": 0.5,
+                "w": 1,
+                "cap": "Legible, not simpler",
+                "full": true
+              }
+            ]
+          }
         },
         {
           "h": "THE RESULT"
