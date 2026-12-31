@@ -428,8 +428,7 @@ function renderStorySheet(title, story, meta, inspo = [], key = "story", inspoTi
       const { img, stops } = it.tour, d = SIZES[img] || { w: 1, h: 1 };
       return `        <div class="cs-tour" data-stops="${esc(JSON.stringify(stops))}" data-ar="${(d.h / d.w).toFixed(4)}" style="--n:${stops.length};--ar:${d.w}/${d.h}">
           <div class="cs-tour__pin">
-            <figure class="cs-tour__frame cs-read__zoom"><img src="${img}" alt="${esc(altFor(img, -1))}" loading="lazy" draggable="false"></figure>
-            <p class="cs-tour__cap" aria-live="polite">${esc(stops[0].cap)}</p>
+            <figure class="cs-tour__frame cs-read__zoom"><img src="${img}" alt="${esc(altFor(img, -1))}" loading="lazy" draggable="false"><p class="cs-tour__cap" aria-live="polite">${esc(stops[0].cap)}</p></figure>
           </div>
         </div>`;
     }
