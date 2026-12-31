@@ -17,7 +17,7 @@
         "/assets/images/npsb--mushroom--mockup-sunlit-pair.webp",
         "/assets/images/npsb--mushroom--guide-front-v11.webp",
         "/assets/images/npsb--wildflower-berry--mockup-sunlit.webp",
-        "/assets/images/npsb--wild-berry--mockup-sunlit.webp",
+        "/assets/images/npsb--wild-berry--mockup-sunlit-v2.webp",
         "/assets/images/npsb--wildflower--mockup-yellow-flowers.webp",
         "/assets/images/npsb--wildflower--guide-front-v3.webp",
         "/assets/images/npsb--paradise-meadows.webp",
@@ -46,8 +46,8 @@
         "/assets/images/npsb--blue-berries.webp": "NPS Brochures: Queen's cup (Clintonia). NPS / Filo Merid",
         "/assets/images/npsb--red-berries.webp": "NPS Brochures: Baneberry in dappled light. NPS / Filo Merid",
         "/assets/images/npsb--huckleberries.webp": "NPS Brochures: Berries on the branch. NPS / Filo Merid",
-        "/assets/images/npsb--wild-berry--guide-front-v9.webp": "NPS Brochures: Wild Berry Guide, front",
-        "/assets/images/npsb--wild-berry--guide-back-v9.webp": "NPS Brochures: Wild Berry Guide, back",
+        "/assets/images/npsb--wild-berry--guide-front-v10.webp": "NPS Brochures: Wild Berry Guide, front",
+        "/assets/images/npsb--wild-berry--guide-back-v10.webp": "NPS Brochures: Wild Berry Guide, back",
         "/assets/images/npsb--lichen--guide-front-v11.webp": "NPS Brochures: Lichen Guide, front",
         "/assets/images/npsb--lichen--guide-back-v11.webp": "NPS Brochures: Lichen Guide, back",
         "/assets/images/npsb--lichen--candy.webp": "NPS Brochures: Candy lichen, also called fairy barf. NPS / Filo Merid",
@@ -80,7 +80,7 @@
         "/assets/images/npsb--marmot-flowers.webp": "NPS Brochures: Hoary marmot snacking on wildflowers. NPS / Filo Merid",
         "/assets/images/npsb--aster.webp": "NPS Brochures: Aster in a subalpine meadow. NPS / Filo Merid",
         "/assets/images/npsb--asters-meadow.webp": "NPS Brochures: Asters in a subalpine meadow. NPS / Filo Merid",
-        "/assets/images/npsb--wild-berry--mockup-sunlit.webp": "NPS Brochures: Wild Berry Guide in afternoon sun",
+        "/assets/images/npsb--wild-berry--mockup-sunlit-v2.webp": "NPS Brochures: Wild Berry Guide in afternoon sun",
         "/assets/images/npsb--wildflower--mockup-yellow-flowers.webp": "NPS Brochures: Subalpine Wildflowers Guide resting on yellow blooms",
         "/assets/images/npsb--wildflower--hoverfly-daisy.webp": "NPS Brochures: A hoverfly on a subalpine daisy. NPS / Filo Merid",
         "/assets/images/npsb--wildflower--fireweed.webp": "NPS Brochures: Fireweed in bloom. NPS / Filo Merid",
@@ -233,10 +233,10 @@
         {
           "key": "wild-berry",
           "name": "Wild Berry Guide",
-          "image": "/assets/images/npsb--wild-berry--mockup-sunlit.webp",
+          "image": "/assets/images/npsb--wild-berry--mockup-sunlit-v2.webp",
           "story": [
             {
-              "hero": "/assets/images/npsb--wild-berry--mockup-sunlit.webp",
+              "hero": "/assets/images/npsb--wild-berry--mockup-sunlit-v2.webp",
               "pos": "50%"
             },
             "It started with a lunch walk around the park with my team. I'd spent enough time in cities to assume berries were born in plastic clamshells, neatly stacked in a refrigerated aisle. Imagine my surprise when I discovered they also grew on bushes. Abundant. And free.",
@@ -274,7 +274,7 @@
             },
             {
               "tour": {
-                "img": "/assets/images/npsb--wild-berry--tour-front.webp",
+                "img": "/assets/images/npsb--wild-berry--tour-front-v2.webp",
                 "stops": [
                   {
                     "x": 0.5,
@@ -284,26 +284,26 @@
                     "full": true
                   },
                   {
-                    "x": 0.09,
-                    "y": 0.565,
-                    "w": 0.3,
-                    "cap": "Green means go. Red means absolutely not."
-                  },
-                  {
-                    "x": 0.6,
-                    "y": 0.42,
-                    "w": 0.7,
+                    "x": 0.62,
+                    "y": 0.43,
+                    "w": 0.55,
                     "cap": "One gallon per person, per day"
                   },
                   {
-                    "x": 0.527,
-                    "y": 0.594,
+                    "x": 0.6,
+                    "y": 0.535,
+                    "w": 0.6,
+                    "cap": "Green means go. Red means absolutely not."
+                  },
+                  {
+                    "x": 0.525,
+                    "y": 0.606,
                     "w": 0.28,
                     "cap": "Vaccinium deliciosum: the chef’s kiss"
                   },
                   {
-                    "x": 0.527,
-                    "y": 0.868,
+                    "x": 0.525,
+                    "y": 0.898,
                     "w": 0.28,
                     "cap": "The meh face: edible, but sour or mealy"
                   },
@@ -319,7 +319,7 @@
             },
             {
               "tour": {
-                "img": "/assets/images/npsb--wild-berry--tour-back.webp",
+                "img": "/assets/images/npsb--wild-berry--tour-back-v2.webp",
                 "stops": [
                   {
                     "x": 0.5,
@@ -330,33 +330,33 @@
                   },
                   {
                     "x": 0.525,
-                    "y": 0.106,
+                    "y": 0.108,
                     "w": 0.28,
                     "cap": "Devil’s club: the name is the warning"
                   },
                   {
-                    "x": 0.887,
-                    "y": 0.106,
+                    "x": 0.88,
+                    "y": 0.108,
                     "w": 0.28,
                     "cap": "Baneberry: pretty and poisonous"
                   },
                   {
                     "x": 0.8,
-                    "y": 0.33,
+                    "y": 0.43,
                     "w": 0.38,
                     "cap": "Purple-tinted hands, passed between generations"
                   },
                   {
                     "x": 0.8,
-                    "y": 0.5,
-                    "w": 0.38,
-                    "cap": "Meadows shaped by fire and tradition"
-                  },
-                  {
-                    "x": 0.8,
-                    "y": 0.74,
+                    "y": 0.78,
                     "w": 0.38,
                     "cap": "Hyperphagia: non-stop feasting"
+                  },
+                  {
+                    "x": 0.42,
+                    "y": 0.82,
+                    "w": 0.42,
+                    "cap": "Meadows shaped by fire and tradition"
                   },
                   {
                     "x": 0.5,
@@ -371,7 +371,7 @@
             {
               "download": {
                 "label": "Download Guide",
-                "url": "/assets/pdfs/wild-berry-guide.pdf?v=10"
+                "url": "/assets/pdfs/wild-berry-guide.pdf?v=11"
               },
               "next": "mushroom",
               "watch": [
@@ -714,7 +714,7 @@
         ],
         [
           "/assets/images/npsb--wildflower-berry--mockup-sunlit.webp",
-          "/assets/images/npsb--wild-berry--mockup-sunlit.webp"
+          "/assets/images/npsb--wild-berry--mockup-sunlit-v2.webp"
         ],
         [
           "/assets/images/npsb--wildflower--mockup-yellow-flowers.webp",
@@ -751,7 +751,7 @@
       "pdfs": {
         "/assets/images/npsb--lichen--guide-front-v11.webp": "/assets/pdfs/lichen-guide.pdf?v=11",
         "/assets/images/npsb--mushroom--guide-front-v11.webp": "/assets/pdfs/mushroom-fungi-guide.pdf?v=11",
-        "/assets/images/npsb--wild-berry--guide-front-v9.webp": "/assets/pdfs/wild-berry-guide.pdf?v=10",
+        "/assets/images/npsb--wild-berry--guide-front-v10.webp": "/assets/pdfs/wild-berry-guide.pdf?v=11",
         "/assets/images/npsb--wildflower--guide-front-v3.webp": "/assets/pdfs/subalpine-wildflowers-guide.pdf?v=4"
       },
       "pdfLabel": "View the full guide (PDF)",

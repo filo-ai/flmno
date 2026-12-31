@@ -3241,18 +3241,6 @@
     "v": [],
     "c": "#f2f2f0"
   },
-  "/assets/images/npsb--wild-berry--tour-front.webp": {
-    "w": 3150,
-    "h": 5188,
-    "v": [],
-    "c": "#f2f2f0"
-  },
-  "/assets/images/npsb--wild-berry--tour-back.webp": {
-    "w": 3150,
-    "h": 5188,
-    "v": [],
-    "c": "#f2f2f0"
-  },
   "/assets/images/npsb--wildflower--tour-front.webp": {
     "w": 3150,
     "h": 5188,
@@ -3264,5 +3252,44 @@
     "h": 5188,
     "v": [],
     "c": "#f2f2f0"
+  },
+  "/assets/images/npsb--wild-berry--guide-front-v10.webp": {
+    "w": 1700,
+    "h": 2800,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#bec3af"
+  },
+  "/assets/images/npsb--wild-berry--guide-back-v10.webp": {
+    "w": 1700,
+    "h": 2800,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#c2c0b5"
+  },
+  "/assets/images/npsb--wild-berry--tour-front-v2.webp": {
+    "w": 3150,
+    "h": 5188,
+    "v": [],
+    "c": "#f2f2f0"
+  },
+  "/assets/images/npsb--wild-berry--tour-back-v2.webp": {
+    "w": 3150,
+    "h": 5188,
+    "v": [],
+    "c": "#f2f2f0"
+  },
+  "/assets/images/npsb--wild-berry--mockup-sunlit-v2.webp": {
+    "w": 2400,
+    "h": 1800,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#999181"
   }
 }
