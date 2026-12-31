@@ -85,7 +85,7 @@
         "/assets/images/npsb--wildflower--hoverfly-daisy.webp": "NPS Brochures: A hoverfly on a subalpine daisy. NPS / Filo Merid",
         "/assets/images/npsb--wildflower--fireweed.webp": "NPS Brochures: Fireweed in bloom. NPS / Filo Merid",
         "/assets/images/npsb--wildflower--guide-front-v1.webp": "NPS Brochures: Subalpine Wildflowers Guide, front",
-        "/assets/images/npsb--wildflower--guide-back-v1.webp": "NPS Brochures: Subalpine Wildflowers Guide, back",
+        "/assets/images/npsb--wildflower--guide-back-v2.webp": "NPS Brochures: Subalpine Wildflowers Guide, back",
         "/assets/images/npsb--wildflower--mockup-sunlit.webp": "NPS Brochures: Subalpine Wildflowers Guide in afternoon sun",
         "/assets/images/npsb--wildflower--mockup-sunlit-angled.webp": "NPS Brochures: Subalpine Wildflowers Guide in afternoon sun"
       },
@@ -514,7 +514,7 @@
             },
             {
               "tour": {
-                "img": "/assets/images/npsb--wildflower--guide-back-v1.webp",
+                "img": "/assets/images/npsb--wildflower--guide-back-v2.webp",
                 "stops": [
                   {
                     "x": 0.5,
@@ -547,7 +547,7 @@
             {
               "download": {
                 "label": "Download Guide",
-                "url": "/assets/pdfs/subalpine-wildflowers-guide.pdf?v=1"
+                "url": "/assets/pdfs/subalpine-wildflowers-guide.pdf?v=2"
               },
               "next": "close",
               "watch": [
@@ -618,7 +618,7 @@
         "/assets/images/npsb--lichen--guide-front-v11.webp": "/assets/pdfs/lichen-guide.pdf?v=11",
         "/assets/images/npsb--mushroom--guide-front-v11.webp": "/assets/pdfs/mushroom-fungi-guide.pdf?v=11",
         "/assets/images/npsb--wild-berry--guide-front-v9.webp": "/assets/pdfs/wild-berry-guide.pdf?v=10",
-        "/assets/images/npsb--wildflower--guide-front-v1.webp": "/assets/pdfs/subalpine-wildflowers-guide.pdf?v=1"
+        "/assets/images/npsb--wildflower--guide-front-v1.webp": "/assets/pdfs/subalpine-wildflowers-guide.pdf?v=2"
       },
       "pdfLabel": "View the full guide (PDF)",
       "story": [
