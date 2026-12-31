@@ -2629,10 +2629,10 @@
       },
       "gallery": [
         "/assets/images/way--waysides-trio.webp",
-        "/assets/images/way--flat-meadow.webp",
-        "/assets/images/way--slat-meadow.webp",
         "/assets/images/way--door-splash.webp",
         "/assets/images/way--flat-splash.webp",
+        "/assets/images/way--flat-meadow.webp",
+        "/assets/images/way--slat-meadow.webp",
         "/assets/images/way--slat-splash.webp",
         "/assets/images/way--flat-swim.webp",
         "/assets/images/way--waysides-trio-early.webp"
@@ -2744,12 +2744,12 @@
           "/assets/images/way--waysides-trio.webp"
         ],
         [
-          "/assets/images/way--flat-meadow.webp",
-          "/assets/images/way--slat-meadow.webp"
-        ],
-        [
           "/assets/images/way--door-splash.webp",
           "/assets/images/way--flat-splash.webp"
+        ],
+        [
+          "/assets/images/way--flat-meadow.webp",
+          "/assets/images/way--slat-meadow.webp"
         ],
         [
           "/assets/images/way--slat-splash.webp",
@@ -2759,7 +2759,12 @@
           "/assets/images/way--waysides-trio-early.webp"
         ]
       ],
-      "lede": "A wayside is the sign you read while your bottle fills. This one is meant to stand beside a new spigot at Longmire, in Mount Rainier National Park, with about forty seconds to convince you of two things at once: the water here is free and good, and it isn’t endless.\n\nI designed it, wrote it and shot one of its bears: a 24-by-36-inch panel in English and Spanish, threaded with Lushootseed, the language of the Nisqually Indian Tribe, and set in a typeface I modified so all three could share the page. Zero Waste Washington funded it. A drought made it complicated."
+      "lede": "A wayside is the sign you read while your bottle fills. This one is meant to stand beside a new spigot at Longmire, in Mount Rainier National Park, with about forty seconds to convince you of two things at once: the water here is free and good, and it isn’t endless.\n\nI designed it, wrote it and shot one of its bears: a 24-by-36-inch panel in English and Spanish, threaded with Lushootseed, the language of the Nisqually Indian Tribe, and set in a typeface I modified so all three could share the page. Zero Waste Washington funded it. A drought made it complicated.",
+      "carousel": [
+        "/assets/images/way--waysides-trio.webp",
+        "/assets/images/way--flat-splash.webp",
+        "/assets/images/way--door-splash.webp"
+      ]
     },
     "mountain-as-a-muse": {
       "title": "Mountain as a Muse",
