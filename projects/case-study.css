@@ -3643,3 +3643,11 @@ html:root .cs-tour__frame { position: relative; }
 
 /* looping videos inside stories fill the column at their own aspect */
 html:root:root .cs-read figure.cs-read__fig video { display: block; width: 100% !important; height: auto !important; max-width: 100%; }
+
+/* ── Image labels (project rows, Related Work) read like the homepage tiles:
+      small caps category, then the title in Reckless ── */
+html:root:root:root:root:root:root:root:root .img-label__title {
+  font-family: "Reckless", Georgia, serif !important; font-weight: 500 !important; font-size: 27px !important;
+  letter-spacing: 0.36px !important; line-height: 1.2 !important; text-transform: none !important; color: #fff !important;
+}
+html:root:root:root:root:root:root:root:root .img-label__eyebrow + .img-label__title { margin-top: 2px !important; }
