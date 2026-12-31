@@ -4,7 +4,14 @@
       "title": "NPS Brochures",
       "teaser": "Field guides to the mountain's smaller celebrities.",
       "lede": "The mountain may be the headline at Mount Rainier National Park, but the fine print is where it gets good. Berries punctuate the understory. Mushrooms footnote the forest floor after a downpour. Lichens scribble across every limb and rock.\n\nShort on time, most of us skim. At national parks, I call this headline hiking: chasing a few viewpoints in hopes we've seen it all, when really we've only glanced at the cover. I was a repeat offender. Fortunately, three seasons in a row at the mountain gave me time to read between the lines, and witness secrets in plain (and not-so-plain) sight.\n\nBelieve it or not, even three seasons barely scratches the surface. Consider these field guides my annotated findings: more than a teaser, less than a book. What you're looking at, what it's up to, and the so-what. Enjoy the cliff notes.",
-      "story": [],
+      "story": [
+        {
+          "img": "/assets/images/npsb--guides-stack.webp"
+        },
+        "The mountain may be the headline at Mount Rainier National Park, but the fine print is where it gets good. Berries punctuate the understory. Mushrooms footnote the forest floor after a downpour. Lichens scribble across every limb and rock.",
+        "Short on time, most of us skim. At national parks, I call this headline hiking: chasing a few viewpoints in hopes we've seen it all, when really we've only glanced at the cover. I was a repeat offender. Fortunately, three seasons in a row at the mountain gave me time to read between the lines, and witness secrets in plain (and not-so-plain) sight.",
+        "Believe it or not, even three seasons barely scratches the surface. Consider these field guides my annotated findings: more than a teaser, less than a book. What you're looking at, what it's up to, and the so-what. Enjoy the cliff notes."
+      ],
       "meta": {
         "Client": "Mount Rainier National Park",
         "Year": "2026",
@@ -15,10 +22,21 @@
         "/assets/images/npsb--guides-stack.webp",
         "/assets/images/npsb--lichen--mockup-sunlit.webp",
         "/assets/images/npsb--lichen--guide-front-v11.webp",
-        "/assets/images/npsb--mushroom--mockup-sunlit.webp",
+        "/assets/images/npsb--mushroom--mockup-sunlit-pair.webp",
         "/assets/images/npsb--mushroom--guide-front-v11.webp",
         "/assets/images/npsb--wildflower-berry--mockup-sunlit.webp",
-        "/assets/images/npsb--wild-berry--guide-front-v9.webp"
+        "/assets/images/npsb--wild-berry--guide-front-v9.webp",
+        "/assets/images/npsb--paradise-meadows.webp",
+        "/assets/images/npsb--lichen--guide-on-moss.webp",
+        "/assets/images/npsb--black-bear-mountain-ash.webp",
+        "/assets/images/npsb--mushroom--mockup-clean.webp",
+        "/assets/images/npsb--mushroom--mockup-sunlit.webp",
+        "/assets/images/npsb--marmot-flowers.webp",
+        "/assets/images/npsb--lichen--candy.webp",
+        "/assets/images/npsb--aster.webp",
+        "/assets/images/npsb--mushroom--chicken-shelves.webp",
+        "/assets/images/npsb--mountain-ash-cluster.webp",
+        "/assets/images/npsb--asters-meadow.webp"
       ],
       "related": [],
       "alts": {
@@ -61,13 +79,17 @@
         "/assets/images/npsb--guides-stack.webp": "NPS Brochures: a spread of the Lichen, Wild Berry, Mushroom and Wildflower guides",
         "/assets/images/npsb--lichen--mockup-sunlit.webp": "NPS Brochures: Lichen Guide in window light",
         "/assets/images/npsb--mushroom--mockup-sunlit.webp": "NPS Brochures: Mushroom and Fungi Guide in window light",
-        "/assets/images/npsb--wildflower-berry--mockup-sunlit.webp": "NPS Brochures: Wild Berry and Subalpine Wildflowers guides in window light"
+        "/assets/images/npsb--wildflower-berry--mockup-sunlit.webp": "NPS Brochures: Wild Berry and Subalpine Wildflowers guides in window light",
+        "/assets/images/npsb--mushroom--mockup-sunlit-pair.webp": "NPS Brochures: Mushroom and Fungi Guide, front and back, in window light",
+        "/assets/images/npsb--marmot-flowers.webp": "NPS Brochures: Hoary marmot snacking on wildflowers. NPS / Filo Merid",
+        "/assets/images/npsb--aster.webp": "NPS Brochures: Aster in a subalpine meadow. NPS / Filo Merid",
+        "/assets/images/npsb--asters-meadow.webp": "NPS Brochures: Asters in a subalpine meadow. NPS / Filo Merid"
       },
       "guides": [
         {
           "key": "lichen",
           "name": "Lichen Guide",
-          "image": "/assets/images/npsb--lichen--guide-on-moss.webp",
+          "image": "/assets/images/npsb--lichen--mockup-sunlit.webp",
           "story": [
             {
               "hero": "/assets/images/npsb--lichen--candy.webp",
@@ -155,7 +177,13 @@
                 "label": "Download Guide",
                 "url": "/assets/pdfs/wild-berry-guide.pdf?v=10"
               },
-              "next": "mushroom"
+              "next": "mushroom",
+              "watch": [
+                [
+                  "Watch the bear press conference",
+                  "https://www.instagram.com/p/DOjavFBDaAs/"
+                ]
+              ]
             }
           ],
           "pill": "New"
@@ -163,7 +191,7 @@
         {
           "key": "mushroom",
           "name": "Mushroom & Fungi Guide",
-          "image": "/assets/images/npsb--mushroom--mockup-clean.webp",
+          "image": "/assets/images/npsb--mushroom--mockup-sunlit-pair.webp",
           "story": [
             {
               "hero": "/assets/images/npsb--mushroom--mockup-clean.webp",
@@ -219,7 +247,13 @@
                 "label": "Download Guide",
                 "url": "/assets/pdfs/mushroom-fungi-guide.pdf?v=11"
               },
-              "next": "close"
+              "next": "close",
+              "watch": [
+                [
+                  "Watch the UFO video",
+                  "https://www.instagram.com/p/DeiLkYais9G/"
+                ]
+              ]
             }
           ],
           "pill": "Coming soon"
@@ -231,11 +265,6 @@
           "body": "Though they haven't been published yet, I produced a wealth of high-quality photography and enough content and research to build new interpretive webpages for lichens, mushrooms and moss."
         }
       ],
-      "carousel": [
-        "/assets/images/npsb--lichen--mockup-sunlit.webp",
-        "/assets/images/npsb--mushroom--mockup-sunlit.webp",
-        "/assets/images/npsb--wildflower-berry--mockup-sunlit.webp"
-      ],
       "galleryRows": [
         [
           "/assets/images/npsb--guides-stack.webp"
@@ -245,15 +274,37 @@
           "/assets/images/npsb--lichen--guide-front-v11.webp"
         ],
         [
-          "/assets/images/npsb--mushroom--mockup-sunlit.webp",
+          "/assets/images/npsb--mushroom--mockup-sunlit-pair.webp",
           "/assets/images/npsb--mushroom--guide-front-v11.webp"
         ],
         [
           "/assets/images/npsb--wildflower-berry--mockup-sunlit.webp",
           "/assets/images/npsb--wild-berry--guide-front-v9.webp"
+        ],
+        [
+          "/assets/images/npsb--paradise-meadows.webp",
+          "/assets/images/npsb--lichen--guide-on-moss.webp"
+        ],
+        [
+          "/assets/images/npsb--black-bear-mountain-ash.webp",
+          "/assets/images/npsb--mushroom--mockup-clean.webp"
+        ],
+        [
+          "/assets/images/npsb--mushroom--mockup-sunlit.webp",
+          "/assets/images/npsb--marmot-flowers.webp"
+        ],
+        [
+          "/assets/images/npsb--lichen--candy.webp",
+          "/assets/images/npsb--aster.webp"
+        ],
+        [
+          "/assets/images/npsb--mushroom--chicken-shelves.webp",
+          "/assets/images/npsb--mountain-ash-cluster.webp"
+        ],
+        [
+          "/assets/images/npsb--asters-meadow.webp"
         ]
       ],
-      "storyHeader": "/assets/images/npsb--guides-stack.webp",
       "pdfs": {
         "/assets/images/npsb--lichen--guide-front-v11.webp": "/assets/pdfs/lichen-guide.pdf?v=11",
         "/assets/images/npsb--mushroom--guide-front-v11.webp": "/assets/pdfs/mushroom-fungi-guide.pdf?v=11",

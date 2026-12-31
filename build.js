@@ -135,15 +135,25 @@ ${tiles}
 }
 
 // One card per brochure (content.json "guides"): tap the picture or the button for that guide's own story
-function renderGuides(guides) {
+function renderGuides(guides, gallery = []) {
   const cards = guides.map((g, n) =>
     `      <figure class="cs-guides__card">
         <button class="cs-guides__img" type="button" data-open="${esc(g.key)}" aria-label="${esc(g.name)}${g.pill ? ` (${esc(g.pill)})` : ""}: read the full story" style="background-color:${ph(g.image)}">${g.pill ? `<span class="cs-guides__pill">${esc(g.pill)}</span>` : ""}${media(g.image, g.image, ` draggable="false"${n === 0 ? ` style="view-transition-name: p-${PAGE.slug}"` : ""}`, altFor(g.image, n), "(max-width: 680px) 82vw, 34vw")}<span class="cs-pill cs-guides__cta" aria-hidden="true">Read the full story ${EXPAND}</span></button>
         <figcaption>${esc(g.name)}</figcaption>
       </figure>`).join("\n");
+  const stills = gallery.filter(s => !isVideo(s));
+  const explore = stills.length > 1 ? `
+      <figure class="cs-guides__card cs-guides__card--explore">
+        <button class="cs-explore" type="button" data-open="gallery">
+          <span class="cs-explore__stack" aria-hidden="true">
+${stills.slice(0, 3).map(t => `            <span class="cs-explore__thumb"><img src="${imgFill(smallest(t), 280, 280, 75)}" alt="" loading="lazy" draggable="false"></span>`).join("\n")}
+          </span>
+          <span class="cs-explore__label"><span>Explore the gallery</span>${EXPAND}</span>
+        </button>
+      </figure>` : "";
   return `
     <section class="cs-guides" aria-label="Brochures">
-${cards}
+${cards}${explore}
     </section>`;
 }
 
@@ -379,7 +389,7 @@ function renderStorySheet(title, story, meta, inspo = [], key = "story", inspoTi
     if (it.pull) return `        <p class="cs-read__pull">${it.pull.map(esc).join("<br>")}</p>`;
     if (it.links) return `        <p class="cs-read__links">${it.links.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} <svg class="ext-arrow" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>`).join("")}</p>`;
     if (it.download) return it.next
-      ? `        <div class="cs-g-actions">${downloadPill(it.download)}<button type="button" class="cs-pill" data-next="${esc(it.next)}">${it.next === "close" ? "Back to all guides" : `Next guide <span aria-hidden="true">→</span>`}</button></div>`
+      ? `        <div class="cs-g-actions">${downloadPill(it.download)}${(it.watch || []).map(([t, u]) => `<a class="cs-pill" href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} <svg class="ext-arrow" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>`).join("")}<button type="button" class="cs-pill" data-next="${esc(it.next)}">${it.next === "close" ? "Back to all guides" : `Next guide <span aria-hidden="true">→</span>`}</button></div>`
       : `        <p>${downloadPill(it.download)}</p>`;
     if (it.quote) return `        <blockquote class="cs-read__quote">${esc(it.quote)}</blockquote>`;
     if (it.terms) return `        <dl class="cs-read__terms">${it.terms.map(([t, d]) => `<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join("")}</dl>`;
@@ -625,7 +635,7 @@ function buildPage(slug, project) {
 ${renderStory(project.lede || fillText, hasStory, project.visit, project.downloads, project.storyHeader)}
     </section>${fillText ? `\n      <div class="cs-hero-spacer" aria-hidden="true"></div>` : ""}
     </div>
-${project.guides ? (gallery.length > 1 ? renderCarousel(gallery) : "") + renderGuides(project.guides) : project.grid ? renderGrid(gallery) : renderCarousel(gallery)}
+${project.guides ? renderGuides(project.guides, gallery) : project.grid ? renderGrid(gallery) : renderCarousel(gallery)}
 ${renderEmbed(project.embed)}
 ${renderStats(stats)}
 ${project.instagram_cards?.length ? renderInstagramCards(project.instagram_cards) : hasIG ? renderInstagramFeed(instagram_posts) : ""}

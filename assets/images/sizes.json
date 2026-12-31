@@ -3090,5 +3090,41 @@
       1400
     ],
     "c": "#c0c0b4"
+  },
+  "/assets/images/npsb--mushroom--mockup-sunlit-pair.webp": {
+    "w": 2400,
+    "h": 1800,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#83796b"
+  },
+  "/assets/images/npsb--marmot-flowers.webp": {
+    "w": 1601,
+    "h": 2400,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#707f55"
+  },
+  "/assets/images/npsb--aster.webp": {
+    "w": 1589,
+    "h": 2400,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#7b7c7a"
+  },
+  "/assets/images/npsb--asters-meadow.webp": {
+    "w": 2400,
+    "h": 1600,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#3f4927"
   }
 }
