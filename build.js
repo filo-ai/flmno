@@ -198,6 +198,13 @@ ${items}
     <script async src="https://www.instagram.com/embed.js"></script>`;
 }
 
+// Carousel posts on the wall: the Related Work flipbook, in miniature (4:5 cards)
+function igStack(images) {
+  const cards = images.map((s, i) => `<div class="cs-flipbook-card${i === 0 ? " is-active" : ""}" style="--tx:${i ? "25%" : "0%"};--tz:${-Math.min(i, 4) * 200}px;--ry:${i ? "-25deg" : "0deg"};--op:${i <= 1 ? 1 : 0};z-index:${100 - i * 10}"><img src="${esc(s)}" alt="" draggable="false" loading="lazy" decoding="async"></div>`).join("");
+  const slides = images.map((s, i) => `<span class="cs-flipbook-slide" role="img" aria-label="Image ${i + 1} of ${images.length}"></span>`).join("");
+  return `<div class="ig-stack cs-more"><div class="cs-flipbook-wrap"><div class="cs-flipbook-stage"><div class="cs-flipbook-stack">${cards}</div></div><div class="cs-flipbook-scroller">${slides}</div></div></div>`;
+}
+
 function renderInstagramCards(cards) {
   // Native cards built from each post's own cover and caption, one row that scrolls
   const firstLine = c => {
@@ -211,7 +218,7 @@ function renderInstagramCards(cards) {
   };
   const paras = text => text.split(/\n\s*\n/).map(p => `<p>${esc(p.trim()).replace(/\n/g, "<br>")}</p>`).join("");
   const items = cards.map(c => `      <article class="ig-card" id="post-${String(c.title).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}" data-url="${esc(c.url || "")}"${c.video ? ` data-video="${esc(c.video)}"` : ""}${c.poster ? ` data-poster="${esc(c.poster)}"` : ""}${c.made ? ` data-made="${esc(c.made)}"` : ""}${c.audio ? ` data-audio="${esc(c.audio)}"` : ""}${c.repost ? ` data-repost-by="${esc(c.repost.by)}" data-repost-url="${esc(c.repost.url)}"` : ""}${c.full ? ` data-full="${esc(c.full)}"` : ""}${c.images?.length ? ` data-images="${esc(c.images.join(" "))}"` : ""} data-date="${esc(c.date)}" data-format="${esc(c.format)}" data-credit="${esc(c.credit || "")}">
-        <div class="ig-card__media"><img src="${esc(c.img)}" alt="" loading="lazy" decoding="async"${c.pos ? ` style="object-position:${esc(c.pos)}"` : ""}>${c.unreleased ? `<span class="ig-card__flag">Unreleased</span>` : ""}</div>
+        <div class="ig-card__media${c.images?.length > 1 ? " ig-card__media--stack" : ""}">${c.images?.length > 1 ? igStack(c.images) : `<img src="${esc(c.img)}" alt="" loading="lazy" decoding="async"${c.pos ? ` style="object-position:${esc(c.pos)}"` : ""}>`}${c.unreleased ? `<span class="ig-card__flag">Unreleased</span>` : ""}</div>
         <div class="ig-card__body">
           <h3 class="ig-card__title">${esc(c.title)}</h3>
           <p class="ig-card__text">${esc(firstLine(c))}</p>

@@ -3159,7 +3159,7 @@ html:root:root .cs-topglass { display: none !important; }
 .ig-card:hover { background: rgba(255, 255, 255, 0.08); }
 .ig-card__media { aspect-ratio: 4 / 5; overflow: hidden; background: rgba(255, 255, 255, 0.04); }
 .ig-card__media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1); }
-.ig-card:hover .ig-card__media img { transform: scale(1.03); }
+.ig-card:hover .ig-card__media > img { transform: scale(1.03); }
 .ig-card__body { display: flex; flex-direction: column; gap: 10px; padding: 16px 18px 20px; flex: 1; }
 .ig-wall .ig-card__title { font: 500 22px/1.1 "Reckless", serif !important; letter-spacing: 0 !important; color: #f7f7f2; margin: 0; }
 .ig-wall .ig-card__text {
@@ -3563,3 +3563,26 @@ html:root .cs-gallery--pairs figure.ph img, html:root .cs-gallery--pairs figure.
 /* Optional header image above a project's opening story (content.json "storyHeader") */
 html:root .cs-story__header { width: 100%; margin: 0; border-radius: 4px; overflow: hidden; }
 html:root .cs-story__header img { width: 100%; height: auto; display: block; }
+
+/* ══ Carousels look like Related Work: same 3D stack, cards kept at 4:5 ══ */
+/* on the wall: the post's card is a small stack you can swipe; tap the front card to open */
+html:root .ig-card__media--stack { background: #0b0b0d; }
+html:root:root:root .ig-card__media--stack .ig-stack { position: absolute; inset: 0; margin: 0 !important; padding: 0 !important; overflow: hidden !important; }
+html:root:root:root .ig-card__media--stack .cs-flipbook-wrap { margin: 0 !important; padding: 0 !important; width: 100% !important; height: 100% !important; overflow: hidden !important; }
+html:root:root:root .ig-card__media--stack .cs-flipbook-stage { width: 100% !important; height: 100% !important; aspect-ratio: auto !important; }
+html:root:root:root .ig-card__media--stack .cs-flipbook-card { width: 75% !important; height: auto !important; aspect-ratio: 4 / 5 !important; }
+html:root:root:root .ig-card__media--stack .cs-flipbook-card img { width: 100%; height: 100%; object-fit: cover; transform: none !important; }
+html:root:root:root .ig-card__media--stack .cs-flipbook-scroller { cursor: grab; }
+
+/* in the post: the stack runs full width above the caption, at Related Work size */
+html:root:root:root .cs-sheet .cs-read.ig-read.ig-read--stack { display: block !important; max-width: min(960px, calc(100% - 48px)) !important; }
+html:root:root:root .cs-read.ig-read.ig-read--stack .ig-read__media { position: static !important; display: block !important; margin: 0 0 32px !important; padding: 0 !important; background: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+html:root:root:root .cs-read.ig-read.ig-read--stack .ig-read__media::before { display: none !important; }
+html:root:root:root .cs-read.ig-read.ig-read--stack .ig-read__text { max-width: 640px; margin: 0 auto; padding-bottom: 120px; }
+html:root:root:root:root .ig-read--stack .ig-read__media .ig-flip .cs-flipbook-stage { width: min(640px, 100%) !important; max-width: none !important; aspect-ratio: 16 / 15 !important; margin-inline: auto !important; }
+html:root:root:root:root .ig-read--stack .ig-read__media .ig-flip .cs-flipbook-card { width: 75% !important; }
+@media (max-width: 680px) {
+  html:root:root:root .cs-sheet .cs-read.ig-read.ig-read--stack { max-width: 100% !important; }
+  html:root:root:root:root .ig-read--stack .ig-read__media .ig-flip .cs-flipbook-stage { width: 100% !important; aspect-ratio: 1 / 1.0625 !important; }
+  html:root:root:root:root .ig-read--stack .ig-read__media .ig-flip .cs-flipbook-card { width: 85% !important; }
+}
