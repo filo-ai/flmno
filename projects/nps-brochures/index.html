@@ -52,7 +52,7 @@
       </div>
       <section class="cs-story">
         <h1 class="cs-story__text">The mountain may be the headline at Mount Rainier National Park, but the fine print is where it gets good. Berries punctuate the understory. Mushrooms footnote the forest floor after a downpour. Lichens scribble across every limb and rock.</h1>
-
+        <button class="cs-pill" type="button" data-open="story">Read the full story <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 1h5v5M6 13H1V8"/></svg></button>
       </section>
     </section>
       <div class="cs-hero-spacer" aria-hidden="true"></div>
@@ -185,6 +185,25 @@
     </div>
   </dialog>
 
+  <dialog class="cs-sheet" data-key="story" aria-label="NPS Brochures: the full story">
+    <button class="cs-sheet__close" type="button" aria-label="Close"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14"/></svg></button>
+    <div class="cs-sheet__head">
+      <span class="cs-sheet__grab" aria-hidden="true"></span>
+      <h2 class="cs-sheet__title">NPS Brochures</h2>
+    </div>
+    <div class="cs-sheet__scroll">
+      <article class="cs-read">
+        <figure class="cs-read__fig" style="background-color:#c0c0b4"><img src="/assets/images/npsb--guides-stack.webp" alt="NPS Brochures: a spread of the Lichen, Wild Berry, Mushroom and Wildflower guides" class="fade-img" onload="this.classList.add('is-loaded')" onerror="this.classList.add('is-loaded')" width="2400" height="1600" srcset="/assets/images/npsb--guides-stack-800.webp 800w, /assets/images/npsb--guides-stack-1400.webp 1400w, /assets/images/npsb--guides-stack.webp 2400w" sizes="(max-width: 680px) 100vw, 760px" loading="lazy"><figcaption>a spread of the Lichen, Wild Berry, Mushroom and Wildflower guides</figcaption></figure>
+        <p class="first">The mountain may be the headline at Mount Rainier National Park, but the fine print is where it gets good. Berries punctuate the understory. Mushrooms footnote the forest floor after a downpour. Lichens scribble across every limb and rock.</p>
+      <hr>
+      <dl>
+          <dt>Client</dt><dd>Mount Rainier National Park</dd>
+          <dt>Year</dt><dd>2026</dd>
+          <dt>Role</dt><dd>Solo: design, copywriting, editing, photography (with contributions from fellow rangers), storytelling and research.</dd>
+      </dl>
+      </article>
+    </div>
+  </dialog>
   <dialog class="cs-sheet cs-sheet--guide" data-key="lichen" aria-label="Lichen Guide: the full story">
     <button class="cs-sheet__close" type="button" aria-label="Close"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14"/></svg></button>
     <div class="cs-sheet__head">
