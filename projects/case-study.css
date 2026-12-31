@@ -3556,3 +3556,7 @@ html:root .cs-gallery--pairs figure.ph { grid-column: span 17; }
 html:root .cs-gallery--pairs figure.pv { grid-column: span 8; }
 html:root .cs-gallery--pairs figure.ph img, html:root .cs-gallery--pairs figure.pv img { height: 100%; object-fit: cover; }
 @media (max-width: 680px) { html:root .cs-gallery--pairs { grid-template-columns: 1fr; } html:root .cs-gallery--pairs figure.ph, html:root .cs-gallery--pairs figure.pv, html:root .cs-gallery--pairs figure.full { grid-column: auto; } html:root .cs-gallery--pairs figure img { height: auto; } }
+
+/* Optional header image above a project's opening story (content.json "storyHeader") */
+html:root .cs-story__header { width: 100%; margin: 0; border-radius: 4px; overflow: hidden; }
+html:root .cs-story__header img { width: 100%; height: auto; display: block; }

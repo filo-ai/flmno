@@ -242,8 +242,9 @@ const joinPhotoRows = (html) => html.replace(/(?:^ *<div class="cs-g cs-g--(?:gr
 
 const downloadPill = (d) => `<a class="cs-pill" href="${esc(d.url)}" download>${esc(d.label)} <span aria-hidden="true">↓</span></a>`;
 
-function renderStory(fill, hasFullStory, visit, downloads = []) {
-  const text = fill ? `        <h1 class="cs-story__text">${esc(fill)}</h1>` : "";
+function renderStory(fill, hasFullStory, visit, downloads = [], header = null) {
+  const head = header ? `        <figure class="cs-story__header" style="background-color:${ph(header)}">${media(header, imgFit(header, 1800, 85), ' loading="eager" draggable="false"', altFor(header, 0), "(max-width: 680px) 100vw, 1200px")}</figure>\n` : "";
+  const text = (fill ? `        <h1 class="cs-story__text">${esc(fill)}</h1>` : "");
   let btn  = hasFullStory
     ? `        <button class="cs-pill" type="button" data-open="story">Read the full story ${EXPAND}</button>`
     : "";
@@ -254,7 +255,7 @@ function renderStory(fill, hasFullStory, visit, downloads = []) {
   }
   // optional download pills (content.json "downloads": [{"label","url"}])
   if (downloads.length) btn = `        <div class="cs-pills">\n${btn}\n${downloads.map(d => `        ${downloadPill(d)}`).join("\n")}\n        </div>`;
-  return `      <section class="cs-story">\n${text}\n${btn}\n      </section>`;
+  return `      <section class="cs-story">\n${head}${text}\n${btn}\n      </section>`;
 }
 
 function renderImpact(cards, quotes = []) {
@@ -344,7 +345,7 @@ function renderGallerySheet(title, gallery) {
     <div class="cs-zoom" hidden role="dialog" aria-label="Image viewer">
       <p class="cs-zoom__count" aria-live="polite"><span class="cs-zoom__count-n">1</span> / ${gallery.length}</p>
       <img class="cs-zoom__img" alt="" draggable="false">
-      <a class="cs-zoom__pdf" href="#" target="_blank" rel="noopener" hidden>View the full poster (PDF) <svg class="ext-arrow" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+      <a class="cs-zoom__pdf" href="#" target="_blank" rel="noopener" hidden>${esc(PAGE.pdfLabel || "View the full poster (PDF)")} <svg class="ext-arrow" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
       <button class="cs-sheet__close cs-zoom__close" type="button" aria-label="Close image">${CLOSE}</button>
     </div>
     <div class="cs-sheet__scroll">
@@ -547,7 +548,7 @@ function buildPage(slug, project) {
     title, teaser, story = [], meta = {}, gallery = [],
     instagram_posts, related = [], impact = [], testimonials = [], stats,
   } = project;
-  PAGE = { slug, title, alts: project.alts || {}, pdfs: project.pdfs || {}, gallery: project.gallery || [], light: project.light || [], notes: project.notes || {}, carousel: project.carousel || [], triples: project.triples || 0, fulls: project.fulls || [], rows: project.galleryRows || null, quads: project.quads || [], scrollshots: !!project.scrollshots };
+  PAGE = { slug, title, alts: project.alts || {}, pdfs: project.pdfs || {}, gallery: project.gallery || [], light: project.light || [], notes: project.notes || {}, carousel: project.carousel || [], triples: project.triples || 0, fulls: project.fulls || [], rows: project.galleryRows || null, quads: project.quads || [], scrollshots: !!project.scrollshots, pdfLabel: project.pdfLabel || null };
 
   // Excerpt for the scroll-lit preview: first sentence(s) up to ~240 chars
   function excerpt(text, limit = 240) {
@@ -621,17 +622,17 @@ function buildPage(slug, project) {
         ${crumbsFor(slug)}
         <h1 class="cs-hero__title">${esc(title)}</h1>
       </div>
-${renderStory(project.lede || fillText, hasStory, project.visit, project.downloads)}
+${renderStory(project.lede || fillText, hasStory, project.visit, project.downloads, project.storyHeader)}
     </section>${fillText ? `\n      <div class="cs-hero-spacer" aria-hidden="true"></div>` : ""}
     </div>
-${project.guides ? renderGuides(project.guides) : project.grid ? renderGrid(gallery) : renderCarousel(gallery)}
+${project.guides ? (gallery.length > 1 ? renderCarousel(gallery) : "") + renderGuides(project.guides) : project.grid ? renderGrid(gallery) : renderCarousel(gallery)}
 ${renderEmbed(project.embed)}
 ${renderStats(stats)}
 ${project.instagram_cards?.length ? renderInstagramCards(project.instagram_cards) : hasIG ? renderInstagramFeed(instagram_posts) : ""}
 ${renderImpact(impact, testimonials)}
 ${renderRelated(relatedByTags(slug, related))}
   </main>
-${project.grid || project.guides ? "" : renderGallerySheet(title, gallery)}
+${project.grid || (project.guides && gallery.length < 2) ? "" : renderGallerySheet(title, gallery)}
 ${renderStorySheet(title, story, meta, (project.inspiration || []).map(n => ({ title: n.title, eyebrow: n.source, image: n.image })), "story", project.inspirationTitle || "Inspiration")}${(project.guides || []).map(g => renderStorySheet(g.name, g.story, meta, [], g.key)).join("")}
   <script src="../case-study.js?v=${ASSET_V.js}"></script>
 </body>

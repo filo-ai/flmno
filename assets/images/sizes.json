@@ -3054,5 +3054,41 @@
       1400
     ],
     "c": "#4d5156"
+  },
+  "/assets/images/npsb--lichen--mockup-sunlit.webp": {
+    "w": 2400,
+    "h": 1800,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#908472"
+  },
+  "/assets/images/npsb--mushroom--mockup-sunlit.webp": {
+    "w": 2400,
+    "h": 1800,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#9b9285"
+  },
+  "/assets/images/npsb--wildflower-berry--mockup-sunlit.webp": {
+    "w": 2400,
+    "h": 1800,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#817867"
+  },
+  "/assets/images/npsb--guides-stack.webp": {
+    "w": 2400,
+    "h": 1600,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#c0c0b4"
   }
 }

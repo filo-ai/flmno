@@ -12,7 +12,13 @@
       },
       "downloads": [],
       "gallery": [
-        "/assets/images/npsb--guide-on-moss.webp"
+        "/assets/images/npsb--guides-stack.webp",
+        "/assets/images/npsb--lichen--mockup-sunlit.webp",
+        "/assets/images/npsb--lichen--guide-front-v11.webp",
+        "/assets/images/npsb--mushroom--mockup-sunlit.webp",
+        "/assets/images/npsb--mushroom--guide-front-v11.webp",
+        "/assets/images/npsb--wildflower-berry--mockup-sunlit.webp",
+        "/assets/images/npsb--wild-berry--guide-front-v9.webp"
       ],
       "related": [],
       "alts": {
@@ -51,7 +57,11 @@
         "/assets/images/npsb--mushroom--hand-lens.webp": "Hand lens: Small orange and gray mushrooms among the roots, with a hand lens for a closer look. NPS Photo",
         "/assets/images/npsb--mushroom--mockup-clean.webp": "NPS Brochures: The Mushroom and Fungi Guide among forest plants",
         "/assets/images/npsb--mushroom--amanita-mania.mp4": "Mushroom & Fungi Guide: Amanita Mania",
-        "/assets/images/npsb--lichen--guide-on-moss.webp": "NPS Brochures: The Lichen Guide on moss"
+        "/assets/images/npsb--lichen--guide-on-moss.webp": "NPS Brochures: The Lichen Guide on moss",
+        "/assets/images/npsb--guides-stack.webp": "NPS Brochures: a spread of the Lichen, Wild Berry, Mushroom and Wildflower guides",
+        "/assets/images/npsb--lichen--mockup-sunlit.webp": "NPS Brochures: Lichen Guide in window light",
+        "/assets/images/npsb--mushroom--mockup-sunlit.webp": "NPS Brochures: Mushroom and Fungi Guide in window light",
+        "/assets/images/npsb--wildflower-berry--mockup-sunlit.webp": "NPS Brochures: Wild Berry and Subalpine Wildflowers guides in window light"
       },
       "guides": [
         {
@@ -220,7 +230,36 @@
           "title": "Beyond the Brochures",
           "body": "Though they haven't been published yet, I produced a wealth of high-quality photography and enough content and research to build new interpretive webpages for lichens, mushrooms and moss."
         }
-      ]
+      ],
+      "carousel": [
+        "/assets/images/npsb--lichen--mockup-sunlit.webp",
+        "/assets/images/npsb--mushroom--mockup-sunlit.webp",
+        "/assets/images/npsb--wildflower-berry--mockup-sunlit.webp"
+      ],
+      "galleryRows": [
+        [
+          "/assets/images/npsb--guides-stack.webp"
+        ],
+        [
+          "/assets/images/npsb--lichen--mockup-sunlit.webp",
+          "/assets/images/npsb--lichen--guide-front-v11.webp"
+        ],
+        [
+          "/assets/images/npsb--mushroom--mockup-sunlit.webp",
+          "/assets/images/npsb--mushroom--guide-front-v11.webp"
+        ],
+        [
+          "/assets/images/npsb--wildflower-berry--mockup-sunlit.webp",
+          "/assets/images/npsb--wild-berry--guide-front-v9.webp"
+        ]
+      ],
+      "storyHeader": "/assets/images/npsb--guides-stack.webp",
+      "pdfs": {
+        "/assets/images/npsb--lichen--guide-front-v11.webp": "/assets/pdfs/lichen-guide.pdf?v=11",
+        "/assets/images/npsb--mushroom--guide-front-v11.webp": "/assets/pdfs/mushroom-fungi-guide.pdf?v=11",
+        "/assets/images/npsb--wild-berry--guide-front-v9.webp": "/assets/pdfs/wild-berry-guide.pdf?v=10"
+      },
+      "pdfLabel": "View the full guide (PDF)"
     },
     "bird-radio": {
       "title": "Birds of a Frequency",
