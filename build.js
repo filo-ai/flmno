@@ -363,7 +363,17 @@ function renderGallerySheet(title, gallery) {
   const T = PAGE.triples || 0;
   let slot = 0;
   const rowKind = {};
-  if (PAGE.rows) PAGE.rows.forEach((r) => r.forEach((src) => { const d = SIZES[src] || { w: 1, h: 1 }; rowKind[src] = r.length === 1 ? "full" : (d.w > d.h ? "ph" : "pv"); }));
+  const rowSpan = {};
+  // Justified rows: each image's width in the row follows its aspect ratio, so every row fills edge to edge at one height
+  if (PAGE.rows) PAGE.rows.forEach((r) => {
+    const ar = r.map((src) => { const d = SIZES[src] || { w: 1, h: 1 }; return d.w / d.h; });
+    const sum = ar.reduce((a, b) => a + b, 0); let used = 0;
+    r.forEach((src, k) => {
+      const d = SIZES[src] || { w: 1, h: 1 };
+      rowKind[src] = r.length === 1 ? "full" : (d.w > d.h ? "ph" : "pv");
+      const s = k === r.length - 1 ? 48 - used : Math.max(1, Math.round(48 * ar[k] / sum)); used += s; rowSpan[src] = r.length === 1 ? 48 : s;
+    });
+  });
   const kinds = gallery.map((src, i) => {
     if (PAGE.rows) return rowKind[src] || "full";
     if (i < T) return "third";
@@ -373,7 +383,7 @@ function renderGallerySheet(title, gallery) {
     slot = slot === 1 ? 2 : 0; return "";
   });
   const figs = gallery.map((src, i) =>
-    `        <figure${kinds[i] ? ` class="${kinds[i]}"` : ""}${PAGE.pdfs[src] ? ` data-pdf="${esc(PAGE.pdfs[src])}"` : ""} style="background-color:${ph(src)}">${media(src, imgFill(src, 1400, null, 85), ' loading="lazy"', altFor(src, i), kinds[i] === "full" ? "(max-width: 680px) 100vw, 960px" : "(max-width: 680px) 100vw, 480px")}${imgLabel("", descFor(src, i), "figcaption", PAGE.notes[src])}</figure>`
+    `        <figure${kinds[i] ? ` class="${kinds[i]}"` : ""}${PAGE.pdfs[src] ? ` data-pdf="${esc(PAGE.pdfs[src])}"` : ""} style="background-color:${ph(src)}${rowSpan[src] ? `;--span:${rowSpan[src]}` : ""}">${media(src, imgFill(src, 1400, null, 85), ' loading="lazy"', altFor(src, i), kinds[i] === "full" ? "(max-width: 680px) 100vw, 960px" : "(max-width: 680px) 100vw, 480px")}${imgLabel("", descFor(src, i), "figcaption", PAGE.notes[src])}</figure>`
   ).join("\n");
   return `
   <dialog class="cs-sheet" data-key="gallery" aria-label="${esc(title)} gallery">
