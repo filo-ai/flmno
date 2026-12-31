@@ -85,7 +85,8 @@
         "/assets/images/npsb--wildflower--hoverfly-daisy.webp": "NPS Brochures: A hoverfly on a subalpine daisy. NPS / Filo Merid",
         "/assets/images/npsb--wildflower--fireweed.webp": "NPS Brochures: Fireweed in bloom. NPS / Filo Merid",
         "/assets/images/npsb--wildflower--guide-front-v1.webp": "NPS Brochures: Subalpine Wildflowers Guide, front",
-        "/assets/images/npsb--wildflower--guide-back-v1.webp": "NPS Brochures: Subalpine Wildflowers Guide, back"
+        "/assets/images/npsb--wildflower--guide-back-v1.webp": "NPS Brochures: Subalpine Wildflowers Guide, back",
+        "/assets/images/npsb--wildflower--mockup-sunlit.webp": "NPS Brochures: Subalpine Wildflowers Guide in afternoon sun"
       },
       "guides": [
         {
@@ -263,7 +264,7 @@
         {
           "key": "wildflower",
           "name": "Subalpine Wildflowers Guide",
-          "image": "/assets/images/npsb--wildflower--mockup-yellow-flowers.webp",
+          "image": "/assets/images/npsb--wildflower--mockup-sunlit.webp",
           "pill": "New",
           "story": [
             {
@@ -373,7 +374,9 @@
         {
           "img": "/assets/images/npsb--guides-stack.webp"
         },
-        "The mountain may be the headline at Mount Rainier National Park, but the fine print is where it gets good. Berries punctuate the understory. Mushrooms footnote the forest floor after a downpour. Lichens scribble across every limb and rock."
+        "The mountain may be the headline at Mount Rainier National Park, but the fine print is where it gets good. Berries punctuate the understory. Mushrooms footnote the forest floor after a downpour. Lichens scribble across every limb and rock.",
+        "Short on time, most of us skim. At national parks, I call this headline hiking: chasing a few viewpoints in hopes we've seen it all, when really we've only glanced at the cover. I was a repeat offender. Fortunately, three seasons in a row at the mountain gave me time to read between the lines, and witness secrets in plain (and not-so-plain) sight.",
+        "Believe it or not, even three seasons barely scratches the surface. Consider these field guides my annotated findings: more than a teaser, less than a book. What you're looking at, what it's up to, and the so-what. Enjoy the cliff notes."
       ]
     },
     "bird-radio": {

@@ -3586,3 +3586,7 @@ html:root:root:root:root .ig-read--stack .ig-read__media .ig-flip .cs-flipbook-c
   html:root:root:root:root .ig-read--stack .ig-read__media .ig-flip .cs-flipbook-stage { width: 100% !important; aspect-ratio: 1 / 1.0625 !important; }
   html:root:root:root:root .ig-read--stack .ig-read__media .ig-flip .cs-flipbook-card { width: 85% !important; }
 }
+
+/* guide cards match the Explore the gallery card: same 3:4 size */
+html:root:root:root .cs-guides__card { flex: 0 0 337.5px; }
+@media (max-width: 680px) { html:root:root:root .cs-guides__card { flex-basis: 240px; } }
