@@ -3669,7 +3669,7 @@
       "title": "Mount Rainier Social Media",
       "teaser": "Social content for Mount Rainier National Park that makes park rules and natural history something you want to stop scrolling for.",
       "story": [
-        "Park rules have a branding problem. Stay on trail. Don't feed the wildlife. Don't pick the flowers. They matter, and they're very easy to scroll past.",
+        "Park rules have a branding problem. Stay on trail. Don't feed the wildlife. Don't pick the flowers. They matter, and they're very easy to scroll past. They needed a rebrand.",
         "Helping run Mount Rainier's social media, I realized my voice and personality were an asset the park couldn't afford to miss out on. So I started sneaking the rules in through the side door: pop culture, wildlife with opinions, and a straight face.",
         "Things reached fever pitch with *Law & Order: Meadow Victims Unit*: about 900,000 views and 36,000 likes.",
         "Case: Dead Bouquets. Cause of death: Picked and discarded. Suspect: Human interference. *Dun dun.*",
@@ -4859,6 +4859,10 @@
         }
       ],
       "stats": [
+        {
+          "value": "14%",
+          "label": "Growth in the park’s audience over three years"
+        },
         {
           "value": "835K",
           "label": "Followers: 466K on Instagram, 369K on Facebook"

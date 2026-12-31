@@ -983,7 +983,7 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
       : c.dataset.full
       ? `<img class="ig-read__img ig-read__img--full" src="${esc(c.dataset.full)}" alt="">`
       : `<img class="ig-read__img" src="${esc(img.getAttribute('src'))}" alt="" style="object-position:${esc(img.style.objectPosition || '50% 50%')}">`;
-    read.classList.toggle('ig-read--stack', stack.length > 1);
+    read.classList.remove('ig-read--stack');   // every post: media left, text right
     read.innerHTML = `<div class="ig-read__media">${media}</div><div class="ig-read__text">`
       + c.querySelector('.ig-card__full').innerHTML.replace('<p>', '<p class="first">')
       + (c.dataset.url ? `<a class="cs-pill ig-read__link" href="${esc(c.dataset.url)}" target="_blank" rel="noopener">View on Instagram <svg class="ext-arrow" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>` : '')

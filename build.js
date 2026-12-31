@@ -508,10 +508,18 @@ ${joinPhotoRows(paras)}${inspoUsed ? "" : inspoHtml}${hr}
 
 function renderStats(stats) {
   if (!stats?.length) return "";
-  const items = stats.map(s =>
-    `      <div class="cs-stats__item"><p class="cs-stats__num">${esc(s.value)}</p><p class="cs-stats__label">${esc(s.label)}</p></div>`
-  ).join("\n");
-  return `\n    <div class="cs-stats">\n${items}\n    </div>`;
+  // Stats as cards, in the same scrolling row style as the testimonials
+  const cards = stats.map(s => `        <figure class="cs-impact__card cs-impact__card--quote cs-impact__card--stat">
+          <p class="cs-stat__num">${esc(s.value)}</p>
+          <figcaption>${esc(s.label)}</figcaption>
+        </figure>`).join("\n");
+  return `
+    <section class="cs-impact cs-impact--quotes cs-impact--stats">
+      <div class="cs-impact__head"><h2>By the Numbers</h2></div>
+      <div class="cs-impact__track">
+${cards}
+      </div>
+    </section>`;
 }
 
 // ── Page assembly ──────────────────────────────────────────────────────────
