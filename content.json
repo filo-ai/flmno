@@ -4979,29 +4979,31 @@
       },
       "gallery": [
         "/assets/images/personal--enchantments-framed.webp",
-        "/assets/images/personal--los-angeles.webp",
-        "/assets/images/personal--boats-on-bde-maka-ska.webp",
-        "/assets/images/personal--saguaro-sunset.webp",
-        "/assets/images/personal--joshua-tree-new-moon-framed.webp",
         "/assets/images/personal--enchantments-sunrise-2026.webp",
+        "/assets/images/personal--joshua-tree-new-moon-framed.webp",
+        "/assets/images/personal--alabama-hills-moonrise.webp",
+        "/assets/images/personal--los-angeles-framed.webp",
+        "/assets/images/personal--los-angeles.webp",
         "/assets/images/personal--enchantments-golden-hour-peaks.webp",
         "/assets/images/personal--enchantments-layered-ridges.webp",
         "/assets/images/personal--enchantments-lookout-larches.webp",
-        "/assets/images/personal--alabama-hills-moonrise.webp",
+        "/assets/images/personal--saguaro-sunset.webp",
+        "/assets/images/personal--boats-on-bde-maka-ska.webp",
         "/assets/images/personal--sequoia-winter-morning.webp"
       ],
       "alts": {
         "/assets/images/personal--los-angeles.webp": "Personal Photography: Palm Tree, Los Angeles, 2019",
         "/assets/images/personal--boats-on-bde-maka-ska.webp": "Personal Photography: Boats on Bde Maka Ska, Minneapolis, 2026",
         "/assets/images/personal--saguaro-sunset.webp": "Personal Photography: Saguaro Sunset, Saguaro National Park, 2022",
-        "/assets/images/personal--enchantments-sunrise-2026.webp": "Personal Photography: Sunrise, The Enchantments, 2026",
+        "/assets/images/personal--enchantments-sunrise-2026.webp": "Personal Photography: Enchanted Morning, The Enchantments, 2025",
         "/assets/images/personal--enchantments-golden-hour-peaks.webp": "Personal Photography: Golden Hour Peaks, The Enchantments",
         "/assets/images/personal--enchantments-layered-ridges.webp": "Personal Photography: Layered Ridges, The Enchantments",
         "/assets/images/personal--enchantments-lookout-larches.webp": "Personal Photography: Lookout in the Larches, The Enchantments",
         "/assets/images/personal--alabama-hills-moonrise.webp": "Personal Photography: Moonrise, Alabama Hills",
-        "/assets/images/personal--enchantments-framed.webp": "The Enchantments print in a black frame leaning against a warm wood wall in evening sun",
+        "/assets/images/personal--enchantments-framed.webp": "Personal Photography: Enchanted Morning, The Enchantments, 2025, framed against a warm wood wall",
         "/assets/images/personal--sequoia-winter-morning.webp": "Giant sequoias dusted with fresh snow on a winter morning",
-        "/assets/images/personal--joshua-tree-new-moon-framed.webp": "Personal Photography: New Moon, Joshua Tree, 2024"
+        "/assets/images/personal--joshua-tree-new-moon-framed.webp": "Personal Photography: New Moon, Joshua Tree, 2024",
+        "/assets/images/personal--los-angeles-framed.webp": "Personal Photography: Palm Tree, Los Angeles, 2019, framed on a wood sideboard in late sun"
       },
       "related": [
         {
@@ -5025,7 +5027,38 @@
           "image": "/assets/images/coc--asters-and-paintbrush.webp"
         }
       ],
-      "lede": "Photos from wherever I happen to be."
+      "lede": "Photos from wherever I happen to be.",
+      "carousel": [
+        "/assets/images/personal--enchantments-framed.webp",
+        "/assets/images/personal--joshua-tree-new-moon-framed.webp",
+        "/assets/images/personal--los-angeles-framed.webp"
+      ],
+      "galleryRows": [
+        [
+          "/assets/images/personal--enchantments-framed.webp",
+          "/assets/images/personal--enchantments-sunrise-2026.webp"
+        ],
+        [
+          "/assets/images/personal--joshua-tree-new-moon-framed.webp",
+          "/assets/images/personal--alabama-hills-moonrise.webp"
+        ],
+        [
+          "/assets/images/personal--los-angeles-framed.webp",
+          "/assets/images/personal--los-angeles.webp"
+        ],
+        [
+          "/assets/images/personal--enchantments-golden-hour-peaks.webp",
+          "/assets/images/personal--enchantments-layered-ridges.webp"
+        ],
+        [
+          "/assets/images/personal--enchantments-lookout-larches.webp",
+          "/assets/images/personal--saguaro-sunset.webp"
+        ],
+        [
+          "/assets/images/personal--boats-on-bde-maka-ska.webp",
+          "/assets/images/personal--sequoia-winter-morning.webp"
+        ]
+      ]
     }
   }
 }
