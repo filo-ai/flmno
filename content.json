@@ -1355,7 +1355,12 @@
         "/assets/images/galentines--img_4654.webp": "Galen-tines Zine: Thank-You Hearts 6",
         "/assets/images/galentines--img_4655.webp": "Galen-tines Zine: Thank-You Hearts 7",
         "/assets/images/galentines--img_4679.webp": "Galen-tines Zine: Heart in the Granite"
-      }
+      },
+      "carousel": [
+        "/assets/images/galentines--img_4633.webp",
+        "/assets/images/galentines--img_4630.webp",
+        "/assets/images/galentines--galentines_1-goc.webp"
+      ]
     },
     "game-of-cones": {
       "title": "Game of Cones",
