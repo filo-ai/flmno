@@ -4573,3 +4573,12 @@ html:root:root:root .kw-reveal { font-family: "Apercu", Helvetica, Arial, sans-s
 html:root:root:root .kw-reveal span { font-family: inherit !important; font-weight: inherit !important; font-style: inherit !important; font-size: inherit !important; letter-spacing: inherit !important; line-height: inherit !important; padding: 0 !important; margin: 0 !important; width: auto !important; display: inline !important; color: inherit !important; }
 html:root:root:root:root .kw-reveal .kw0 { font-family: "Reckless", Georgia, serif !important; font-style: normal !important; font-weight: 400 !important; font-size: 1.06em !important; letter-spacing: 0 !important; }
 html:root:root:root:root .kw-reveal .kw1 { font-family: "Reckless", Georgia, serif !important; font-style: italic !important; font-weight: 500 !important; font-size: 1.06em !important; letter-spacing: 0 !important; }
+
+/* No italics on the homepage accent words: every accent word matches "multidisciplinary" (upright Reckless) */
+html:root:root:root:root .scroll-headline .scroll-char.flourish,
+html:root:root:root:root .scroll-headline .scroll-char.flourish.fw1,
+html:root:root:root:root .flourish {
+  font-family: "Reckless", Georgia, serif !important; font-style: normal !important; font-weight: 400 !important;
+  font-size: 1.06em; letter-spacing: 0 !important;
+}
+html:root:root:root:root:root .kw-reveal .kw1 { font-family: "Reckless", Georgia, serif !important; font-style: normal !important; font-weight: 400 !important; font-size: 1.06em !important; letter-spacing: 0 !important; }
