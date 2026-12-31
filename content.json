@@ -122,7 +122,13 @@
                 "label": "Download Guide",
                 "url": "/assets/pdfs/lichen-guide.pdf?v=11"
               },
-              "next": "wild-berry"
+              "next": "wild-berry",
+              "watch": [
+                [
+                  "See the Mr. Grinch post",
+                  "/projects/mount-rainier-social-media/?post=you-re-a-green-one-mr-grinch"
+                ]
+              ]
             }
           ],
           "pill": "New"
@@ -184,7 +190,7 @@
               "watch": [
                 [
                   "Watch the bear press conference",
-                  "https://www.instagram.com/p/DOjavFBDaAs/"
+                  "/projects/mount-rainier-social-media/?post=bear-press-conference-hyperphagia"
                 ]
               ]
             }
@@ -254,7 +260,7 @@
               "watch": [
                 [
                   "Watch the UFO video",
-                  "https://www.instagram.com/p/DeiLkYais9G/"
+                  "/projects/mount-rainier-social-media/?post=ufo-unidentified-fungal-objects"
                 ]
               ]
             }
@@ -302,7 +308,7 @@
               "watch": [
                 [
                   "Watch Law & Order: Meadow Victims Unit",
-                  "https://www.instagram.com/p/DcwCsyCCSuN/"
+                  "/projects/mount-rainier-social-media/?post=law-order-meadow-victims-unit"
                 ]
               ]
             }
