@@ -216,7 +216,30 @@ function renderInstagramCards(cards) {
     for (const l of lines) { out = out ? out + " " + l : l; if (out.length >= 120) break; }
     return out;
   };
-  const paras = text => text.split(/\n\s*\n/).map(p => `<p>${esc(p.trim()).replace(/\n/g, "<br>")}</p>`).join("");
+  // Captions: speaker labels ("Bear:") become small headers, short "Key: value" lines get a bold key,
+  // bullet lines become a list, and park URLs are clickable
+  const capLink = s => s.replace(/\b((?:https?:\/\/)?(?:go\.)?nps\.gov\/[^\s<)\]]*[^\s<)\].,!?])/gi, u => `<a href="${u.startsWith("http") ? u : "https://" + u}" target="_blank" rel="noopener">${u}</a>`);
+  const capLine = l => {
+    const e = capLink(esc(l));
+    if (/^[^:]{1,40}:$/.test(l) && !/https?:/.test(l) && l.split(" ").length <= 5) return { label: e.slice(0, -1) };
+    const m = l.match(/^([A-Z][A-Za-z’' ]{1,26}):\s+(.+)$/);
+    if (m && m[1].split(" ").length <= 3 && !/^https?$/i.test(m[1])) return { text: `<b class="cap-key">${esc(m[1])}:</b> ${capLink(esc(m[2]))}` };
+    return { text: e };
+  };
+  const paras = text => text.split(/\n\s*\n/).map(p => {
+    const lines = p.trim().split("\n").map(l => l.trim()).filter(Boolean);
+    if (lines.length && lines.every(l => /^[•\-–]\s/.test(l))) return `<ul class="cap-list">${lines.map(l => `<li>${capLine(l.replace(/^[•\-–]\s+/, "")).text}</li>`).join("")}</ul>`;
+    let out = "", buf = [];
+    const flush = () => { if (buf.length) { out += `<p>${buf.join("<br>")}</p>`; buf = []; } };
+    lines.forEach(l => {
+      const r = capLine(l);
+      if (r.label) { flush(); out += `<p class="cap-label">${r.label}</p>`; }
+      else if (/^[•]\s/.test(l)) { flush(); out += `<ul class="cap-list"><li>${capLine(l.replace(/^•\s+/, "")).text}</li></ul>`; }
+      else buf.push(r.text);
+    });
+    flush();
+    return out;
+  }).join("").replace(/<\/ul><ul class="cap-list">/g, "");
   const items = cards.map(c => `      <article class="ig-card" id="post-${String(c.title).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}" data-url="${esc(c.url || "")}"${c.video ? ` data-video="${esc(c.video)}"` : ""}${c.poster ? ` data-poster="${esc(c.poster)}"` : ""}${c.made ? ` data-made="${esc(c.made)}"` : ""}${c.audio ? ` data-audio="${esc(c.audio)}"` : ""}${c.repost ? ` data-repost-by="${esc(c.repost.by)}" data-repost-url="${esc(c.repost.url)}"` : ""}${c.full ? ` data-full="${esc(c.full)}"` : ""}${c.images?.length ? ` data-images="${esc(c.images.join(" "))}"` : ""} data-date="${esc(c.date)}" data-format="${esc(c.format)}" data-credit="${esc(c.credit || "")}">
         <div class="ig-card__media${c.images?.length > 1 ? " ig-card__media--stack" : ""}">${c.images?.length > 1 ? igStack(c.images) : `<img src="${esc(c.img)}" alt="" loading="lazy" decoding="async"${c.pos ? ` style="object-position:${esc(c.pos)}"` : ""}>`}${c.unreleased ? `<span class="ig-card__flag">Unreleased</span>` : ""}</div>
         <div class="ig-card__body">
