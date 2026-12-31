@@ -2385,7 +2385,7 @@
       }
     },
     "nps-waysides": {
-      "title": "On Tap",
+      "title": "Wayside for a Watershed Moment",
       "teaser": "For a mountain famous for its glaciers, water was scarce.",
       "story": [
         "What were you doing on Saturday, September 13, 2025?",
@@ -2660,26 +2660,26 @@
         }
       ],
       "alts": {
-        "/assets/images/way--waysides-trio.webp": "On Tap: Three versions of the “Taste the Mountain” wayside, each with a different black bear",
-        "/assets/images/way--waysides-panel.webp": "On Tap: “Taste the Mountain / Saborea la Montaña” wayside with Lushootseed words",
-        "/assets/images/way--option-1-splash.webp": "On Tap: No. 1, the splash",
-        "/assets/images/way--option-2-meadow-pool.webp": "On Tap: No. 2, the meadow pool",
-        "/assets/images/way--option-3-afloat.webp": "On Tap: No. 3, afloat",
-        "/assets/images/way--option-4-swim.webp": "On Tap: No. 4, the swim",
-        "/assets/images/way--option-5-two-bears.webp": "On Tap: No. 5, three bears",
-        "/assets/images/way--panel-lushootseed.webp": "On Tap: the final “Taste the Mountain / Saborea la Montaña” panel, with Lushootseed words in the English and Spanish text",
-        "/assets/images/way--door-splash.webp": "On Tap: The wayside by a doorway, bear mid-splash",
-        "/assets/images/way--door-meadow.webp": "On Tap: The wayside by a doorway, bear wading a sunlit meadow pool",
-        "/assets/images/way--door-swim.webp": "On Tap: The wayside by a doorway, bear afloat",
-        "/assets/images/way--slat-splash.webp": "On Tap: The wayside on a slatted wall, bear mid-splash",
-        "/assets/images/way--slat-swim.webp": "On Tap: The wayside on a slatted wall, bear afloat",
-        "/assets/images/way--slat-meadow.webp": "On Tap: The wayside on a slatted wall, bear wading a sunlit meadow pool",
-        "/assets/images/way--waysides-trio-early.webp": "On Tap: An earlier round of the three waysides",
-        "/assets/images/way--flat-splash.webp": "On Tap: The final panel: bear mid-splash",
-        "/assets/images/way--flat-meadow.webp": "On Tap: The final panel: bear wading a sunlit meadow pool",
-        "/assets/images/way--flat-afloat.webp": "On Tap: The final panel: bear afloat",
-        "/assets/images/way--flat-swim.webp": "On Tap: The final panel: bear swimming",
-        "/assets/images/way--flat-three-bears.webp": "On Tap: The final panel: three bears"
+        "/assets/images/way--waysides-trio.webp": "Wayside for a Watershed Moment: Three versions of the “Taste the Mountain” wayside, each with a different black bear",
+        "/assets/images/way--waysides-panel.webp": "Wayside for a Watershed Moment: “Taste the Mountain / Saborea la Montaña” wayside with Lushootseed words",
+        "/assets/images/way--option-1-splash.webp": "Wayside for a Watershed Moment: No. 1, the splash",
+        "/assets/images/way--option-2-meadow-pool.webp": "Wayside for a Watershed Moment: No. 2, the meadow pool",
+        "/assets/images/way--option-3-afloat.webp": "Wayside for a Watershed Moment: No. 3, afloat",
+        "/assets/images/way--option-4-swim.webp": "Wayside for a Watershed Moment: No. 4, the swim",
+        "/assets/images/way--option-5-two-bears.webp": "Wayside for a Watershed Moment: No. 5, three bears",
+        "/assets/images/way--panel-lushootseed.webp": "Wayside for a Watershed Moment: the final “Taste the Mountain / Saborea la Montaña” panel, with Lushootseed words in the English and Spanish text",
+        "/assets/images/way--door-splash.webp": "Wayside for a Watershed Moment: The wayside by a doorway, bear mid-splash",
+        "/assets/images/way--door-meadow.webp": "Wayside for a Watershed Moment: The wayside by a doorway, bear wading a sunlit meadow pool",
+        "/assets/images/way--door-swim.webp": "Wayside for a Watershed Moment: The wayside by a doorway, bear afloat",
+        "/assets/images/way--slat-splash.webp": "Wayside for a Watershed Moment: The wayside on a slatted wall, bear mid-splash",
+        "/assets/images/way--slat-swim.webp": "Wayside for a Watershed Moment: The wayside on a slatted wall, bear afloat",
+        "/assets/images/way--slat-meadow.webp": "Wayside for a Watershed Moment: The wayside on a slatted wall, bear wading a sunlit meadow pool",
+        "/assets/images/way--waysides-trio-early.webp": "Wayside for a Watershed Moment: An earlier round of the three waysides",
+        "/assets/images/way--flat-splash.webp": "Wayside for a Watershed Moment: The final panel: bear mid-splash",
+        "/assets/images/way--flat-meadow.webp": "Wayside for a Watershed Moment: The final panel: bear wading a sunlit meadow pool",
+        "/assets/images/way--flat-afloat.webp": "Wayside for a Watershed Moment: The final panel: bear afloat",
+        "/assets/images/way--flat-swim.webp": "Wayside for a Watershed Moment: The final panel: bear swimming",
+        "/assets/images/way--flat-three-bears.webp": "Wayside for a Watershed Moment: The final panel: three bears"
       },
       "inspiration": [
         {
