@@ -140,6 +140,13 @@
                     "y": 0.83,
                     "w": 0.78,
                     "cap": "Leafy: a top, an underside and lobes"
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.5,
+                    "w": 1,
+                    "cap": "Front of guide",
+                    "full": true
                   }
                 ]
               }
@@ -178,6 +185,13 @@
                     "y": 0.88,
                     "w": 1,
                     "cap": "By the numbers"
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.5,
+                    "w": 1,
+                    "cap": "Back of guide",
+                    "full": true
                   }
                 ]
               }
@@ -268,6 +282,13 @@
                     "y": 0.77,
                     "w": 0.78,
                     "cap": "Edible, sour or a very bad idea"
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.5,
+                    "w": 1,
+                    "cap": "Front of guide",
+                    "full": true
                   }
                 ]
               }
@@ -300,6 +321,13 @@
                     "y": 0.78,
                     "w": 0.55,
                     "cap": "Hyperphagia: non-stop feasting"
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.5,
+                    "w": 1,
+                    "cap": "Back of guide",
+                    "full": true
                   }
                 ]
               }
@@ -402,6 +430,13 @@
                     "y": 0.9,
                     "w": 0.78,
                     "cap": "Takers: the outlaws"
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.5,
+                    "w": 1,
+                    "cap": "Front of guide",
+                    "full": true
                   }
                 ]
               }
@@ -434,6 +469,13 @@
                     "y": 0.74,
                     "w": 1,
                     "cap": "The fungus that wakes the bats"
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.5,
+                    "w": 1,
+                    "cap": "Back of guide",
+                    "full": true
                   }
                 ]
               }
@@ -468,8 +510,8 @@
             "They're beautiful, obviously. They're also more fragile than they look. About 2 million people visit the park each year, and a lot of them head straight for the flowers. Every step off the trail crushes about 17 plants, and five people cutting across a meadow can wear a path that takes 25 to 30 years to recover.",
             {
               "grid": [
-                "/assets/images/npsb--marmot-flowers.webp",
                 "/assets/images/npsb--wildflower--hoverfly-daisy.webp",
+                "/assets/images/npsb--marmot-flowers.webp",
                 "/assets/images/npsb--aster.webp"
               ],
               "cols": 3
@@ -508,6 +550,13 @@
                     "y": 0.86,
                     "w": 0.4,
                     "cap": "Don’t feed the marmots"
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.5,
+                    "w": 1,
+                    "cap": "Front of guide",
+                    "full": true
                   }
                 ]
               }
@@ -540,6 +589,13 @@
                     "y": 0.84,
                     "w": 1,
                     "cap": "Keep an eye out for trail scars"
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.5,
+                    "w": 1,
+                    "cap": "Back of guide",
+                    "full": true
                   }
                 ]
               }
