@@ -1537,7 +1537,12 @@
       },
       "notes": {
         "/assets/images/yose--welcome-center.webp": "Initiating the game, I test the crowd on which cone in my hands grow into the largest tree. Most people choose the one on the right (the sugar pine tree cone, not the true tiny sequoia tree cone, let alone the smaller seeds)."
-      }
+      },
+      "carousel": [
+        "/assets/images/goc--cone-action-shot-goc.webp",
+        "/assets/images/goc--crowded-action-shot-goc.webp",
+        "/assets/images/goc--sprout-action-shot-goc.webp"
+      ]
     },
     "graphic-objects": {
       "title": "Graphic Objects",
