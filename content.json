@@ -19,7 +19,7 @@
         "/assets/images/npsb--wildflower-berry--mockup-sunlit.webp",
         "/assets/images/npsb--wild-berry--mockup-sunlit.webp",
         "/assets/images/npsb--wildflower--mockup-yellow-flowers.webp",
-        "/assets/images/npsb--wildflower--guide-front-v1.webp",
+        "/assets/images/npsb--wildflower--guide-front-v2.webp",
         "/assets/images/npsb--paradise-meadows.webp",
         "/assets/images/npsb--lichen--guide-on-moss.webp",
         "/assets/images/npsb--black-bear-mountain-ash.webp",
@@ -84,7 +84,7 @@
         "/assets/images/npsb--wildflower--mockup-yellow-flowers.webp": "NPS Brochures: Subalpine Wildflowers Guide resting on yellow blooms",
         "/assets/images/npsb--wildflower--hoverfly-daisy.webp": "NPS Brochures: A hoverfly on a subalpine daisy. NPS / Filo Merid",
         "/assets/images/npsb--wildflower--fireweed.webp": "NPS Brochures: Fireweed in bloom. NPS / Filo Merid",
-        "/assets/images/npsb--wildflower--guide-front-v1.webp": "NPS Brochures: Subalpine Wildflowers Guide, front",
+        "/assets/images/npsb--wildflower--guide-front-v2.webp": "NPS Brochures: Subalpine Wildflowers Guide, front",
         "/assets/images/npsb--wildflower--guide-back-v2.webp": "NPS Brochures: Subalpine Wildflowers Guide, back",
         "/assets/images/npsb--wildflower--mockup-sunlit.webp": "NPS Brochures: Subalpine Wildflowers Guide in afternoon sun",
         "/assets/images/npsb--wildflower--mockup-sunlit-angled.webp": "NPS Brochures: Subalpine Wildflowers Guide in afternoon sun"
@@ -524,7 +524,7 @@
             "There's far more blooming up there than one brochure can hold. The next chapter of this project might be wildflowers alone.",
             {
               "tour": {
-                "img": "/assets/images/npsb--wildflower--guide-front-v1.webp",
+                "img": "/assets/images/npsb--wildflower--guide-front-v2.webp",
                 "stops": [
                   {
                     "x": 0.5,
@@ -603,7 +603,7 @@
             {
               "download": {
                 "label": "Download Guide",
-                "url": "/assets/pdfs/subalpine-wildflowers-guide.pdf?v=2"
+                "url": "/assets/pdfs/subalpine-wildflowers-guide.pdf?v=3"
               },
               "next": "close",
               "watch": [
@@ -640,7 +640,7 @@
         ],
         [
           "/assets/images/npsb--wildflower--mockup-yellow-flowers.webp",
-          "/assets/images/npsb--wildflower--guide-front-v1.webp"
+          "/assets/images/npsb--wildflower--guide-front-v2.webp"
         ],
         [
           "/assets/images/npsb--paradise-meadows.webp",
@@ -674,7 +674,7 @@
         "/assets/images/npsb--lichen--guide-front-v11.webp": "/assets/pdfs/lichen-guide.pdf?v=11",
         "/assets/images/npsb--mushroom--guide-front-v11.webp": "/assets/pdfs/mushroom-fungi-guide.pdf?v=11",
         "/assets/images/npsb--wild-berry--guide-front-v9.webp": "/assets/pdfs/wild-berry-guide.pdf?v=10",
-        "/assets/images/npsb--wildflower--guide-front-v1.webp": "/assets/pdfs/subalpine-wildflowers-guide.pdf?v=2"
+        "/assets/images/npsb--wildflower--guide-front-v2.webp": "/assets/pdfs/subalpine-wildflowers-guide.pdf?v=3"
       },
       "pdfLabel": "View the full guide (PDF)",
       "story": [
