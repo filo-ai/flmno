@@ -28,13 +28,13 @@
         "/assets/images/npsb--huckleberries.webp": "NPS Brochures: Berries on the branch. NPS / Filo Merid",
         "/assets/images/npsb--wild-berry--guide-front-v9.webp": "NPS Brochures: Wild Berry Guide, front",
         "/assets/images/npsb--wild-berry--guide-back-v9.webp": "NPS Brochures: Wild Berry Guide, back",
-        "/assets/images/npsb--lichen--guide-front-v10.webp": "NPS Brochures: Lichen Guide, front",
-        "/assets/images/npsb--lichen--guide-back-v10.webp": "NPS Brochures: Lichen Guide, back",
+        "/assets/images/npsb--lichen--guide-front-v11.webp": "NPS Brochures: Lichen Guide, front",
+        "/assets/images/npsb--lichen--guide-back-v11.webp": "NPS Brochures: Lichen Guide, back",
         "/assets/images/npsb--lichen--candy.webp": "NPS Brochures: Candy lichen, also called fairy barf. NPS / Filo Merid",
         "/assets/images/npsb--lichen--tree-coral.webp": "NPS Brochures: Tree coral lichen, felled by a windstorm. Look, then leave it. NPS / K. Loving",
         "/assets/images/npsb--lichen--alpine.webp": "NPS Brochures: Three alpine lichens found in the park. NPS / Dave Kofranek",
-        "/assets/images/npsb--mushroom--guide-front-v9.webp": "NPS Brochures: Mushroom and Fungi Guide, front",
-        "/assets/images/npsb--mushroom--guide-back-v9.webp": "NPS Brochures: Mushroom and Fungi Guide, back",
+        "/assets/images/npsb--mushroom--guide-front-v11.webp": "NPS Brochures: Mushroom and Fungi Guide, front",
+        "/assets/images/npsb--mushroom--guide-back-v11.webp": "NPS Brochures: Mushroom and Fungi Guide, back",
         "/assets/images/npsb--mushroom--orange-jelly.webp": "NPS Brochures: Orange jelly (Dacrymyces chrysospermus). NPS Photo",
         "/assets/images/npsb--mushroom--blister-rust.webp": "NPS Brochures: White pine blister rust (Cronartium ribicola) on whitebark pine. NPS / B. Fallon",
         "/assets/images/npsb--mushroom--red-shelf.mp4": "Red shelf fungus: A velvety shelf fungus (Ganoderma sp.) on an old stump. NPS / Filo Merid",
@@ -78,14 +78,14 @@
             },
             {
               "pages": [
-                "/assets/images/npsb--lichen--guide-front-v10.webp",
-                "/assets/images/npsb--lichen--guide-back-v10.webp"
+                "/assets/images/npsb--lichen--guide-front-v11.webp",
+                "/assets/images/npsb--lichen--guide-back-v11.webp"
               ]
             },
             {
               "download": {
                 "label": "Download Guide",
-                "url": "/assets/pdfs/lichen-guide.pdf?v=10"
+                "url": "/assets/pdfs/lichen-guide.pdf?v=11"
               },
               "next": "wild-berry"
             }
@@ -200,14 +200,14 @@
             },
             {
               "pages": [
-                "/assets/images/npsb--mushroom--guide-front-v9.webp",
-                "/assets/images/npsb--mushroom--guide-back-v9.webp"
+                "/assets/images/npsb--mushroom--guide-front-v11.webp",
+                "/assets/images/npsb--mushroom--guide-back-v11.webp"
               ]
             },
             {
               "download": {
                 "label": "Download Guide",
-                "url": "/assets/pdfs/mushroom-fungi-guide.pdf?v=10"
+                "url": "/assets/pdfs/mushroom-fungi-guide.pdf?v=11"
               },
               "next": "close"
             }
