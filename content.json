@@ -86,7 +86,8 @@
         "/assets/images/npsb--wildflower--fireweed.webp": "NPS Brochures: Fireweed in bloom. NPS / Filo Merid",
         "/assets/images/npsb--wildflower--guide-front-v1.webp": "NPS Brochures: Subalpine Wildflowers Guide, front",
         "/assets/images/npsb--wildflower--guide-back-v1.webp": "NPS Brochures: Subalpine Wildflowers Guide, back",
-        "/assets/images/npsb--wildflower--mockup-sunlit.webp": "NPS Brochures: Subalpine Wildflowers Guide in afternoon sun"
+        "/assets/images/npsb--wildflower--mockup-sunlit.webp": "NPS Brochures: Subalpine Wildflowers Guide in afternoon sun",
+        "/assets/images/npsb--wildflower--mockup-sunlit-angled.webp": "NPS Brochures: Subalpine Wildflowers Guide in afternoon sun"
       },
       "guides": [
         {
@@ -95,7 +96,7 @@
           "image": "/assets/images/npsb--lichen--mockup-sunlit.webp",
           "story": [
             {
-              "hero": "/assets/images/npsb--lichen--candy.webp",
+              "hero": "/assets/images/npsb--lichen--mockup-sunlit.webp",
               "pos": "50%"
             },
             "Somewhere in the forest right now, someone is calling a lichen moss. For years, that someone was me, wondering who'd been scattering kale around the woods.",
@@ -203,8 +204,8 @@
           "image": "/assets/images/npsb--wild-berry--mockup-sunlit.webp",
           "story": [
             {
-              "hero": "/assets/images/npsb--guide-on-moss.webp",
-              "pos": "55%"
+              "hero": "/assets/images/npsb--wild-berry--mockup-sunlit.webp",
+              "pos": "50%"
             },
             "It started with a lunch walk around the park with my team. I'd spent enough time in cities to assume berries were born in plastic clamshells, neatly stacked in a refrigerated aisle. Imagine my surprise when I discovered they also grew on bushes. Abundant. And free.",
             "Huckleberries became my gateway drug. Soon, our walks became impromptu tasting evaluations. We'd wander from bush to bush, debating sweetness, acidity, flavor, and texture. Some fruits were better than others (Vaccinium deliciosum is the chef's kiss). Standards were established. Opinions were formed. Returning to the office became more a suggestion than a requirement. We just needed one more to take the edge off.",
@@ -325,8 +326,8 @@
           "image": "/assets/images/npsb--mushroom--mockup-sunlit-pair.webp",
           "story": [
             {
-              "hero": "/assets/images/npsb--mushroom--mockup-clean.webp",
-              "pos": "30%"
+              "hero": "/assets/images/npsb--mushroom--mockup-sunlit-pair.webp",
+              "pos": "50%"
             },
             "For a while, I took to calling the mushrooms around the park UFOs: Unidentified Fungal Objects. I even made an X-Files parody about it.",
             "The joke had some staying power. For about three years, my team had been saying we should buy a mushroom guide and finally figure out what all these unidentified objects actually were. Three years is apparently how long it takes to get around to buying a book. Eventually, I decided to take matters into my own hands.",
@@ -456,11 +457,11 @@
         {
           "key": "wildflower",
           "name": "Subalpine Wildflowers Guide",
-          "image": "/assets/images/npsb--wildflower--mockup-sunlit.webp",
+          "image": "/assets/images/npsb--wildflower--mockup-sunlit-angled.webp",
           "pill": "New",
           "story": [
             {
-              "hero": "/assets/images/npsb--asters-meadow.webp",
+              "hero": "/assets/images/npsb--wildflower--mockup-sunlit-angled.webp",
               "pos": "50%"
             },
             "The wildflower meadows are probably the most popular attraction at Mount Rainier. Everyone has seen them. Everyone has a photo of them. Which made photographing them a fun challenge: how do you show people something fresh in a place they think they already know?",
