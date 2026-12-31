@@ -19,7 +19,7 @@
         "/assets/images/npsb--wildflower-berry--mockup-sunlit.webp",
         "/assets/images/npsb--wild-berry--mockup-sunlit.webp",
         "/assets/images/npsb--wildflower--mockup-yellow-flowers.webp",
-        "/assets/images/npsb--wildflower--guide-front-v2.webp",
+        "/assets/images/npsb--wildflower--guide-front-v3.webp",
         "/assets/images/npsb--paradise-meadows.webp",
         "/assets/images/npsb--lichen--guide-on-moss.webp",
         "/assets/images/npsb--black-bear-mountain-ash.webp",
@@ -84,7 +84,7 @@
         "/assets/images/npsb--wildflower--mockup-yellow-flowers.webp": "NPS Brochures: Subalpine Wildflowers Guide resting on yellow blooms",
         "/assets/images/npsb--wildflower--hoverfly-daisy.webp": "NPS Brochures: A hoverfly on a subalpine daisy. NPS / Filo Merid",
         "/assets/images/npsb--wildflower--fireweed.webp": "NPS Brochures: Fireweed in bloom. NPS / Filo Merid",
-        "/assets/images/npsb--wildflower--guide-front-v2.webp": "NPS Brochures: Subalpine Wildflowers Guide, front",
+        "/assets/images/npsb--wildflower--guide-front-v3.webp": "NPS Brochures: Subalpine Wildflowers Guide, front",
         "/assets/images/npsb--wildflower--guide-back-v2.webp": "NPS Brochures: Subalpine Wildflowers Guide, back",
         "/assets/images/npsb--wildflower--mockup-sunlit.webp": "NPS Brochures: Subalpine Wildflowers Guide in afternoon sun",
         "/assets/images/npsb--wildflower--mockup-sunlit-angled.webp": "NPS Brochures: Subalpine Wildflowers Guide in afternoon sun"
@@ -124,22 +124,28 @@
                     "full": true
                   },
                   {
-                    "x": 0.5,
-                    "y": 0.3,
-                    "w": 1,
-                    "cap": "Not moss. Not a plant. A partnership."
+                    "x": 0.6,
+                    "y": 0.29,
+                    "w": 0.7,
+                    "cap": "A fungus that took up farming"
                   },
                   {
-                    "x": 0.6,
-                    "y": 0.51,
-                    "w": 0.78,
-                    "cap": "Shrubby: the ones that branch out"
+                    "x": 0.524,
+                    "y": 0.434,
+                    "w": 0.28,
+                    "cap": "Beard lichens: the forest’s air-quality report"
                   },
                   {
-                    "x": 0.6,
-                    "y": 0.83,
-                    "w": 0.78,
-                    "cap": "Leafy: a top, an underside and lobes"
+                    "x": 0.347,
+                    "y": 0.589,
+                    "w": 0.28,
+                    "cap": "Those red caps? Spore factories"
+                  },
+                  {
+                    "x": 0.524,
+                    "y": 0.744,
+                    "w": 0.28,
+                    "cap": "Lung lichen: a feast for deer and elk"
                   },
                   {
                     "x": 0.5,
@@ -159,32 +165,44 @@
                     "x": 0.5,
                     "y": 0.5,
                     "w": 1,
-                    "cap": "Crusty, rare and slow",
+                    "cap": "Lichen Guide",
                     "full": true
                   },
                   {
-                    "x": 0.6,
-                    "y": 0.18,
-                    "w": 0.78,
-                    "cap": "Crusty: practically painted on"
+                    "x": 0.524,
+                    "y": 0.102,
+                    "w": 0.28,
+                    "cap": "Candy lichen, also known as fairy barf"
                   },
                   {
-                    "x": 0.5,
-                    "y": 0.49,
-                    "w": 1,
-                    "cap": "Slow to grow, slow to mend"
+                    "x": 0.347,
+                    "y": 0.102,
+                    "w": 0.28,
+                    "cap": "Map lichens date when the glaciers pulled back"
                   },
                   {
-                    "x": 0.5,
-                    "y": 0.72,
-                    "w": 1,
-                    "cap": "Rare and remarkable"
+                    "x": 0.701,
+                    "y": 0.257,
+                    "w": 0.28,
+                    "cap": "Crack the black dot and it bleeds red"
                   },
                   {
-                    "x": 0.5,
-                    "y": 0.88,
-                    "w": 1,
-                    "cap": "By the numbers"
+                    "x": 0.48,
+                    "y": 0.565,
+                    "w": 0.42,
+                    "cap": "Hummingbirds weave lichen into their nests"
+                  },
+                  {
+                    "x": 0.878,
+                    "y": 0.683,
+                    "w": 0.3,
+                    "cap": "Cryptic paw: an old-growth rarity"
+                  },
+                  {
+                    "x": 0.86,
+                    "y": 0.83,
+                    "w": 0.34,
+                    "cap": "A ton of lung lichen on 2.5 acres"
                   },
                   {
                     "x": 0.5,
@@ -266,22 +284,28 @@
                     "full": true
                   },
                   {
-                    "x": 0.5,
-                    "y": 0.31,
-                    "w": 1,
-                    "cap": "A taste of the mountain"
-                  },
-                  {
-                    "x": 0.5,
-                    "y": 0.44,
-                    "w": 1,
-                    "cap": "What to know before you forage"
+                    "x": 0.09,
+                    "y": 0.565,
+                    "w": 0.3,
+                    "cap": "Green means go. Red means absolutely not."
                   },
                   {
                     "x": 0.6,
-                    "y": 0.77,
-                    "w": 0.78,
-                    "cap": "Edible, sour or a very bad idea"
+                    "y": 0.42,
+                    "w": 0.7,
+                    "cap": "One gallon per person, per day"
+                  },
+                  {
+                    "x": 0.527,
+                    "y": 0.594,
+                    "w": 0.28,
+                    "cap": "Vaccinium deliciosum: the chef’s kiss"
+                  },
+                  {
+                    "x": 0.527,
+                    "y": 0.868,
+                    "w": 0.28,
+                    "cap": "The meh face: edible, but sour or mealy"
                   },
                   {
                     "x": 0.5,
@@ -301,25 +325,37 @@
                     "x": 0.5,
                     "y": 0.5,
                     "w": 1,
-                    "cap": "Look, don’t taste",
+                    "cap": "Wild Berry Guide",
                     "full": true
                   },
                   {
-                    "x": 0.5,
-                    "y": 0.15,
-                    "w": 1,
-                    "cap": "Warning: dangerous, toxic or poisonous"
+                    "x": 0.525,
+                    "y": 0.106,
+                    "w": 0.28,
+                    "cap": "Devil’s club: the name is the warning"
                   },
                   {
-                    "x": 0.5,
+                    "x": 0.887,
+                    "y": 0.106,
+                    "w": 0.28,
+                    "cap": "Baneberry: pretty and poisonous"
+                  },
+                  {
+                    "x": 0.8,
+                    "y": 0.33,
+                    "w": 0.38,
+                    "cap": "Purple-tinted hands, passed between generations"
+                  },
+                  {
+                    "x": 0.8,
                     "y": 0.5,
-                    "w": 1,
-                    "cap": "How berries shape life and landscape"
+                    "w": 0.38,
+                    "cap": "Meadows shaped by fire and tradition"
                   },
                   {
-                    "x": 0.75,
-                    "y": 0.78,
-                    "w": 0.55,
+                    "x": 0.8,
+                    "y": 0.74,
+                    "w": 0.38,
                     "cap": "Hyperphagia: non-stop feasting"
                   },
                   {
@@ -408,28 +444,40 @@
                     "full": true
                   },
                   {
-                    "x": 0.5,
-                    "y": 0.33,
-                    "w": 1,
-                    "cap": "The mushroom is only the fruit"
-                  },
-                  {
-                    "x": 0.5,
-                    "y": 0.43,
-                    "w": 1,
-                    "cap": "Unidentified Fungal Objects"
+                    "x": 0.6,
+                    "y": 0.29,
+                    "w": 0.7,
+                    "cap": "The mushroom is only the apple"
                   },
                   {
                     "x": 0.6,
-                    "y": 0.65,
-                    "w": 0.78,
-                    "cap": "Partners: the dealmakers"
+                    "y": 0.405,
+                    "w": 0.7,
+                    "cap": "Trust no one and no mushroom"
                   },
                   {
-                    "x": 0.6,
-                    "y": 0.9,
-                    "w": 0.78,
-                    "cap": "Takers: the outlaws"
+                    "x": 0.347,
+                    "y": 0.57,
+                    "w": 0.28,
+                    "cap": "The ✕ marks the poisonous ones"
+                  },
+                  {
+                    "x": 0.878,
+                    "y": 0.57,
+                    "w": 0.28,
+                    "cap": "Bleeding tooth, as advertised"
+                  },
+                  {
+                    "x": 0.524,
+                    "y": 0.893,
+                    "w": 0.28,
+                    "cap": "Lobster mushroom: an ambush that smells of the sea"
+                  },
+                  {
+                    "x": 0.701,
+                    "y": 0.893,
+                    "w": 0.28,
+                    "cap": "A relative may be the largest organism on Earth"
                   },
                   {
                     "x": 0.5,
@@ -449,26 +497,38 @@
                     "x": 0.5,
                     "y": 0.5,
                     "w": 1,
-                    "cap": "Recyclers and oddballs",
+                    "cap": "Mushroom & Fungi Guide",
                     "full": true
                   },
                   {
-                    "x": 0.6,
-                    "y": 0.17,
-                    "w": 0.78,
-                    "cap": "Recyclers: the undertakers"
+                    "x": 0.524,
+                    "y": 0.08,
+                    "w": 0.28,
+                    "cap": "Lion’s mane, an undertaker in a fur coat"
                   },
                   {
-                    "x": 0.5,
-                    "y": 0.45,
-                    "w": 1,
-                    "cap": "A fungus among the Pinus genus"
+                    "x": 0.347,
+                    "y": 0.235,
+                    "w": 0.28,
+                    "cap": "Puffballs, the forest’s cleanup crew"
                   },
                   {
-                    "x": 0.5,
-                    "y": 0.74,
-                    "w": 1,
-                    "cap": "The fungus that wakes the bats"
+                    "x": 0.75,
+                    "y": 0.43,
+                    "w": 0.42,
+                    "cap": "More than 60% of the park’s whitebark pines have died"
+                  },
+                  {
+                    "x": 0.4,
+                    "y": 0.81,
+                    "w": 0.36,
+                    "cap": "White fuzz on the muzzle marks the fungus"
+                  },
+                  {
+                    "x": 0.76,
+                    "y": 0.81,
+                    "w": 0.36,
+                    "cap": "Under UV light, the damage glows"
                   },
                   {
                     "x": 0.5,
@@ -524,7 +584,7 @@
             "There's far more blooming up there than one brochure can hold. The next chapter of this project might be wildflowers alone.",
             {
               "tour": {
-                "img": "/assets/images/npsb--wildflower--guide-front-v2.webp",
+                "img": "/assets/images/npsb--wildflower--guide-front-v3.webp",
                 "stops": [
                   {
                     "x": 0.5,
@@ -534,21 +594,33 @@
                     "full": true
                   },
                   {
-                    "x": 0.5,
-                    "y": 0.33,
-                    "w": 1,
-                    "cap": "No time to waste, and no shortcuts"
+                    "x": 0.6,
+                    "y": 0.28,
+                    "w": 0.7,
+                    "cap": "Avalanche lilies punch through the snow first"
                   },
                   {
                     "x": 0.6,
-                    "y": 0.62,
-                    "w": 0.78,
-                    "cap": "Yellow / White"
+                    "y": 0.345,
+                    "w": 0.7,
+                    "cap": "Each step crushes about 17 plants"
                   },
                   {
-                    "x": 0.18,
+                    "x": 0.337,
+                    "y": 0.445,
+                    "w": 0.26,
+                    "cap": "Buttercups have mirrors in their petals"
+                  },
+                  {
+                    "x": 0.93,
                     "y": 0.86,
-                    "w": 0.4,
+                    "w": 0.24,
+                    "cap": "Beargrass can wait seven years to bloom"
+                  },
+                  {
+                    "x": 0.12,
+                    "y": 0.85,
+                    "w": 0.3,
                     "cap": "Don’t feed the marmots"
                   },
                   {
@@ -569,26 +641,32 @@
                     "x": 0.5,
                     "y": 0.5,
                     "w": 1,
-                    "cap": "More color, more care",
+                    "cap": "Subalpine Wildflowers",
                     "full": true
                   },
                   {
-                    "x": 0.6,
-                    "y": 0.16,
-                    "w": 0.78,
-                    "cap": "Blue / Violet"
+                    "x": 0.478,
+                    "y": 0.063,
+                    "w": 0.26,
+                    "cap": "Bees work the Cascade asters all day"
                   },
                   {
-                    "x": 0.6,
-                    "y": 0.53,
-                    "w": 0.78,
-                    "cap": "Red / Pink / Orange"
+                    "x": 0.478,
+                    "y": 0.365,
+                    "w": 0.26,
+                    "cap": "Paintbrush: the red isn’t petals"
                   },
                   {
-                    "x": 0.5,
-                    "y": 0.84,
-                    "w": 1,
-                    "cap": "Keep an eye out for trail scars"
+                    "x": 0.9,
+                    "y": 0.61,
+                    "w": 0.24,
+                    "cap": "Elephant’s head, and you can see why"
+                  },
+                  {
+                    "x": 0.73,
+                    "y": 0.83,
+                    "w": 0.5,
+                    "cap": "Shortcut, trampled: decades to heal"
                   },
                   {
                     "x": 0.5,
@@ -603,7 +681,7 @@
             {
               "download": {
                 "label": "Download Guide",
-                "url": "/assets/pdfs/subalpine-wildflowers-guide.pdf?v=3"
+                "url": "/assets/pdfs/subalpine-wildflowers-guide.pdf?v=4"
               },
               "next": "close",
               "watch": [
@@ -640,7 +718,7 @@
         ],
         [
           "/assets/images/npsb--wildflower--mockup-yellow-flowers.webp",
-          "/assets/images/npsb--wildflower--guide-front-v2.webp"
+          "/assets/images/npsb--wildflower--guide-front-v3.webp"
         ],
         [
           "/assets/images/npsb--paradise-meadows.webp",
@@ -674,7 +752,7 @@
         "/assets/images/npsb--lichen--guide-front-v11.webp": "/assets/pdfs/lichen-guide.pdf?v=11",
         "/assets/images/npsb--mushroom--guide-front-v11.webp": "/assets/pdfs/mushroom-fungi-guide.pdf?v=11",
         "/assets/images/npsb--wild-berry--guide-front-v9.webp": "/assets/pdfs/wild-berry-guide.pdf?v=10",
-        "/assets/images/npsb--wildflower--guide-front-v2.webp": "/assets/pdfs/subalpine-wildflowers-guide.pdf?v=3"
+        "/assets/images/npsb--wildflower--guide-front-v3.webp": "/assets/pdfs/subalpine-wildflowers-guide.pdf?v=4"
       },
       "pdfLabel": "View the full guide (PDF)",
       "story": [
