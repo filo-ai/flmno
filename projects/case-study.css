@@ -3640,3 +3640,6 @@ html:root:root:root:root:root:root:root:root .cs-sheet .cs-read .cs-tour.is-live
 }
 
 html:root .cs-tour__frame { position: relative; }
+
+/* looping videos inside stories fill the column at their own aspect */
+html:root:root .cs-read figure.cs-read__fig video { display: block; width: 100% !important; height: auto !important; max-width: 100%; }

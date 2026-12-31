@@ -1361,13 +1361,16 @@
       "title": "Game of Cones",
       "teaser": "An interactive program to learn about the challenges that face giant sequoia trees from cones to monarchs.",
       "story": [
+        {
+          "img": "/assets/images/goc--tile-loop.mp4"
+        },
         "I'd just finished binging *Game of Thrones*. I'd also read more about medieval succession law than anyone should. So when I showed up for work as a park ranger at Yosemite, my head was still in Westeros.",
         "My assignment: create a ranger program about any corner of the park. Easy. I could talk about giant sequoias for hours. The hard part was getting anyone else to listen.",
         "So I went looking for a story in the Mariposa Grove. I didn't find it. It found me.",
         "A small sequoia cone dropped at my feet.",
         {
           "tour": {
-            "img": "/assets/images/goc--hot-cone-summer-goc.webp",
+            "img": "/assets/images/goc--cone-action-shot-goc.webp",
             "stops": [
               {
                 "x": 0.5,
@@ -1377,22 +1380,22 @@
                 "full": true
               },
               {
-                "x": 0.344,
-                "y": 0.49,
-                "w": 0.4,
-                "cap": "Game of Cones: from cones to monarchs"
+                "x": 0.62,
+                "y": 0.55,
+                "w": 0.5,
+                "cap": "Hot Cone Summer!"
               },
               {
-                "x": 0.655,
-                "y": 0.49,
-                "w": 0.4,
-                "cap": "Hot Cone Summer! Heat pops the cones open"
+                "x": 0.64,
+                "y": 0.7,
+                "w": 0.5,
+                "cap": "Cones open up and drop seeds: germination begins"
               },
               {
                 "x": 0.5,
                 "y": 0.5,
                 "w": 1,
-                "cap": "Game of Cones and Hot Cone Summer!",
+                "cap": "Hot Cone Summer!",
                 "full": true
               }
             ]
@@ -1402,32 +1405,32 @@
         "Every giant sequoia starts small, and the odds are brutal. Insects devour cones from the inside out. Eager hiking boots smother seedlings and soil. Rival trees vie for the light. Fire clears the competition, if you can take the heat. Westeros has nothing on the forest floor.",
         {
           "tour": {
-            "img": "/assets/images/goc--seeds-goc.webp",
+            "img": "/assets/images/goc--crowded-action-shot-goc.webp",
             "stops": [
               {
                 "x": 0.5,
                 "y": 0.5,
                 "w": 1,
-                "cap": "Everything is out to get you",
+                "cap": "Rival trees vie for the light",
                 "full": true
               },
               {
-                "x": 0.344,
-                "y": 0.49,
-                "w": 0.4,
-                "cap": "You’re a snack! Squirrels shake loose 1,000 seeds a minute"
+                "x": 0.51,
+                "y": 0.58,
+                "w": 0.5,
+                "cap": "It’s getting crowded in here"
               },
               {
-                "x": 0.655,
-                "y": 0.49,
-                "w": 0.4,
-                "cap": "Beetlemania: larvae drill in, seeds pour out"
+                "x": 0.45,
+                "y": 0.78,
+                "w": 0.5,
+                "cap": "Overgrown forest: shade-tolerant trees take over"
               },
               {
                 "x": 0.5,
                 "y": 0.5,
                 "w": 1,
-                "cap": "You’re a Snack! and Beetlemania",
+                "cap": "It’s Getting Crowded in Here",
                 "full": true
               }
             ]
@@ -1435,73 +1438,43 @@
         },
         {
           "tour": {
-            "img": "/assets/images/goc--fire-goc.webp",
+            "img": "/assets/images/goc--sprout-action-shot-goc.webp",
             "stops": [
               {
                 "x": 0.5,
                 "y": 0.5,
                 "w": 1,
-                "cap": "Fire clears the competition, if you can take the heat",
+                "cap": "Fire clears the way",
                 "full": true
               },
               {
-                "x": 0.344,
-                "y": 0.49,
-                "w": 0.4,
-                "cap": "Friendly Fire: a head start on growth"
+                "x": 0.5,
+                "y": 0.66,
+                "w": 0.5,
+                "cap": "Suns out, seeds sprout!"
               },
               {
-                "x": 0.655,
-                "y": 0.49,
-                "w": 0.4,
-                "cap": "Burnt Out! Seedlings and saplings don’t make it"
+                "x": 0.5,
+                "y": 0.82,
+                "w": 0.5,
+                "cap": "A good card, for once"
               },
               {
                 "x": 0.5,
                 "y": 0.5,
                 "w": 1,
-                "cap": "Friendly Fire and Burnt Out!",
+                "cap": "Suns Out, Seeds Sprout!",
                 "full": true
               }
             ]
           }
         },
         "So I made the game. In Game of Cones, visitors play a giant sequoia at its most vulnerable: a small, unassuming cone. The goal? Grow into one of the largest living things on Earth. The catch? Everything is out to get you. Every card is a lesson in resilience, hard science dressed up as high-stakes drama, with just enough cheeky rivalry to keep it fun. I designed the mechanics, the visuals and the story.",
+        {
+          "img": "/assets/images/yose--welcome-center.webp"
+        },
         "And like any good drama, there's a twist.",
         "Giant sequoias have spent millions of years conquering the Sierra Nevada, growing into muscular skyscrapers. But no house rules forever. The newest threat isn't a rival or a beetle. It's climate change, and there's no adapting to that in time. Not without us.",
-        {
-          "tour": {
-            "img": "/assets/images/goc--snow-goc.webp",
-            "stops": [
-              {
-                "x": 0.5,
-                "y": 0.5,
-                "w": 1,
-                "cap": "Then there’s the weather",
-                "full": true
-              },
-              {
-                "x": 0.344,
-                "y": 0.49,
-                "w": 0.4,
-                "cap": "Snowmageddon: lose a turn or start over"
-              },
-              {
-                "x": 0.655,
-                "y": 0.49,
-                "w": 0.4,
-                "cap": "Arctic El Niño Season: rapid growth all summer"
-              },
-              {
-                "x": 0.5,
-                "y": 0.5,
-                "w": 1,
-                "cap": "Snowmageddon and Arctic El Niño Season",
-                "full": true
-              }
-            ]
-          }
-        },
         "The game is rigged, of course. So is real life. The odds aren't in the trees' favor. (Yes, another franchise. I tried.)",
         "The Starks spent years warning that winter was coming. For giant sequoias, climate change is already here. The question is what we'll do so House *Sequoiadendron giganteum* holds its ground. I hope players leave in awe of everything these trees survive to get where they are, and with a reason to fight for where they go next."
       ],
@@ -1558,7 +1531,8 @@
         "/assets/images/goc--seeds-goc.webp": "Game of Cones: You're a Snack and Beetlemania Cards",
         "/assets/images/goc--snow-goc.webp": "Game of Cones: Snowmageddon and Arctic El Niño Cards",
         "/assets/images/goc--sprout-action-shot-goc.webp": "Game of Cones: Suns Out, Seeds Sprout Card",
-        "/assets/images/yose--welcome-center.webp": "Game of Cones: Performing as the game host park ranger"
+        "/assets/images/yose--welcome-center.webp": "Game of Cones: Performing as the game host park ranger",
+        "/assets/images/goc--tile-loop.mp4": "Game of Cones: The card deck, shuffling"
       },
       "notes": {
         "/assets/images/yose--welcome-center.webp": "Initiating the game, I test the crowd on which cone in my hands grow into the largest tree. Most people choose the one on the right (the sugar pine tree cone, not the true tiny sequoia tree cone, let alone the smaller seeds)."
