@@ -4586,3 +4586,6 @@ html:root:root:root:root:root .kw-reveal .kw1 { font-family: "Reckless", Georgia
 /* homepage intro line and contact line in full white (pastel mode keeps its dark text) */
 html:root body:not(.contact-mode) .about-copy-block .body-copy,
 html:root body:not(.contact-mode) .contact-ways { color: #f7f7f2 !important; }
+
+/* coming-soon tiles: not clickable yet */
+.work-tile.is-soon { cursor: default; }

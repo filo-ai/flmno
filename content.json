@@ -5084,6 +5084,156 @@
           "/assets/images/personal--sequoia-winter-morning.webp"
         ]
       ]
+    },
+    "paradise-in-summer": {
+      "title": "Paradise in Summer",
+      "teaser": "New summer trip planning panels for the visitor center at Paradise, Mount Rainier National Park.",
+      "lede": "Every summer day at Paradise, the same questions reach the visitor center desk: where should we hike, how long will it take, and what else is out there? The panels on the wall were supposed to help answer them, but their maps hadn’t been updated in over 15 years.",
+      "story": [
+        "Paradise in Summer is a new set of three trip planning panels for the Henry M. Jackson Memorial Visitor Center. I wanted the wall to do more of the work, so people could get their bearings, pick a trail that fits, and see what the rest of the park holds. That takes some of the pressure off the interpretive rangers who help visitors plan their trips all day, and leaves them more time for the conversations that really need a person.",
+        "The maps came first. I built them from scratch with the latest data from several agencies. After that came the photography, a lot of research, and plenty of coordination with rangers and other stakeholders.",
+        "The panels also became a place to share stewardship: stay on the trail, keep wildlife wild, leave the flowers for the next person, and keep pets off the trails.",
+        "This project was the perfect intersection of my strengths, from cartography to photography and copywriting.",
+        {
+          "h": "Up close"
+        },
+        {
+          "tour": {
+            "img": "/assets/images/pis--panel-welcome-to-paradise.webp",
+            "stops": [
+              {
+                "x": 0.5,
+                "y": 0.5,
+                "w": 1,
+                "cap": "Welcome to Paradise",
+                "full": true
+              },
+              {
+                "x": 0.5,
+                "y": 0.62,
+                "w": 1,
+                "cap": "A new map, built from scratch"
+              },
+              {
+                "x": 0.8,
+                "y": 0.68,
+                "w": 0.42,
+                "cap": "You Are Here"
+              },
+              {
+                "x": 0.5,
+                "y": 0.945,
+                "w": 1,
+                "cap": "Paradise Historic District"
+              }
+            ]
+          }
+        },
+        {
+          "tour": {
+            "img": "/assets/images/pis--panel-choose-your-adventure.webp",
+            "stops": [
+              {
+                "x": 0.5,
+                "y": 0.5,
+                "w": 1,
+                "cap": "Choose Your Adventure",
+                "full": true
+              },
+              {
+                "x": 0.5,
+                "y": 0.66,
+                "w": 1,
+                "cap": "Which trail is right for you?"
+              },
+              {
+                "x": 0.5,
+                "y": 0.9,
+                "w": 1,
+                "cap": "Help protect your meadows"
+              }
+            ]
+          }
+        },
+        {
+          "tour": {
+            "img": "/assets/images/pis--panel-beyond-paradise.webp",
+            "stops": [
+              {
+                "x": 0.5,
+                "y": 0.5,
+                "w": 1,
+                "cap": "Beyond Paradise",
+                "full": true
+              },
+              {
+                "x": 0.5,
+                "y": 0.6,
+                "w": 1,
+                "cap": "Down the road"
+              },
+              {
+                "x": 0.5,
+                "y": 0.78,
+                "w": 1,
+                "cap": "Around the mountain"
+              },
+              {
+                "x": 0.5,
+                "y": 0.918,
+                "w": 1,
+                "cap": "Across the region"
+              }
+            ]
+          }
+        }
+      ],
+      "meta": {
+        "Client": "Mount Rainier National Park",
+        "Year": "2026",
+        "Role": "Solo: cartography, research, design, copywriting and photography (with contributions from fellow rangers).",
+        "Skills & Tools": "ArcGIS Pro, Adobe Illustrator, exhibit design, wayfinding, cartography, photography"
+      },
+      "gallery": [
+        "/assets/images/pis--panels-on-the-wall.webp",
+        "/assets/images/pis--detail-paradise-map.webp",
+        "/assets/images/pis--detail-trail-cards.webp",
+        "/assets/images/pis--detail-destinations.webp",
+        "/assets/images/pis--panel-welcome-to-paradise.webp",
+        "/assets/images/pis--panel-choose-your-adventure.webp",
+        "/assets/images/pis--panel-beyond-paradise.webp"
+      ],
+      "carousel": [
+        "/assets/images/pis--detail-paradise-map.webp",
+        "/assets/images/pis--panels-on-the-wall.webp",
+        "/assets/images/pis--detail-trail-cards.webp"
+      ],
+      "related": [
+        {
+          "title": "Mount Rainier Visitor Center Winter and Spring Panels",
+          "href": "../mount-rainier-visitor-center-winter-and-spring-panels/",
+          "image": "/assets/images/jvc--three-panels.webp"
+        },
+        {
+          "title": "Wayside for a Watershed Moment",
+          "href": "../wayside-for-a-watershed-moment/",
+          "image": "/assets/images/way--waysides-trio.webp"
+        },
+        {
+          "title": "Yosemite Pocket Trail Maps",
+          "href": "../yosemite-pocket-trail-maps/",
+          "image": "/assets/images/yose--maps-fanned.webp"
+        }
+      ],
+      "alts": {
+        "/assets/images/pis--panels-on-the-wall.webp": "Mockup of the three Paradise in Summer panels in the frames on the visitor center wall",
+        "/assets/images/pis--panel-welcome-to-paradise.webp": "Welcome to Paradise panel with a lupine meadow photo, a new trail map of Paradise and the historic district",
+        "/assets/images/pis--panel-choose-your-adventure.webp": "Choose Your Adventure panel with a mountain goat photo, twelve trail cards and meadow stewardship tips",
+        "/assets/images/pis--panel-beyond-paradise.webp": "Beyond Paradise panel with a sunset photo of Mount Rainier and destination cards for the park and region",
+        "/assets/images/pis--detail-paradise-map.webp": "Detail of the new Paradise trail map with trailheads, distances and the visitor center inset",
+        "/assets/images/pis--detail-trail-cards.webp": "Detail of the trail cards, each with difficulty, distance, elevation gain, time and trailhead number",
+        "/assets/images/pis--detail-destinations.webp": "Detail of the Beyond Paradise destination cards, with drive times from Paradise"
+      }
     }
   }
 }

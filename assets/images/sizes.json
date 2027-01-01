@@ -3299,5 +3299,77 @@
       800
     ],
     "c": "#322723"
+  },
+  "/assets/images/pis--panels-on-the-wall.webp": {
+    "w": 1843,
+    "h": 1457,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#847168"
+  },
+  "/assets/images/pis--panel-welcome-to-paradise.webp": {
+    "w": 2030,
+    "h": 5792,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#b0b2bb"
+  },
+  "/assets/images/pis--panel-choose-your-adventure.webp": {
+    "w": 2030,
+    "h": 5792,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#757677"
+  },
+  "/assets/images/pis--panel-beyond-paradise.webp": {
+    "w": 2030,
+    "h": 5792,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#84798a"
+  },
+  "/assets/images/pis--tile.webp": {
+    "w": 1457,
+    "h": 1457,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#7f6c64"
+  },
+  "/assets/images/pis--detail-paradise-map.webp": {
+    "w": 2030,
+    "h": 2537,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#d3dddb"
+  },
+  "/assets/images/pis--detail-trail-cards.webp": {
+    "w": 2030,
+    "h": 2537,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#a3a4a4"
+  },
+  "/assets/images/pis--detail-destinations.webp": {
+    "w": 2030,
+    "h": 2537,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#8c8889"
   }
 }
