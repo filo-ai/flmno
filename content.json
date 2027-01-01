@@ -5092,18 +5092,15 @@
     "paradise-in-summer": {
       "title": "Paradise in Summer",
       "teaser": "New summer trip planning panels for the visitor center at Paradise, Mount Rainier National Park.",
-      "lede": "Every summer day at Paradise, the same questions reach the visitor center desk: where should we hike, how long will it take, and what else is out there? The panels on the wall were supposed to help answer them, but their maps hadn’t been updated in over 15 years.",
+      "lede": "Summer at Paradise is a fever dream. The Cascades punctuate the southern skyline, pollinators work the meadows, and the visitor center hums at about the same frequency, full of people who came a long way to see the mountain and would now like someone to tell them what to do, where to go and what, exactly, they are looking at.",
       "story": [
-        "Paradise in Summer is a new set of three trip planning panels for the Henry M. Jackson Memorial Visitor Center. I wanted the wall to do more of the work, so people could get their bearings, pick a trail that fits, and see what the rest of the park holds. That takes some of the pressure off the interpretive rangers who help visitors plan their trips all day, and leaves them more time for the conversations that really need a person.",
-        "The maps came first. I built them from scratch with the latest data from several agencies. After that came the photography, a lot of research, and plenty of coordination with rangers and other stakeholders.",
+        "For years, that someone was an interpretive ranger, and at thousands of visitors a day, that’s a lot of someone to go around. The trip planning panels on the wall were meant to share the load, but they were nearly 20 years old and out of step with what people actually asked. So the questions kept coming to the desk. Where’s Myrtle Falls? Is Skyline hard? Where can I take my dog? Where’s the bathroom?",
         {
           "img": "/assets/images/pis--before-old-panels.webp"
         },
-        "The panels also became a place to share stewardship: stay on the trail, keep wildlife wild, leave the flowers for the next person, and keep pets off the trails.",
-        "This project was the perfect intersection of my strengths, from cartography to photography and copywriting.",
-        {
-          "h": "Up close"
-        },
+        "When the job of redoing them landed on me, I gave myself a brief that fit on an index card: help people get their bearings, give them a reason to lace up, and meet them where they are, whether that’s a first-timer on the paved loop or a pair of trekking poles eyeing Skyline. The panels follow that order: get grounded at the heart of the park, choose a hike, then look beyond Paradise.",
+        "I started with the maps, though in a way I’d started months earlier. I spent the summer collecting new trail data for the park’s ABA accessibility work with a HETAP cart, a baby stroller that went to graduate school for GIS, GNSS receiver and all. It logs distance, slope, cross slope, elevation and width point by point, and it has to be pushed, in uniform, in the heat, up grades as steep as 34 percent. The chief hazard was the public, who wanted to know where the baby was. (I floated buckling in a stuffed marmot.) I came away with a new respect for parents with strollers, and data good enough to justify the workout.",
+        "Back at my desk, I turned it into current figures for distance, elevation and hiking time. Paradise is long and narrow, so I numbered the trailheads by distance from the visitor center, gave the developed area its own inset and pared everything else down hard. Underneath sits a subtle shaded relief, because visitors deserve fair warning that the mountain is not flat.",
         {
           "tour": {
             "img": "/assets/images/pis--panel-welcome-to-paradise.webp",
@@ -5143,6 +5140,8 @@
             ]
           }
         },
+        "Accessibility set the rules of the page. Under the Park Service’s new type guidelines, crucial information can’t sit in the top half of a panel, so everything essential went below and the top got one job: stop people in their tracks. Each photo stands for its place, and the mountain goat stands for the freedom to choose. Only one of the park’s two house typefaces passed for body text, so the serif is saved for short display lines.",
+        "The middle panel works like a menu: twelve trail cards with distance, gain, time and trailhead, so you can build your own trail mix. Below them sits a row on meadow manners. From the trail, a scar can be hard to tell from the path itself (I’ve been fooled too), so the panel shows them and ties each rule to why it matters. The sternest it gets is “Don’t Be a Meadow Stomper.”",
         {
           "tour": {
             "img": "/assets/images/pis--panel-choose-your-adventure.webp",
@@ -5176,6 +5175,7 @@
             ]
           }
         },
+        "The last panel sends you Beyond Paradise, which sounds like a threat and is, in fact, a road trip.",
         {
           "tour": {
             "img": "/assets/images/pis--panel-beyond-paradise.webp",
@@ -5214,7 +5214,8 @@
               }
             ]
           }
-        }
+        },
+        "It was the rare assignment that wanted all of me at once: mapmaker, photographer and copywriter. Paradise was named in 1885 by someone who took one look at the meadows. The next few million visitors need a little more help, and now the wall can answer before the desk has to."
       ],
       "meta": {
         "Client": "Mount Rainier National Park",
