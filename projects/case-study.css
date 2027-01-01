@@ -3667,3 +3667,7 @@ html:root:root .cs-impact--stats { margin-bottom: 72px !important; }
 /* carousel posts on the wall: cover image plus a multiple-images icon, top right */
 html:root .ig-card__media { position: relative; }
 html:root .ig-card__multi { position: absolute; top: 12px; right: 12px; z-index: 2; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; color: #fff; background: rgba(0, 0, 0, 0.42); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); pointer-events: none; }
+
+/* sound toggle on posts with a soundtrack, same gray circle as the wall icons */
+html:root .ig-read__media { position: relative; }
+html:root .ig-sound { position: absolute; top: 14px; left: 14px; z-index: 3; display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 50%; color: #fff; background: rgba(0, 0, 0, 0.42); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); cursor: pointer; }

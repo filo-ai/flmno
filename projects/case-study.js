@@ -10,6 +10,7 @@ const __RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const close = () => {
       if (!sheet.open) return;
       sheet.classList.remove("is-open");
+      sheet.dispatchEvent(new Event("closing"));
       document.documentElement.style.overflow = "";
       const url = new URL(location.href);
       url.searchParams.delete(key);
@@ -992,6 +993,31 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
     sheet.querySelector('.cs-sheet__scroll').scrollTop = 0;
     pin();
     const flip = read.querySelector('.ig-flip'); if (flip) initFlip(flip);
+    playSound(c.dataset.sound);
+  }
+
+  /* Posts with a soundtrack: starts when the post opens, stops when it closes or moves on */
+  const snd = new Audio(); snd.preload = 'none';
+  const ICON_ON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>';
+  const ICON_OFF = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg>';
+  sheet.addEventListener('closing', () => stopSound());
+  function stopSound() { snd.pause(); snd.removeAttribute('src'); snd.load(); }
+  function playSound(src) {
+    stopSound();
+    if (!src) return;
+    const m = read.querySelector('.ig-read__media');
+    const btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'ig-sound';
+    const show = () => { const on = !snd.paused; btn.innerHTML = on ? ICON_ON : ICON_OFF; btn.setAttribute('aria-label', on ? 'Mute sound' : 'Play sound'); };
+    btn.addEventListener('click', () => { snd.paused ? snd.play().catch(() => {}) : snd.pause(); });
+    snd.onplay = snd.onpause = show;
+    m.appendChild(btn);
+    // sit on the front card's corner, wherever the stack lands
+    const place = () => { const f = m.querySelector('.cs-flipbook-card, .ig-read__img'); if (!f) return; const a = f.getBoundingClientRect(), b = m.getBoundingClientRect(); btn.style.left = Math.round(a.left - b.left + 12) + 'px'; btn.style.top = Math.round(a.top - b.top + 12) + 'px'; };
+    requestAnimationFrame(() => requestAnimationFrame(place)); setTimeout(place, 600);
+    window.addEventListener('resize', place);
+    snd.src = src; snd.currentTime = 0;
+    snd.play().catch(() => {}).finally(show);
   }
 
   /* Lock the media where it opens: it stays put while the text scrolls past */
@@ -1031,7 +1057,7 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
     });
   }
   // stop the video when the sheet closes
-  new MutationObserver(() => { if (!sheet.open) sheet.querySelectorAll('video').forEach(v => v.pause()); }).observe(sheet, { attributes: true, attributeFilter: ['open'] });
+  new MutationObserver(() => { if (!sheet.open) { sheet.querySelectorAll('video').forEach(v => v.pause()); stopSound(); } }).observe(sheet, { attributes: true, attributeFilter: ['open'] });
 
   /* Mouse wheel over the row: glide sideways, slow and smooth; hands back to the page at either end */
   const row = wall.querySelector('.ig-wall__row');
