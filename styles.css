@@ -4582,3 +4582,7 @@ html:root:root:root:root .flourish {
   font-size: 1.06em; letter-spacing: 0 !important;
 }
 html:root:root:root:root:root .kw-reveal .kw1 { font-family: "Reckless", Georgia, serif !important; font-style: normal !important; font-weight: 400 !important; font-size: 1.06em !important; letter-spacing: 0 !important; }
+
+/* homepage intro line and contact line in full white (pastel mode keeps its dark text) */
+html:root body:not(.contact-mode) .about-copy-block .body-copy,
+html:root body:not(.contact-mode) .contact-ways { color: #f7f7f2 !important; }
