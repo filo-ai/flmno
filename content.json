@@ -5225,17 +5225,12 @@
       },
       "gallery": [
         "/assets/images/pis--panels-on-the-wall.webp",
-        "/assets/images/pis--detail-paradise-map.webp",
-        "/assets/images/pis--detail-trail-cards.webp",
-        "/assets/images/pis--detail-destinations.webp",
         "/assets/images/pis--panel-welcome-to-paradise.webp",
         "/assets/images/pis--panel-choose-your-adventure.webp",
         "/assets/images/pis--panel-beyond-paradise.webp"
       ],
       "carousel": [
-        "/assets/images/pis--detail-paradise-map.webp",
-        "/assets/images/pis--panels-on-the-wall.webp",
-        "/assets/images/pis--detail-trail-cards.webp"
+        "/assets/images/pis--panels-on-the-wall.webp"
       ],
       "related": [
         {
@@ -5263,7 +5258,17 @@
         "/assets/images/pis--detail-trail-cards.webp": "Detail of the trail cards, each with difficulty, distance, elevation gain, time and trailhead number",
         "/assets/images/pis--detail-destinations.webp": "Detail of the Beyond Paradise destination cards, with drive times from Paradise",
         "/assets/images/pis--before-old-panels.webp": "Before: the old Trails at Paradise, Plan Your Park Visit and Explore the Region panels on the visitor center wall"
-      }
+      },
+      "galleryRows": [
+        [
+          "/assets/images/pis--panels-on-the-wall.webp"
+        ],
+        [
+          "/assets/images/pis--panel-welcome-to-paradise.webp",
+          "/assets/images/pis--panel-choose-your-adventure.webp",
+          "/assets/images/pis--panel-beyond-paradise.webp"
+        ]
+      ]
     }
   }
 }
