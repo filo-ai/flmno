@@ -3389,5 +3389,32 @@
       1400
     ],
     "c": "#d3dae4"
+  },
+  "/assets/images/pis--glacier-iceberg-ptarmigan-trailhead.webp": {
+    "w": 2000,
+    "h": 1500,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#596662"
+  },
+  "/assets/images/pis--glacier-cracker-lake-trailhead.webp": {
+    "w": 2000,
+    "h": 1500,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#657373"
+  },
+  "/assets/images/pis--before-trails-at-paradise.webp": {
+    "w": 1512,
+    "h": 2016,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#8c7a63"
   }
 }
