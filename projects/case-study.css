@@ -3663,3 +3663,7 @@ html:root:root:root:root .cs-impact__card--stat { justify-content: space-between
 html:root:root:root:root .cs-impact__card--stat .cs-stat__num { margin: 0 0 auto !important; font-family: "Reckless", Georgia, serif !important; font-weight: 500 !important; font-size: clamp(56px, 7vw, 88px) !important; line-height: 1 !important; letter-spacing: -0.02em !important; color: #fff !important; }
 
 html:root:root .cs-impact--stats { margin-bottom: 72px !important; }
+
+/* carousel posts on the wall: cover image plus a multiple-images icon, top right */
+html:root .ig-card__media { position: relative; }
+html:root .ig-card__multi { position: absolute; top: 12px; right: 12px; z-index: 2; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; color: #fff; background: rgba(0, 0, 0, 0.42); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); pointer-events: none; }

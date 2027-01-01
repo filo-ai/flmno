@@ -241,7 +241,7 @@ function renderInstagramCards(cards) {
     return out;
   }).join("").replace(/<\/ul><ul class="cap-list">/g, "");
   const items = cards.map(c => `      <article class="ig-card" id="post-${String(c.title).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}" data-url="${esc(c.url || "")}"${c.video ? ` data-video="${esc(c.video)}"` : ""}${c.poster ? ` data-poster="${esc(c.poster)}"` : ""}${c.made ? ` data-made="${esc(c.made)}"` : ""}${c.audio ? ` data-audio="${esc(c.audio)}"` : ""}${c.repost ? ` data-repost-by="${esc(c.repost.by)}" data-repost-url="${esc(c.repost.url)}"` : ""}${c.full ? ` data-full="${esc(c.full)}"` : ""}${c.images?.length ? ` data-images="${esc(c.images.join(" "))}"` : ""} data-date="${esc(c.date)}" data-format="${esc(c.format)}" data-credit="${esc(c.credit || "")}">
-        <div class="ig-card__media${c.images?.length > 1 ? " ig-card__media--stack" : ""}">${c.images?.length > 1 ? igStack(c.images) : `<img src="${esc(c.img)}" alt="" loading="lazy" decoding="async"${c.pos ? ` style="object-position:${esc(c.pos)}"` : ""}>`}${c.unreleased ? `<span class="ig-card__flag">${esc(c.flag || "Unreleased")}</span>` : ""}</div>
+        <div class="ig-card__media"><img src="${esc(c.img)}" alt="" loading="lazy" decoding="async"${c.pos ? ` style="object-position:${esc(c.pos)}"` : ""}>${c.images?.length > 1 ? `<span class="ig-card__multi" aria-label="Carousel, ${c.images.length} images" title="${c.images.length} images"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="14" height="14" rx="2.5"/><path d="M7 3h11.5A2.5 2.5 0 0 1 21 5.5V17"/></svg></span>` : ""}${c.unreleased ? `<span class="ig-card__flag">${esc(c.flag || "Unreleased")}</span>` : ""}</div>
         <div class="ig-card__body">
           <h3 class="ig-card__title">${esc(c.title)}</h3>
           <p class="ig-card__text">${esc(firstLine(c))}</p>
@@ -684,9 +684,9 @@ ${renderStory(project.lede || fillText, hasStory, project.visit, project.downloa
     </div>
 ${project.guides ? renderGuides(project.guides, gallery) : project.grid ? renderGrid(gallery) : renderCarousel(gallery)}
 ${renderEmbed(project.embed)}
-${renderStats(stats)}
 ${project.instagram_cards?.length ? renderInstagramCards(project.instagram_cards) : hasIG ? renderInstagramFeed(instagram_posts) : ""}
 ${renderImpact(impact, testimonials)}
+${renderStats(stats)}
 ${renderRelated(relatedByTags(slug, related))}
   </main>
 ${project.grid || (project.guides && gallery.length < 2) ? "" : renderGallerySheet(title, gallery)}
