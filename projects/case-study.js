@@ -992,7 +992,7 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
       + `<hr><dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}${c.dataset.repostUrl ? `<dt>Reposted by</dt><dd><a class="ig-read__repost" href="${esc(c.dataset.repostUrl)}" target="_blank" rel="noopener">${esc(c.dataset.repostBy)}<svg class="ext-arrow" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a></dd>` : ''}</dl><button type="button" class="cs-pill ig-next">Next post <span aria-hidden="true">→</span></button></div>`;
     sheet.querySelector('.cs-sheet__scroll').scrollTop = 0;
     pin();
-    const flip = read.querySelector('.ig-flip'); if (flip) initFlip(flip);
+    const flip = read.querySelector('.ig-flip'); if (flip) { initFlip(flip); addControls(flip); }
     playSound(c.dataset.sound);
   }
 
@@ -1011,11 +1011,14 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
     const show = () => { const on = !snd.paused; btn.innerHTML = on ? ICON_ON : ICON_OFF; btn.setAttribute('aria-label', on ? 'Mute sound' : 'Play sound'); };
     btn.addEventListener('click', () => { snd.paused ? snd.play().catch(() => {}) : snd.pause(); });
     snd.onplay = snd.onpause = show;
-    m.appendChild(btn);
-    // sit on the front card's corner, wherever the stack lands
-    const place = () => { const f = m.querySelector('.cs-flipbook-card, .ig-read__img'); if (!f) return; const a = f.getBoundingClientRect(), b = m.getBoundingClientRect(); btn.style.left = Math.round(a.left - b.left + 12) + 'px'; btn.style.top = Math.round(a.top - b.top + 12) + 'px'; };
-    requestAnimationFrame(() => requestAnimationFrame(place)); setTimeout(place, 600);
-    window.addEventListener('resize', place);
+    const row = m.querySelector('.ig-controls');
+    if (row) { btn.classList.add('ig-ctrl'); row.appendChild(btn); }
+    else {
+      m.appendChild(btn);
+      // sit on the front image's corner
+      const place = () => { const f = m.querySelector('.ig-read__img'); if (!f) return; const a = f.getBoundingClientRect(), b = m.getBoundingClientRect(); btn.style.left = Math.round(a.left - b.left + 12) + 'px'; btn.style.top = Math.round(a.top - b.top + 12) + 'px'; };
+      requestAnimationFrame(() => requestAnimationFrame(place));
+    }
     snd.src = src; snd.currentTime = 0;
     snd.play().catch(() => {}).finally(show);
   }
@@ -1043,6 +1046,17 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
     scroller.scrollTop = s;
   }
   window.addEventListener('resize', () => { if (sheet.open) pin(); });
+
+  /* Back / forward buttons under a carousel (the sound toggle joins them when a post has music) */
+  function addControls(flip) {
+    const sc = flip.querySelector('.cs-flipbook-scroller');
+    const row = document.createElement('div'); row.className = 'ig-controls';
+    const mk = (label, d, path) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'ig-ctrl'; b.setAttribute('aria-label', label);
+      b.innerHTML = `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${path}"/></svg>`;
+      b.addEventListener('click', () => sc.scrollBy({ left: d * sc.querySelector('.cs-flipbook-slide').offsetWidth, behavior: 'smooth' })); return b; };
+    row.append(mk('Previous image', -1, 'M14.5 6l-6 6 6 6'), mk('Next image', 1, 'M9.5 6l6 6-6 6'));
+    flip.after(row);
+  }
 
   /* Carousel posts use the related-work flipbook: swipe, drag or arrow keys */
   function initFlip(flip) {

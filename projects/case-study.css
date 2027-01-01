@@ -3671,3 +3671,11 @@ html:root .ig-card__multi { position: absolute; top: 12px; right: 12px; z-index:
 /* sound toggle on posts with a soundtrack, same gray circle as the wall icons */
 html:root .ig-read__media { position: relative; }
 html:root .ig-sound { position: absolute; top: 14px; left: 14px; z-index: 3; display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 50%; color: #fff; background: rgba(0, 0, 0, 0.42); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); cursor: pointer; }
+
+/* carousel controls: back, forward, and sound when there is music */
+html:root .ig-controls { display: flex; justify-content: center; gap: 10px; margin-top: 16px; }
+html:root .ig-controls .ig-ctrl { position: static; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; color: #fff; background: rgba(255, 255, 255, 0.12); cursor: pointer; transition: background .2s; }
+html:root .ig-controls .ig-ctrl:hover { background: rgba(255, 255, 255, 0.22); }
+html:root:root:root .cs-read.ig-read .ig-read__media:has(.ig-controls) { flex-wrap: wrap; }
+html:root:root:root .ig-read__media .ig-controls { flex: 0 0 100%; }
+html:root:root:root .ig-read__media:has(.ig-controls) .ig-flip .cs-flipbook-stage { max-width: calc((var(--ig-max, 72vh) - 56px) * 0.8 / 0.85); }
