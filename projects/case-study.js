@@ -1291,3 +1291,5 @@ document.querySelectorAll('.cs-guides').forEach((row) => {
     img.addEventListener('load', queue);
   });
 })();
+
+document.querySelectorAll('.js-year').forEach(el => { el.textContent = String(new Date().getFullYear()); });

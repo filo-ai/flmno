@@ -689,6 +689,10 @@ ${renderImpact(impact, testimonials)}
 ${renderStats(stats)}
 ${renderRelated(relatedByTags(slug, related))}
   </main>
+  <footer class="site-footer">
+    <p>Seattle, WA · © <span class="js-year">${new Date().getFullYear()}</span> Filo Merid · flmno · <a href="/privacy/">Privacy</a></p>
+    <p class="site-footer__rights">All work shown here is my own. No AI, just pure human slop. Do not copy, reuse, or use it to train AI without my permission.</p>
+  </footer>
 ${project.grid || (project.guides && gallery.length < 2) ? "" : renderGallerySheet(title, gallery)}
 ${renderStorySheet(title, story, meta, (project.inspiration || []).map(n => ({ title: n.title, eyebrow: n.source, image: n.image })), "story", project.inspirationTitle || "Inspiration")}${(project.guides || []).map(g => renderStorySheet(g.name, g.story, meta, [], g.key)).join("")}
   <script src="../case-study.js?v=${ASSET_V.js}"></script>
