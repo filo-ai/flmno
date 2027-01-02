@@ -3721,3 +3721,5 @@ html:root:root:root .cs-gallery--rows .cs-grow > figure img, html:root:root:root
 html:root:root:root .cs-gallery--rows .cs-grow.is-lone { justify-content: center; }
 html:root:root:root .cs-gallery--rows .cs-grow.is-lone > figure { flex: 0 1 auto !important; width: min(100%, calc(80vh * var(--ar))); }
 @media (max-width: 680px) { html:root:root:root .cs-gallery.cs-gallery--rows, html:root:root:root .cs-gallery--rows .cs-grow { gap: 8px !important; } }
+/* story card stacks show each picture whole, matted on the card instead of cropped */
+html:root:root:root .cs-read .cs-more--story .cs-flipbook-card img { object-fit: contain !important; background: #101013; }
