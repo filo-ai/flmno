@@ -3568,5 +3568,32 @@
       1400
     ],
     "c": "#8b7e72"
+  },
+  "/assets/images/pis--old-panel-trails-at-paradise.webp": {
+    "w": 1888,
+    "h": 5308,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#d5c9bf"
+  },
+  "/assets/images/pis--old-panel-plan-your-park-visit.webp": {
+    "w": 1888,
+    "h": 5308,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#a6a3a2"
+  },
+  "/assets/images/pis--old-panel-explore-the-region.webp": {
+    "w": 1888,
+    "h": 5308,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#baaf99"
   }
 }
