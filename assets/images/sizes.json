@@ -3416,5 +3416,121 @@
       1400
     ],
     "c": "#8c7a63"
+  },
+  "/assets/images/pis--photo-tatoosh-lupine-sunset.webp": {
+    "w": 1920,
+    "h": 2400,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#555768"
+  },
+  "/assets/images/pis--photo-mountain-goat-burroughs.webp": {
+    "w": 2400,
+    "h": 1598,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#262e3c"
+  },
+  "/assets/images/pis--photo-dege-peak-sunset.webp": {
+    "w": 1920,
+    "h": 2400,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#53405b"
+  },
+  "/assets/images/pis--photo-pinnacle-peak.webp": {
+    "w": 1400,
+    "h": 1050,
+    "v": [
+      800
+    ],
+    "c": "#6e665d"
+  },
+  "/assets/images/pis--photo-wilson-glacier.webp": {
+    "w": 1600,
+    "h": 2400,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#595a56"
+  },
+  "/assets/images/pis--photo-myrtle-falls.webp": {
+    "w": 1600,
+    "h": 2400,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#344937"
+  },
+  "/assets/images/pis--photo-mazama-ridge.webp": {
+    "w": 2400,
+    "h": 1350,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#63746a"
+  },
+  "/assets/images/pis--photo-paradise-glacier.webp": {
+    "w": 1800,
+    "h": 2400,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#8f7482"
+  },
+  "/assets/images/pis--photo-pebble-creek.webp": {
+    "w": 1600,
+    "h": 2400,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#868793"
+  },
+  "/assets/images/pis--photo-ohanapecosh.webp": {
+    "w": 1855,
+    "h": 2400,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#373e31"
+  },
+  "/assets/images/pis--photo-tipsoo-sunset.webp": {
+    "w": 2400,
+    "h": 1600,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#62483a"
+  },
+  "/assets/images/pis--photo-olympic-coast.webp": {
+    "w": 1601,
+    "h": 2400,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#53423e"
+  },
+  "/assets/images/pis--photo-mount-shuksan.webp": {
+    "w": 2400,
+    "h": 1600,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#7392a1"
   }
 }
