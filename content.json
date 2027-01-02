@@ -2368,6 +2368,10 @@
       "title": "Mount Rainier Visitor Center Winter and Spring Panels",
       "teaser": "A PSAR guide to navigating Mount Rainier National Park in the winter and spring.",
       "story": [
+        {
+          "img": "/assets/images/jvc--winter-paradise-lot.webp",
+          "place": "wide"
+        },
         "Paradise is one of the snowiest places on Earth. In summer, it's wildflowers. In winter, it's deep snow, whiteouts that erase the horizon, and terrain that doesn't forgive mistakes.",
         "From the parking lot, it all looks like a postcard. Plenty of visitors arrive dressed for one.",
         "My job was to reach them before the mountain did. As the park's Visual Information Specialist, I designed new preventive search and rescue panels for winter and spring, now on the wall of the Paradise Jackson Visitor Center: Plan Your Route, Winter Survival and Spring Safety.",
@@ -2459,7 +2463,8 @@
       "meta": {
         "Client": "Mount Rainier National Park",
         "Year": "2024",
-        "Skills & Tools": "photography, design, exhibit, wayfinding, cartography, mapping, arcgis pro, GIS, content development"
+        "Skills & Tools": "photography, design, exhibit, wayfinding, cartography, mapping, arcgis pro, GIS, content development",
+        "Image credit": "One outsourced Adobe Stock image (the winter parking lot panorama); every other photo is mine."
       },
       "gallery": [
         "/assets/images/jvc-panels--in-the-visitor-center.webp",
@@ -2502,7 +2507,8 @@
         "/assets/images/jvc-panels--in-the-visitor-center.webp": "Plan Your Route, Winter Survival and Spring Safety panels on the wall of the Paradise Jackson Visitor Center, with visitors reading them",
         "/assets/images/jvc--panel-perils-in-paradise.webp": "Perils in Paradise winter trip planning panel with a map of routes around Paradise",
         "/assets/images/jvc--panel-deceptive-dangers.webp": "Deceptive Dangers! winter safety panel with hazards, a planning checklist and the ten essentials",
-        "/assets/images/jvc--before-winter-safety-2014.webp": "Before: the old Paradise Winter Safety panel, created back in 2014"
+        "/assets/images/jvc--before-winter-safety-2014.webp": "Before: the old Paradise Winter Safety panel, created back in 2014",
+        "/assets/images/jvc--winter-paradise-lot.webp": "Black-and-white panorama of the Paradise parking lot in winter, packed with cars below snowbanks, the visitor center and a snow-covered Mount Rainier: Paradise in winter"
       }
     },
     "wayside-for-a-watershed-moment": {
