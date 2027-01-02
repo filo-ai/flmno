@@ -3712,3 +3712,12 @@ html:root .cs-read .cs-read__h, html:root .cs-read .cs-g, html:root .cs-read .cs
 html:root:root .cs-read .cs-read__strip figure.cs-read__fig.is-fit { width: calc(var(--h) * var(--ar)); background-color: transparent !important; }
 html:root:root .cs-read .cs-read__strip figure.cs-read__fig.is-fit img { object-fit: contain; }
 html:root:root:root .cs-read .cs-read__strip--parallax figure.cs-read__fig.is-fit img { scale: none; translate: none; }
+
+/* ══ Gallery rows: each row fills the full width at one height (build.js autoRows / galleryRows) ══ */
+html:root:root:root .cs-gallery.cs-gallery--rows { display: flex !important; flex-direction: column; gap: 16px !important; align-items: stretch !important; }
+html:root:root:root .cs-gallery--rows .cs-grow { display: flex; gap: 16px; width: 100%; }
+html:root:root:root .cs-gallery--rows .cs-grow > figure { flex: var(--ar) 1 0 !important; aspect-ratio: var(--ar); min-width: 0; height: auto !important; margin: 0; grid-column: auto !important; align-self: auto !important; }
+html:root:root:root .cs-gallery--rows .cs-grow > figure img, html:root:root:root .cs-gallery--rows .cs-grow > figure video { width: 100% !important; height: 100% !important; max-width: none !important; object-fit: cover !important; }
+html:root:root:root .cs-gallery--rows .cs-grow.is-lone { justify-content: center; }
+html:root:root:root .cs-gallery--rows .cs-grow.is-lone > figure { flex: 0 1 auto !important; width: min(100%, calc(80vh * var(--ar))); }
+@media (max-width: 680px) { html:root:root:root .cs-gallery.cs-gallery--rows, html:root:root:root .cs-gallery--rows .cs-grow { gap: 8px !important; } }

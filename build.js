@@ -358,33 +358,74 @@ ${slides}
     </section>`;
 }
 
+// Gallery rows, every one filling the full width at one height:
+// a landscape alone, a landscape with one or two portraits, or two or three portraits (never a portrait alone when it can be helped).
+// content.json galleryRows sets rows by hand; anything not in them is grouped here, in order.
+function autoRows(list) {
+  const ar = (src) => { const d = SIZES[src] || SIZES[src.replace(/\.mp4$/, "-poster.webp")]; return d ? d.w / d.h : 1; };
+  const H = (src) => ar(src) >= 1.15, PANO = (src) => ar(src) > 2.2;
+  const rows = []; let i = 0;
+  while (i < list.length) {
+    if (PANO(list[i])) { rows.push([list[i]]); i++; continue; }
+    if (H(list[i])) {
+      let r = 0; while (i + 1 + r < list.length && !H(list[i + 1 + r])) r++;
+      if (r === 1 || r === 2) { rows.push(list.slice(i, i + 1 + r)); i += 1 + r; }
+      else { rows.push([list[i]]); i++; }
+      continue;
+    }
+    let r = 0; while (i + r < list.length && !H(list[i + r])) r++;
+    if (r === 1) {
+      const next = list[i + 1];
+      if (next && !PANO(next)) { rows.push([list[i], next]); i += 2; }
+      else if (rows.length && rows[rows.length - 1].length < 3 && !PANO(rows[rows.length - 1][0])) { rows[rows.length - 1].push(list[i]); i++; }
+      else { rows.push([list[i]]); i++; }
+      continue;
+    }
+    const sizes = r % 3 === 0 ? Array(r / 3).fill(3) : r % 3 === 1 ? [2, 2, ...Array((r - 4) / 3).fill(3)] : [2, ...Array((r - 2) / 3).fill(3)];
+    sizes.forEach((n) => { rows.push(list.slice(i, i + n)); i += n; });
+  }
+  return rows;
+}
+
 function renderGallerySheet(title, gallery) {
   if (!gallery?.length) return "";
-  const T = PAGE.triples || 0;
-  let slot = 0;
-  const rowKind = {};
-  const rowSpan = {};
-  // Justified rows: each image's width in the row follows its aspect ratio, so every row fills edge to edge at one height
-  if (PAGE.rows) PAGE.rows.forEach((r) => {
-    const ar = r.map((src) => { const d = SIZES[src] || { w: 1, h: 1 }; return d.w / d.h; });
-    const sum = ar.reduce((a, b) => a + b, 0); let used = 0;
-    r.forEach((src, k) => {
-      const d = SIZES[src] || { w: 1, h: 1 };
-      rowKind[src] = r.length === 1 ? "full" : (d.w > d.h ? "ph" : "pv");
-      const s = k === r.length - 1 ? 48 - used : Math.max(1, Math.round(48 * ar[k] / sum)); used += s; rowSpan[src] = r.length === 1 ? 48 : s;
+  const ar = (src) => { const d = SIZES[src] || SIZES[src.replace(/\.mp4$/, "-poster.webp")]; return d ? d.w / d.h : 1; };
+  const fig = (src, cls, extra) => { const i = gallery.indexOf(src); return `        <figure${cls ? ` class="${cls}"` : ""}${PAGE.pdfs[src] ? ` data-pdf="${esc(PAGE.pdfs[src])}"` : ""} style="background-color:${ph(src)}${extra || ""}">${media(src, imgFill(src, 1400, null, 85), ' loading="lazy"', altFor(src, i), cls === "full" ? "(max-width: 680px) 100vw, 960px" : "(max-width: 680px) 100vw, 480px")}${imgLabel("", descFor(src, i), "figcaption", PAGE.notes[src])}</figure>`; };
+  let figs, galCls, manual;
+  if (!PAGE.scrollshots) {
+    const inRows = new Set((PAGE.rows || []).flat());
+    const rows = [...(PAGE.rows || []).map((r) => r.filter((src) => gallery.includes(src))).filter((r) => r.length), ...autoRows(gallery.filter((src) => !inRows.has(src)))];
+    figs = rows.map((r) => `        <div class="cs-grow${r.length === 1 && ar(r[0]) < 1.15 ? " is-lone" : ""}">\n${r.map((src) => fig(src, "", `;--ar:${ar(src).toFixed(4)}`)).join("\n")}\n        </div>`).join("\n");
+    galCls = " cs-gallery--rows"; manual = true;
+  } else {
+    const T = PAGE.triples || 0;
+    let slot = 0;
+    const rowKind = {};
+    const rowSpan = {};
+    // Justified rows: each image's width in the row follows its aspect ratio, so every row fills edge to edge at one height
+    if (PAGE.rows) PAGE.rows.forEach((r) => {
+      const ar = r.map((src) => { const d = SIZES[src] || { w: 1, h: 1 }; return d.w / d.h; });
+      const sum = ar.reduce((a, b) => a + b, 0); let used = 0;
+      r.forEach((src, k) => {
+        const d = SIZES[src] || { w: 1, h: 1 };
+        rowKind[src] = r.length === 1 ? "full" : (d.w > d.h ? "ph" : "pv");
+        const s = k === r.length - 1 ? 48 - used : Math.max(1, Math.round(48 * ar[k] / sum)); used += s; rowSpan[src] = r.length === 1 ? 48 : s;
+      });
     });
-  });
-  const kinds = gallery.map((src, i) => {
-    if (PAGE.rows) return rowKind[src] || "full";
-    if (i < T) return "third";
-    if ((PAGE.quads || []).includes(src)) return "quad";
-    if ((PAGE.fulls || []).includes(src)) { slot = 1; return "full"; }
-    if (slot === 0) { slot = 1; return "full"; }
-    slot = slot === 1 ? 2 : 0; return "";
-  });
-  const figs = gallery.map((src, i) =>
-    `        <figure${kinds[i] ? ` class="${kinds[i]}"` : ""}${PAGE.pdfs[src] ? ` data-pdf="${esc(PAGE.pdfs[src])}"` : ""} style="background-color:${ph(src)}${rowSpan[src] ? `;--span:${rowSpan[src]}` : ""}">${media(src, imgFill(src, 1400, null, 85), ' loading="lazy"', altFor(src, i), kinds[i] === "full" ? "(max-width: 680px) 100vw, 960px" : "(max-width: 680px) 100vw, 480px")}${imgLabel("", descFor(src, i), "figcaption", PAGE.notes[src])}</figure>`
-  ).join("\n");
+    const kinds = gallery.map((src, i) => {
+      if (PAGE.rows) return rowKind[src] || "full";
+      if (i < T) return "third";
+      if ((PAGE.quads || []).includes(src)) return "quad";
+      if ((PAGE.fulls || []).includes(src)) { slot = 1; return "full"; }
+      if (slot === 0) { slot = 1; return "full"; }
+      slot = slot === 1 ? 2 : 0; return "";
+    });
+    figs = gallery.map((src, i) =>
+      `        <figure${kinds[i] ? ` class="${kinds[i]}"` : ""}${PAGE.pdfs[src] ? ` data-pdf="${esc(PAGE.pdfs[src])}"` : ""} style="background-color:${ph(src)}${rowSpan[src] ? `;--span:${rowSpan[src]}` : ""}">${media(src, imgFill(src, 1400, null, 85), ' loading="lazy"', altFor(src, i), kinds[i] === "full" ? "(max-width: 680px) 100vw, 960px" : "(max-width: 680px) 100vw, 480px")}${imgLabel("", descFor(src, i), "figcaption", PAGE.notes[src])}</figure>`
+    ).join("\n");
+    galCls = PAGE.rows ? " cs-gallery--pairs" : PAGE.triples || (PAGE.quads || []).length ? " cs-gallery--six" : "";
+    manual = PAGE.rows || PAGE.triples || (PAGE.quads || []).length || (PAGE.fulls || []).length;
+  }
   return `
   <dialog class="cs-sheet" data-key="gallery" aria-label="${esc(title)} gallery">
     <button class="cs-sheet__close" type="button" aria-label="Close">${CLOSE}</button>
@@ -399,7 +440,7 @@ function renderGallerySheet(title, gallery) {
       <button class="cs-sheet__close cs-zoom__close" type="button" aria-label="Close image">${CLOSE}</button>
     </div>
     <div class="cs-sheet__scroll">
-      <div class="cs-gallery${PAGE.rows ? " cs-gallery--pairs" : PAGE.triples || (PAGE.quads || []).length ? " cs-gallery--six" : ""}"${PAGE.scrollshots ? " data-scrollshots" : ""}${PAGE.rows || PAGE.triples || (PAGE.quads || []).length || (PAGE.fulls || []).length ? " data-manual" : ""}>
+      <div class="cs-gallery${galCls}"${PAGE.scrollshots ? " data-scrollshots" : ""}${manual ? " data-manual" : ""}>
 ${figs}
       </div>
     </div>

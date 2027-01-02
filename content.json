@@ -713,7 +713,9 @@
           "/assets/images/npsb--mushroom--guide-front-v11.webp"
         ],
         [
-          "/assets/images/npsb--wildflower-berry--mockup-sunlit.webp",
+          "/assets/images/npsb--wildflower-berry--mockup-sunlit.webp"
+        ],
+        [
           "/assets/images/npsb--wild-berry--mockup-sunlit-v2.webp"
         ],
         [
@@ -5074,7 +5076,9 @@
           "/assets/images/personal--enchantments-sunrise-2026.webp"
         ],
         [
-          "/assets/images/personal--joshua-tree-new-moon-framed.webp",
+          "/assets/images/personal--joshua-tree-new-moon-framed.webp"
+        ],
+        [
           "/assets/images/personal--alabama-hills-moonrise.webp"
         ],
         [
@@ -5126,7 +5130,7 @@
           ]
         },
         "When the job of redoing them landed on me, I was salivating. It wanted all of me at once (designer, cartographer, photographer and copywriter), and apart from the fieldwork, it was all mine: every photograph, every word and nearly all of the planning. The brief was simple: help people get their bearings, show them where to go, and welcome everyone, starting from square one.",
-        "I started with the maps, boots on the ground behind a strange little cart. Technically, a high efficiency trail assessment protocol cart: [HETAP](https://www.beneficialdesigns.com/assessment/trails/tools/hetap/) for short, baby stroller to everyone else. My colleague Riah and I traded turns pushing it, in stuffy uniforms under unforgiving daylight, up grades as steep as 34 percent, logging slope, width and elevation point by point so the park could meet ABA accessibility standards. The chief hazard was the public, who wanted to know where the baby was. (After the 10th time on one trail, I floated buckling in a stuffed marmot.) The data was worth the workout.",
+        "I started with the maps, boots on the ground with a baby stroller in hand. Technically, a high efficiency trail assessment protocol cart: [HETAP](https://www.beneficialdesigns.com/assessment/trails/tools/hetap/) for short, baby stroller to everyone else. My colleague Riah and I traded turns pushing it, in stuffy uniforms under unforgiving daylight, up grades as steep as 34 percent, logging slope, width and elevation point by point so the park could meet ABA accessibility standards. The chief hazard was the public, who wanted to know where the baby was. (After the 10th time on one trail, I floated buckling in a stuffed marmot.) The data was worth the workout.",
         {
           "stack": [
             "/assets/images/pis--glacier-iceberg-ptarmigan-trailhead.webp",
@@ -5293,20 +5297,20 @@
         "/assets/images/pis--panel-choose-your-adventure.webp",
         "/assets/images/pis--panel-beyond-paradise.webp",
         "/assets/images/pis--photo-mazama-ridge.webp",
-        "/assets/images/pis--photo-mountain-goat-burroughs.webp",
         "/assets/images/pis--photo-myrtle-falls.webp",
         "/assets/images/pis--photo-tatoosh-lupine-sunset.webp",
+        "/assets/images/pis--photo-mountain-goat-burroughs.webp",
         "/assets/images/pis--photo-paradise-glacier.webp",
         "/assets/images/pis--photo-wilson-glacier.webp",
         "/assets/images/pis--photo-pinnacle-peak.webp",
-        "/assets/images/pis--photo-tipsoo-sunset.webp",
         "/assets/images/pis--photo-pebble-creek.webp",
         "/assets/images/pis--photo-near-panorama-point.webp",
+        "/assets/images/pis--photo-tipsoo-sunset.webp",
         "/assets/images/pis--photo-mazama-ridge-snowmelt.webp",
         "/assets/images/pis--photo-dege-peak-sunset.webp",
+        "/assets/images/pis--photo-guide-house.webp",
         "/assets/images/pis--photo-ohanapecosh.webp",
         "/assets/images/pis--photo-olympic-coast.webp",
-        "/assets/images/pis--photo-guide-house.webp",
         "/assets/images/pis--photo-mount-shuksan.webp"
       ],
       "carousel": [
@@ -5380,28 +5384,30 @@
         ],
         [
           "/assets/images/pis--photo-mazama-ridge.webp",
-          "/assets/images/pis--photo-mountain-goat-burroughs.webp"
+          "/assets/images/pis--photo-myrtle-falls.webp",
+          "/assets/images/pis--photo-tatoosh-lupine-sunset.webp"
         ],
         [
-          "/assets/images/pis--photo-myrtle-falls.webp",
-          "/assets/images/pis--photo-tatoosh-lupine-sunset.webp",
+          "/assets/images/pis--photo-mountain-goat-burroughs.webp",
           "/assets/images/pis--photo-paradise-glacier.webp",
           "/assets/images/pis--photo-wilson-glacier.webp"
         ],
         [
           "/assets/images/pis--photo-pinnacle-peak.webp",
-          "/assets/images/pis--photo-tipsoo-sunset.webp"
+          "/assets/images/pis--photo-pebble-creek.webp",
+          "/assets/images/pis--photo-near-panorama-point.webp"
         ],
         [
-          "/assets/images/pis--photo-pebble-creek.webp",
-          "/assets/images/pis--photo-near-panorama-point.webp",
+          "/assets/images/pis--photo-tipsoo-sunset.webp",
           "/assets/images/pis--photo-mazama-ridge-snowmelt.webp",
           "/assets/images/pis--photo-dege-peak-sunset.webp"
         ],
         [
-          "/assets/images/pis--photo-ohanapecosh.webp",
-          "/assets/images/pis--photo-olympic-coast.webp",
           "/assets/images/pis--photo-guide-house.webp",
+          "/assets/images/pis--photo-ohanapecosh.webp",
+          "/assets/images/pis--photo-olympic-coast.webp"
+        ],
+        [
           "/assets/images/pis--photo-mount-shuksan.webp"
         ]
       ]
