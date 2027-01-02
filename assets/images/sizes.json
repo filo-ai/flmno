@@ -3532,5 +3532,41 @@
       1400
     ],
     "c": "#7392a1"
+  },
+  "/assets/images/pis--stopgap-trail-whiteboard.webp": {
+    "w": 1800,
+    "h": 2400,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#8a7764"
+  },
+  "/assets/images/pis--stopgap-trail-easels.webp": {
+    "w": 1800,
+    "h": 2400,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#70695d"
+  },
+  "/assets/images/pis--stopgap-wildlife-whiteboard.webp": {
+    "w": 1512,
+    "h": 2016,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#917962"
+  },
+  "/assets/images/pis--stopgap-going-past-board.webp": {
+    "w": 1512,
+    "h": 2016,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#8b7e72"
   }
 }

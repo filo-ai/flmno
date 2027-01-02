@@ -5099,6 +5099,15 @@
         {
           "img": "/assets/images/pis--before-old-panels.webp"
         },
+        {
+          "strip": [
+            "/assets/images/pis--stopgap-trail-whiteboard.webp",
+            "/assets/images/pis--stopgap-trail-easels.webp",
+            "/assets/images/pis--stopgap-wildlife-whiteboard.webp",
+            "/assets/images/pis--stopgap-going-past-board.webp"
+          ],
+          "parallax": true
+        },
         "When the job of redoing them landed on me, I was salivating. It wanted all of me at once (designer, cartographer, photographer and copywriter), and apart from the fieldwork, it was all mine: every photograph, every word and nearly all of the planning. The brief was simple: help people get their bearings, show them where to go, and welcome everyone, starting from square one.",
         "I started with the maps, boots on the ground behind a strange little cart. Technically, a high efficiency trail assessment protocol cart: HETAP for short, baby stroller to everyone else. My colleague Riah and I traded turns pushing it, in stuffy uniforms under unforgiving daylight, up grades as steep as 34 percent, logging slope, width and elevation point by point so the park could meet ABA accessibility standards. The chief hazard was the public, who wanted to know where the baby was. (After the 10th time on one trail, I floated buckling in a stuffed marmot.) The data was worth the workout.",
         "The old maps hadn’t been updated in over 15 years, so I rebuilt them from scratch. Back indoors, I processed every point of our fieldwork, plus current data from several agencies, into useful figures for distance, elevation gain and loss, and hiking time. The spreadsheet was the chore; the cartography was the reward. Paradise is long, narrow and crowded with trails, roads, buildings and parking lots, so the map had to do some heavy lifting. Someone fresh off a three-hour drive from Seattle assumes any old building is the visitor center, so I put a name and face to every building, numbered the trailheads by distance from the visitor center and gave the developed area its own inset. The model was the [excellent trailhead maps at Glacier National Park](img:/assets/images/pis--glacier-iceberg-ptarmigan-trailhead.webp). I wanted a full terrain map underneath it all, but it was painfully busy. What stayed is a subtle shaded relief, because visitors deserve fair warning that the mountain is… not flat.",
@@ -5272,7 +5281,11 @@
         "/assets/images/pis--photo-dege-peak-sunset.webp",
         "/assets/images/pis--photo-ohanapecosh.webp",
         "/assets/images/pis--photo-olympic-coast.webp",
-        "/assets/images/pis--photo-mount-shuksan.webp"
+        "/assets/images/pis--photo-mount-shuksan.webp",
+        "/assets/images/pis--stopgap-trail-whiteboard.webp",
+        "/assets/images/pis--stopgap-trail-easels.webp",
+        "/assets/images/pis--stopgap-wildlife-whiteboard.webp",
+        "/assets/images/pis--stopgap-going-past-board.webp"
       ],
       "carousel": [
         "/assets/images/pis--panels-on-the-wall.webp"
@@ -5317,7 +5330,11 @@
         "/assets/images/pis--photo-dege-peak-sunset.webp": "Mount Rainier under pink streaked clouds from Dege Peak, the Sunrise road winding below: Dege Peak",
         "/assets/images/pis--photo-ohanapecosh.webp": "A waterfall rushing through old-growth forest under a footbridge: Ohanapecosh",
         "/assets/images/pis--photo-olympic-coast.webp": "A sea stack framed by a rock arch at dusk on the Olympic coast: Olympic National Park coast",
-        "/assets/images/pis--photo-mount-shuksan.webp": "Mount Shuksan reflected in a still alpine lake: Mount Shuksan"
+        "/assets/images/pis--photo-mount-shuksan.webp": "Mount Shuksan reflected in a still alpine lake: Mount Shuksan",
+        "/assets/images/pis--stopgap-trail-whiteboard.webp": "A hand-lettered whiteboard listing easy, moderate and strenuous Paradise trails: A whiteboard trail list by the front desk",
+        "/assets/images/pis--stopgap-trail-easels.webp": "Laminated trail condition sheets and a photocopied trail map on easels in the visitor center: Laminated trail sheets and a photocopied map",
+        "/assets/images/pis--stopgap-wildlife-whiteboard.webp": "A whiteboard reading Keep all belongings with you at all times, keep wildlife wild: A whiteboard plea to keep wildlife wild",
+        "/assets/images/pis--stopgap-going-past-board.webp": "A homemade board titled Going past this point? with taped-on rules about trails, wildlife and Leave No Trace: A homemade Leave No Trace board"
       },
       "galleryRows": [
         [
@@ -5350,6 +5367,12 @@
         ],
         [
           "/assets/images/pis--photo-mount-shuksan.webp"
+        ],
+        [
+          "/assets/images/pis--stopgap-trail-whiteboard.webp",
+          "/assets/images/pis--stopgap-trail-easels.webp",
+          "/assets/images/pis--stopgap-wildlife-whiteboard.webp",
+          "/assets/images/pis--stopgap-going-past-board.webp"
         ]
       ]
     }
