@@ -11,6 +11,11 @@
   ],
   "redirects": [
     {
+      "source": "/projects/paradise-in-summer/:path*",
+      "destination": "/projects/peak-efficiency/",
+      "permanent": true
+    },
+    {
       "source": "/projects/nps-waysides/:path*",
       "destination": "/projects/wayside-for-a-watershed-moment/",
       "permanent": true
