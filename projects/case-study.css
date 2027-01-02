@@ -3707,3 +3707,8 @@ html:root .cs-read figure.cs-read__fig.is-wide { width: min(1240px, calc(var(--v
   html:root .cs-read figure.cs-read__fig.is-right { margin-right: -340px; margin-left: 40px; }
 }
 html:root .cs-read .cs-read__h, html:root .cs-read .cs-g, html:root .cs-read .cs-read__strip, html:root .cs-read .cs-tour, html:root .cs-read .cs-more { clear: both; }
+
+/* rows with "fit": every image shown whole, top to bottom, at its own width (content.json story {strip, fit: true}) */
+html:root:root .cs-read .cs-read__strip figure.cs-read__fig.is-fit { width: calc(var(--h) * var(--ar)); background-color: transparent !important; }
+html:root:root .cs-read .cs-read__strip figure.cs-read__fig.is-fit img { object-fit: contain; }
+html:root:root:root .cs-read .cs-read__strip--parallax figure.cs-read__fig.is-fit img { scale: none; translate: none; }

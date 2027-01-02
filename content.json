@@ -5113,7 +5113,8 @@
             "/assets/images/pis--old-panel-plan-your-park-visit.webp",
             "/assets/images/pis--old-panel-explore-the-region.webp"
           ],
-          "parallax": true
+          "parallax": true,
+          "fit": true
         },
         "When a panel stops working, rangers start writing on whiteboards, and by the end of summer the lobby was a nightmare, a forest of easels so dense that visitors went sign-blind and instead waited in line to talk to a ranger, defeating their purpose.",
         {
@@ -5125,7 +5126,7 @@
           ]
         },
         "When the job of redoing them landed on me, I was salivating. It wanted all of me at once (designer, cartographer, photographer and copywriter), and apart from the fieldwork, it was all mine: every photograph, every word and nearly all of the planning. The brief was simple: help people get their bearings, show them where to go, and welcome everyone, starting from square one.",
-        "I started with the maps, boots on the ground behind a strange little cart. Technically, a high efficiency trail assessment protocol cart: HETAP for short, baby stroller to everyone else. My colleague Riah and I traded turns pushing it, in stuffy uniforms under unforgiving daylight, up grades as steep as 34 percent, logging slope, width and elevation point by point so the park could meet ABA accessibility standards. The chief hazard was the public, who wanted to know where the baby was. (After the 10th time on one trail, I floated buckling in a stuffed marmot.) The data was worth the workout.",
+        "I started with the maps, boots on the ground behind a strange little cart. Technically, a high efficiency trail assessment protocol cart: [HETAP](https://www.beneficialdesigns.com/assessment/trails/tools/hetap/) for short, baby stroller to everyone else. My colleague Riah and I traded turns pushing it, in stuffy uniforms under unforgiving daylight, up grades as steep as 34 percent, logging slope, width and elevation point by point so the park could meet ABA accessibility standards. The chief hazard was the public, who wanted to know where the baby was. (After the 10th time on one trail, I floated buckling in a stuffed marmot.) The data was worth the workout.",
         {
           "stack": [
             "/assets/images/pis--glacier-iceberg-ptarmigan-trailhead.webp",
