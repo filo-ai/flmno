@@ -3689,5 +3689,5 @@ html:root .site-footer a:hover { color: #f7f7f2 !important; }
 html:root .site-footer p span, html:root .site-footer .js-year { font: inherit !important; letter-spacing: inherit !important; }
 
 /* reading time inside the story button */
-html:root .cs-pill__time { opacity: .6; margin-left: 2px; font-size: inherit !important; letter-spacing: inherit; line-height: inherit; }
+html:root .cs-pill__time { opacity: .6; margin-left: -4px;  /* cancels 4px of the 10px flex gap: 6px each side of the dot */ font-size: inherit !important; letter-spacing: inherit; line-height: inherit; }
 html:root .cs-pill__time::before { content: "·"; margin-right: 6px; }
