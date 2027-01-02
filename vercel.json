@@ -11,6 +11,11 @@
   ],
   "redirects": [
     {
+      "source": "/projects/met-alphabet/:path*",
+      "destination": "/projects/chrome-on-the-range/",
+      "permanent": true
+    },
+    {
       "source": "/projects/nps-brochures/:path*",
       "destination": "/projects/rock-paper-lichens/",
       "permanent": true
@@ -67,12 +72,12 @@
     },
     {
       "source": "/projects/industri-alphabet/:path*",
-      "destination": "/projects/met-alphabet/",
+      "destination": "/projects/chrome-on-the-range/",
       "permanent": true
     },
     {
       "source": "/projects/heavy-met-alphabet/:path*",
-      "destination": "/projects/met-alphabet/",
+      "destination": "/projects/chrome-on-the-range/",
       "permanent": true
     },
     {

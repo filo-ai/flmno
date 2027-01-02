@@ -1199,7 +1199,7 @@
       "related": [
         {
           "title": "Met-alphabet",
-          "href": "../met-alphabet/",
+          "href": "../chrome-on-the-range/",
           "image": "/assets/images/hma--f-800.webp"
         },
         {
@@ -1610,11 +1610,11 @@
         "/assets/images/static--peace.webp": "Graphic Objects: Peace"
       }
     },
-    "met-alphabet": {
-      "title": "Met-alphabet",
+    "chrome-on-the-range": {
+      "title": "Chrome on the Range",
       "teaser": "Somewhere between a horseshoe, a piece of machinery, and a rhinestone-studded fever dream, I found an alphabet. Yeeeee-hawwww.",
       "story": [
-        "Somewhere between a horseshoe, a piece of machinery, and a rhinestone-studded fever dream, I found an alphabet. Yeeeee-hawwww.",
+        "These letters were forged, not drawn: bent like horseshoes, bolted like machinery and buffed until they looked ready for a stadium tour. Yeeeee-hawwww.",
         "You ever seen Beyoncé on stage?",
         "Neither have I. Maybe you have. All I can do is devour whatever crumbs of shaky cellphone footage make it onto YouTube. Bless those people.",
         "Cowboy Carter makes cowboy core feel futuristic and glamorous: polished chrome, glowing horseshoes, rhinestones, fringe, and a little swashbuckling flair. Add some literal spaghetti Western imagery, a little Orville Peck, and a healthy dose of machinery, and I had an excuse to go a little feral.",
@@ -1680,30 +1680,30 @@
         }
       ],
       "alts": {
-        "/assets/images/hma--a.webp": "Met-alphabet: A",
-        "/assets/images/hma--b.webp": "Met-alphabet: B",
-        "/assets/images/hma--d.webp": "Met-alphabet: D",
-        "/assets/images/hma--f.webp": "Met-alphabet: F",
-        "/assets/images/hma--h.webp": "Met-alphabet: H",
-        "/assets/images/hma--m.webp": "Met-alphabet: M",
-        "/assets/images/hma--n.webp": "Met-alphabet: N",
-        "/assets/images/hma--o.webp": "Met-alphabet: O",
-        "/assets/images/hma--o2.webp": "Met-alphabet: O",
-        "/assets/images/hma--r.webp": "Met-alphabet: R",
-        "/assets/images/hma--t.webp": "Met-alphabet: T",
-        "/assets/images/hma--w.webp": "Met-alphabet: W",
-        "/assets/images/hma--x.webp": "Met-alphabet: X",
-        "/assets/images/hma--y.webp": "Met-alphabet: Y",
-        "/assets/images/hma--inspiration-horseshoe-stage.webp": "Met-alphabet: Inspiration: horseshoe stage",
-        "/assets/images/hma--inspiration-silver-western.webp": "Met-alphabet: Inspiration: silver Western",
-        "/assets/images/hma--inspiration-silver-armor.webp": "Met-alphabet: Inspiration: silver armor",
-        "/assets/images/hma--inspiration-mirrored-horse.webp": "Met-alphabet: Inspiration: mirrored horse",
-        "/assets/images/hma--inspiration-silver-hat.webp": "Met-alphabet: Inspiration: silver hat and boots",
-        "/assets/images/hma--inspiration-spaghetti-western.webp": "Met-alphabet: Inspiration: spaghetti Western",
-        "/assets/images/hma--inspiration-color.webp": "Met-alphabet: Lotsa reds and yellers",
-        "/assets/images/hma--inspiration-vintage-poster.webp": "Met-alphabet: Inspiration: vintage Western poster"
+        "/assets/images/hma--a.webp": "Chrome on the Range: A",
+        "/assets/images/hma--b.webp": "Chrome on the Range: B",
+        "/assets/images/hma--d.webp": "Chrome on the Range: D",
+        "/assets/images/hma--f.webp": "Chrome on the Range: F",
+        "/assets/images/hma--h.webp": "Chrome on the Range: H",
+        "/assets/images/hma--m.webp": "Chrome on the Range: M",
+        "/assets/images/hma--n.webp": "Chrome on the Range: N",
+        "/assets/images/hma--o.webp": "Chrome on the Range: O",
+        "/assets/images/hma--o2.webp": "Chrome on the Range: O",
+        "/assets/images/hma--r.webp": "Chrome on the Range: R",
+        "/assets/images/hma--t.webp": "Chrome on the Range: T",
+        "/assets/images/hma--w.webp": "Chrome on the Range: W",
+        "/assets/images/hma--x.webp": "Chrome on the Range: X",
+        "/assets/images/hma--y.webp": "Chrome on the Range: Y",
+        "/assets/images/hma--inspiration-horseshoe-stage.webp": "Chrome on the Range: Inspiration: horseshoe stage",
+        "/assets/images/hma--inspiration-silver-western.webp": "Chrome on the Range: Inspiration: silver Western",
+        "/assets/images/hma--inspiration-silver-armor.webp": "Chrome on the Range: Inspiration: silver armor",
+        "/assets/images/hma--inspiration-mirrored-horse.webp": "Chrome on the Range: Inspiration: mirrored horse",
+        "/assets/images/hma--inspiration-silver-hat.webp": "Chrome on the Range: Inspiration: silver hat and boots",
+        "/assets/images/hma--inspiration-spaghetti-western.webp": "Chrome on the Range: Inspiration: spaghetti Western",
+        "/assets/images/hma--inspiration-color.webp": "Chrome on the Range: Lotsa reds and yellers",
+        "/assets/images/hma--inspiration-vintage-poster.webp": "Chrome on the Range: Inspiration: vintage Western poster"
       },
-      "lede": "Somewhere between a horseshoe, a piece of machinery, and a rhinestone-studded fever dream, I found an alphabet. Yeeeee-hawwww.",
+      "lede": "These letters were forged, not drawn: bent like horseshoes, bolted like machinery and buffed until they looked ready for a stadium tour.",
       "inspiration": [
         {
           "title": "Horseshoe Stage",
