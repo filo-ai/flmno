@@ -11,6 +11,11 @@
   ],
   "redirects": [
     {
+      "source": "/projects/nps-brochures/:path*",
+      "destination": "/projects/rock-paper-lichens/",
+      "permanent": true
+    },
+    {
       "source": "/projects/paradise-in-summer/:path*",
       "destination": "/projects/peak-efficiency/",
       "permanent": true
@@ -22,7 +27,7 @@
     },
     {
       "source": "/projects/wild-berry-guide/:path*",
-      "destination": "/projects/nps-brochures/",
+      "destination": "/projects/rock-paper-lichens/",
       "permanent": true
     },
     {
