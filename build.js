@@ -444,7 +444,9 @@ function renderStorySheet(title, story, meta, inspo = [], key = "story", inspoTi
     }
     if (it.img) {
       const i = (PAGE.gallery || []).indexOf(it.img);
-      return `        <figure class="cs-read__fig" style="background-color:${ph(it.img)}">${media(it.img, imgFit(it.img, 900, 82), ' loading="lazy"', altFor(it.img, i), "(max-width: 680px) 100vw, 760px")}<figcaption>${esc(descFor(it.img, i))}</figcaption></figure>`;
+      // place: "wide" breaks out past the text column; "left" / "right" hang in the margin beside the text
+      const place = ["wide", "left", "right"].includes(it.place) ? ` is-${it.place}` : "";
+      return `        <figure class="cs-read__fig${place}" style="background-color:${ph(it.img)}">${media(it.img, imgFit(it.img, 900, 82), ' loading="lazy"', altFor(it.img, i), "(max-width: 680px) 100vw, 760px")}<figcaption>${esc(descFor(it.img, i))}</figcaption></figure>`;
     }
     // NPS guide layout: hero, photo grids, a wide photo and the brochure pages
     if (it.hero || it.grid || it.wide || it.pages) {

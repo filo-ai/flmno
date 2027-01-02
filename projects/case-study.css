@@ -3691,3 +3691,19 @@ html:root .site-footer p span, html:root .site-footer .js-year { font: inherit !
 /* reading time inside the story button */
 html:root .cs-pill__time { opacity: .6; margin-left: -4px;  /* cancels 4px of the 10px flex gap: 6px each side of the dot */ font-size: inherit !important; letter-spacing: inherit; line-height: inherit; }
 html:root .cs-pill__time::before { content: "·"; margin-right: 6px; }
+
+/* story photos placed outside the text column (content.json story {img, place}) */
+html:root .cs-read figure.cs-read__fig.is-wide { width: min(1240px, calc(var(--vw, 100vw) - 32px)); }
+@media (min-width: 900px) {
+  html:root .cs-read figure.cs-read__fig.is-left,
+  html:root .cs-read figure.cs-read__fig.is-right { width: 42%; left: auto; translate: none; margin: 6px 0 18px; }
+  html:root .cs-read figure.cs-read__fig.is-left { float: left; margin-right: 28px; }
+  html:root .cs-read figure.cs-read__fig.is-right { float: right; margin-left: 28px; }
+}
+@media (min-width: 1360px) {
+  html:root .cs-read figure.cs-read__fig.is-left,
+  html:root .cs-read figure.cs-read__fig.is-right { width: 300px; }
+  html:root .cs-read figure.cs-read__fig.is-left { margin-left: -340px; margin-right: 40px; }
+  html:root .cs-read figure.cs-read__fig.is-right { margin-right: -340px; margin-left: 40px; }
+}
+html:root .cs-read .cs-read__h, html:root .cs-read .cs-g, html:root .cs-read .cs-read__strip, html:root .cs-read .cs-tour, html:root .cs-read .cs-more { clear: both; }
