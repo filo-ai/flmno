@@ -395,6 +395,14 @@ function renderGallerySheet(title, gallery) {
   if (!PAGE.scrollshots) {
     const inRows = new Set((PAGE.rows || []).flat());
     const rows = [...(PAGE.rows || []).map((r) => r.filter((src) => gallery.includes(src))).filter((r) => r.length), ...autoRows(gallery.filter((src) => !inRows.has(src)))];
+    // vary where the landscape sits in mixed rows (left, right, middle) so the grid doesn't repeat one rhythm
+    let m = 0;
+    rows.forEach((r, k) => {
+      const hi = r.findIndex((src) => ar(src) >= 1.15);
+      if (r.length < 2 || hi < 0 || r.every((src) => ar(src) >= 1.15)) return;
+      const [h] = r.splice(hi, 1), pos = m++ % 3;
+      r.splice(pos === 0 ? 0 : pos === 1 || r.length < 2 ? r.length : 1, 0, h);
+    });
     figs = rows.map((r) => `        <div class="cs-grow${r.length === 1 && ar(r[0]) < 1.15 ? " is-lone" : ""}">\n${r.map((src) => fig(src, "", `;--ar:${ar(src).toFixed(4)}`)).join("\n")}\n        </div>`).join("\n");
     galCls = " cs-gallery--rows"; manual = true;
   } else {
