@@ -5307,11 +5307,7 @@
         "/assets/images/pis--photo-ohanapecosh.webp",
         "/assets/images/pis--photo-olympic-coast.webp",
         "/assets/images/pis--photo-guide-house.webp",
-        "/assets/images/pis--photo-mount-shuksan.webp",
-        "/assets/images/pis--stopgap-trail-whiteboard.webp",
-        "/assets/images/pis--stopgap-trail-easels.webp",
-        "/assets/images/pis--stopgap-wildlife-whiteboard.webp",
-        "/assets/images/pis--stopgap-going-past-board.webp"
+        "/assets/images/pis--photo-mount-shuksan.webp"
       ],
       "carousel": [
         "/assets/images/pis--panels-on-the-wall.webp"
@@ -5407,12 +5403,6 @@
           "/assets/images/pis--photo-olympic-coast.webp",
           "/assets/images/pis--photo-guide-house.webp",
           "/assets/images/pis--photo-mount-shuksan.webp"
-        ],
-        [
-          "/assets/images/pis--stopgap-trail-whiteboard.webp",
-          "/assets/images/pis--stopgap-trail-easels.webp",
-          "/assets/images/pis--stopgap-wildlife-whiteboard.webp",
-          "/assets/images/pis--stopgap-going-past-board.webp"
         ]
       ]
     }
