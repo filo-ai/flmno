@@ -883,7 +883,7 @@ h4,
 }
 .apple-card span,
 .apple-modal span {
-  font-family: "Apercu Mono", monospace;
+  font-family: "Apercu", sans-serif;
   font-size: 12px;
   font-weight: 400;
   letter-spacing: 0.08em;
@@ -3723,3 +3723,14 @@ html:root:root:root .cs-gallery--rows .cs-grow.is-lone > figure { flex: 0 1 auto
 @media (max-width: 680px) { html:root:root:root .cs-gallery.cs-gallery--rows, html:root:root:root .cs-gallery--rows .cs-grow { gap: 8px !important; } }
 /* story card stacks show each picture whole, matted on the card instead of cropped */
 html:root:root:root .cs-read .cs-more--story .cs-flipbook-card img { object-fit: contain !important; background: #101013; }
+
+/* sound button before first play: a labelled pill inviting a tap */
+html:root:root .ig-sound.is-invite { width: auto; padding: 0 14px 0 11px; gap: 7px; grid-auto-flow: column; border-radius: 999px; font: 500 13px/1 "Apercu", sans-serif; }
+
+/* Bigger tap areas on small links and buttons: an invisible layer extends each hit area; nothing moves or changes colour */
+html:root .cs-crumbs li a, .contact-ways a, .contact-privacy a, .site-footer p a, .privacy p a, .filter-pill, .cs-pill { position: relative; }
+body > a[aria-label="flmno home"]::after, .hero-scroll-cue::after, .cs-scroll-cue::after,
+.cs-crumbs li a::after, .contact-ways a::after, .contact-privacy a::after, .site-footer p a::after, .privacy p a::after { content: ""; position: absolute; inset: -12px -8px; }
+.filter-pill::after, .cs-pill::after { content: ""; position: absolute; inset: -4px -2px; }
+/* the breadcrumb clips overflow: give it room for the larger tap layer without moving it */
+html:root .cs-crumbs { padding-block: 12px; margin-block: -12px; }

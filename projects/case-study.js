@@ -996,7 +996,7 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
     playSound(c.dataset.sound);
   }
 
-  /* Posts with a soundtrack: starts when the post opens, stops when it closes or moves on */
+  /* Posts with a soundtrack: a 'Tap for sound' button starts it; it stops when the post closes or moves on */
   const snd = new Audio(); snd.preload = 'none';
   const ICON_ON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>';
   const ICON_OFF = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg>';
@@ -1008,7 +1008,8 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
     const m = read.querySelector('.ig-read__media');
     const btn = document.createElement('button');
     btn.type = 'button'; btn.className = 'ig-sound';
-    const show = () => { const on = !snd.paused; btn.innerHTML = on ? ICON_ON : ICON_OFF; btn.setAttribute('aria-label', on ? 'Mute sound' : 'Play sound'); };
+    let heard = false;
+    const show = () => { const on = !snd.paused; if (on) heard = true; btn.classList.toggle('is-invite', !heard); btn.innerHTML = on ? ICON_ON : heard ? ICON_OFF : ICON_OFF + '<span>Tap for sound</span>'; btn.setAttribute('aria-label', on ? 'Mute sound' : 'Play sound'); };
     btn.addEventListener('click', () => { snd.paused ? snd.play().catch(() => {}) : snd.pause(); });
     snd.onplay = snd.onpause = show;
     const row = m.querySelector('.ig-controls');
@@ -1020,7 +1021,7 @@ document.addEventListener('dragstart', (e) => { if (e.target.closest('img, video
       requestAnimationFrame(() => requestAnimationFrame(place));
     }
     snd.src = src; snd.currentTime = 0;
-    snd.play().catch(() => {}).finally(show);
+    show();   // starts muted: the visitor taps to hear it
   }
 
   /* Lock the media where it opens: it stays put while the text scrolls past */

@@ -76,14 +76,6 @@
   font-display: swap;
 }
 
-@font-face {
-  font-family: "Apercu Mono";
-  src: url("assets/fonts/Apercu Pro Mono.otf") format("opentype");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
 nav,
 .logo-grid p,
 .frost-overlay p,
@@ -95,7 +87,7 @@ footer strong,
   max-width: 960px;
   margin-inline: auto;
   padding-inline: var(--gutter);
-  font-family: "Apercu Mono", monospace;
+  font-family: "Apercu", sans-serif;
   font-weight: 400;
 }
 .contact-heading,
@@ -793,7 +785,7 @@ footer {
   margin: 0;
   padding: 0 4px;
   color: var(--muted);
-  font-family: "Apercu Mono", monospace;
+  font-family: "Apercu", sans-serif;
 }
 .logo-grid > article > span {
   display: none;
@@ -1108,7 +1100,7 @@ nav,
 .contact-form span,
 footer strong,
 .scribble-label-svg {
-  font-family: "Apercu Mono", monospace;
+  font-family: "Apercu", sans-serif;
   font-size: 24px !important;
   line-height: 1.25;
   letter-spacing: -0.02em;
@@ -1160,7 +1152,7 @@ nav,
 footer,
 footer strong,
 .scribble-label-svg {
-  font-family: "Apercu Mono", monospace;
+  font-family: "Apercu", sans-serif;
   font-size: clamp(16px, 1vw, 18px) !important;
   line-height: 1.25;
   letter-spacing: -0.01em;
@@ -2609,7 +2601,7 @@ h4,
 }
 .apple-card span,
 .apple-modal span {
-  font-family: "Apercu Mono", monospace;
+  font-family: "Apercu", sans-serif;
   font-size: 12px;
   font-weight: 400;
   letter-spacing: 0.08em;
@@ -4589,3 +4581,9 @@ html:root body:not(.contact-mode) .contact-ways { color: #f7f7f2 !important; }
 
 /* coming-soon tiles: not clickable yet */
 .work-tile.is-soon { cursor: default; }
+
+/* Bigger tap areas on small links and buttons: an invisible layer extends each hit area; nothing moves or changes colour */
+.cs-crumbs li a, .contact-ways a, .contact-privacy a, .site-footer p a, .privacy p a, .filter-pill, .cs-pill { position: relative; }
+body > a[aria-label="flmno home"]::after, .hero-scroll-cue::after, .cs-scroll-cue::after,
+.cs-crumbs li a::after, .contact-ways a::after, .contact-privacy a::after, .site-footer p a::after, .privacy p a::after { content: ""; position: absolute; inset: -12px -8px; }
+.filter-pill::after, .cs-pill::after { content: ""; position: absolute; inset: -4px -2px; }
