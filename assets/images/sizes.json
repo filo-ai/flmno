@@ -3595,5 +3595,59 @@
       1400
     ],
     "c": "#baaf99"
+  },
+  "/assets/images/pis--old-map-2008.webp": {
+    "w": 1561,
+    "h": 2400,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#ddf5df"
+  },
+  "/assets/images/pis--map-draft-v5.webp": {
+    "w": 1737,
+    "h": 2400,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#e6efe9"
+  },
+  "/assets/images/pis--map-draft-v6.webp": {
+    "w": 1677,
+    "h": 2400,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#dfede6"
+  },
+  "/assets/images/pis--photo-near-panorama-point.webp": {
+    "w": 1600,
+    "h": 2400,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#6f757f"
+  },
+  "/assets/images/pis--photo-mazama-ridge-snowmelt.webp": {
+    "w": 1800,
+    "h": 2400,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#616960"
+  },
+  "/assets/images/pis--photo-guide-house.webp": {
+    "w": 2400,
+    "h": 1792,
+    "v": [
+      800,
+      1400
+    ],
+    "c": "#515f62"
   }
 }
