@@ -3734,3 +3734,6 @@ body > a[aria-label="flmno home"]::after, .hero-scroll-cue::after, .cs-scroll-cu
 .filter-pill::after, .cs-pill::after { content: ""; position: absolute; inset: -4px -2px; }
 /* the breadcrumb clips overflow: give it room for the larger tap layer without moving it */
 html:root .cs-crumbs { padding-block: 12px; margin-block: -12px; }
+/* credits at the end of a story: more air between entries (In service to, Year, Role, Skills & Tools…) */
+html:root .cs-read dl:not(.cs-read__terms) { row-gap: 30px; }
+@media (max-width: 900px) { html:root .cs-read dl:not(.cs-read__terms) { row-gap: 4px; } html:root .cs-read dl:not(.cs-read__terms) dd { margin-bottom: 22px; } html:root .cs-read dl:not(.cs-read__terms) dd:last-child { margin-bottom: 0; } }
