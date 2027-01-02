@@ -462,6 +462,8 @@ function renderStorySheet(title, story, meta, inspo = [], key = "story", inspoTi
       if (it.pages) return `        <div class="cs-g cs-g--pages">${it.pages.map((src) => one(src, "cs-g__plain")).join("")}</div>`;
       return `        <div class="cs-g cs-g--grid cs-g--${it.cols}">${it.grid.map((src) => one(src)).join("")}</div>`;
     }
+    // a stacked deck of photos, the same flip stack as Related Work (content.json: {"stack": [srcs]})
+    if (it.stack) return renderRelated(it.stack.map((src) => ({ image: src, title: descFor(src, -1) || altFor(src, -1) })), { linked: false, bare: true, cls: "cs-more--inspo cs-more--story" });
     if (it.strip) {
       // Guide rows with parallax set a bracketed scientific name in italics
       const cap = (src) => { const t = esc(descFor(src, -1)); return it.parallax ? t.replace(/\(([A-Z][a-z]+(?: (?!sp\.)[a-z]+)?)( sp\.)?\)/, (_, n, sp) => `(<em>${n}</em>${sp ? ' <span class="sp">sp.</span>' : ""})`) : t; };
