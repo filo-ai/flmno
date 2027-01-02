@@ -3687,3 +3687,7 @@ html:root .site-footer p.site-footer__rights { margin-top: 4px; opacity: .8; }
 html:root .site-footer a { color: inherit !important; text-decoration: none; font: inherit !important; }
 html:root .site-footer a:hover { color: #f7f7f2 !important; }
 html:root .site-footer p span, html:root .site-footer .js-year { font: inherit !important; letter-spacing: inherit !important; }
+
+/* reading time inside the story button */
+html:root .cs-pill__time { opacity: .6; margin-left: 2px; }
+html:root .cs-pill__time::before { content: "·"; margin-right: 6px; }

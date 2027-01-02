@@ -286,7 +286,7 @@ function renderStory(fill, hasFullStory, visit, downloads = [], header = null) {
   const head = header ? `        <figure class="cs-story__header" style="background-color:${ph(header)}">${media(header, imgFit(header, 1800, 85), ' loading="eager" draggable="false"', altFor(header, 0), "(max-width: 680px) 100vw, 1200px")}</figure>\n` : "";
   const text = (fill ? `        <h1 class="cs-story__text">${esc(fill)}</h1>` : "");
   let btn  = hasFullStory
-    ? `        <button class="cs-pill" type="button" data-open="story">Read the full story ${EXPAND}</button>`
+    ? `        <button class="cs-pill" type="button" data-open="story">Read the full story <span class="cs-pill__time">${hasFullStory} min read</span> ${EXPAND}</button>`
     : "";
   // optional second pill: a link out to the live site (content.json "visit": {"url","label"})
   if (visit?.url) {
@@ -622,6 +622,10 @@ function buildPage(slug, project) {
   const fillText = (project.lede && project.lede.replace(/\s+/g, " ")) || (story.length ? excerpt(story.filter(s => typeof s === "string").join(" ")) : teaser);
   const hasGallery = gallery.length > 0;
   const hasStory   = story.length > 0;
+  // reading time for the full story: words in its paragraphs at ~230 words a minute
+  const storyWords = story.filter(s => typeof s === "string").join(" ").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").split(/\s+/).filter(Boolean).length;
+  const storyViews = story.filter(s => s && typeof s === "object" && !s.h).reduce((n, s) => n + (s.tour ? (s.tour.stops || []).length : s.grid ? s.grid.length : 1), 0);
+  const readMins   = hasStory ? Math.max(1, Math.round(storyWords / 230 + storyViews * 10 / 60)) : 0;  // + ~10 s per photo or tour stop
   const hasIG      = instagram_posts?.length > 0;
 
   const preload = hasGallery && !isVideo(gallery[0])
@@ -679,7 +683,7 @@ function buildPage(slug, project) {
         ${crumbsFor(slug)}
         <h1 class="cs-hero__title">${esc(title)}</h1>
       </div>
-${renderStory(project.lede || fillText, hasStory, project.visit, project.downloads, project.storyHeader)}
+${renderStory(project.lede || fillText, readMins, project.visit, project.downloads, project.storyHeader)}
     </section>${fillText ? `\n      <div class="cs-hero-spacer" aria-hidden="true"></div>` : ""}
     </div>
 ${project.guides ? renderGuides(project.guides, gallery) : project.grid ? renderGrid(gallery) : renderCarousel(gallery)}
