@@ -5292,18 +5292,21 @@
         "/assets/images/pis--panel-welcome-to-paradise.webp",
         "/assets/images/pis--panel-choose-your-adventure.webp",
         "/assets/images/pis--panel-beyond-paradise.webp",
-        "/assets/images/pis--photo-myrtle-falls.webp",
         "/assets/images/pis--photo-mazama-ridge.webp",
+        "/assets/images/pis--photo-mountain-goat-burroughs.webp",
+        "/assets/images/pis--photo-myrtle-falls.webp",
         "/assets/images/pis--photo-tatoosh-lupine-sunset.webp",
         "/assets/images/pis--photo-paradise-glacier.webp",
-        "/assets/images/pis--photo-mountain-goat-burroughs.webp",
-        "/assets/images/pis--photo-pinnacle-peak.webp",
-        "/assets/images/pis--photo-pebble-creek.webp",
         "/assets/images/pis--photo-wilson-glacier.webp",
+        "/assets/images/pis--photo-pinnacle-peak.webp",
         "/assets/images/pis--photo-tipsoo-sunset.webp",
+        "/assets/images/pis--photo-pebble-creek.webp",
+        "/assets/images/pis--photo-near-panorama-point.webp",
+        "/assets/images/pis--photo-mazama-ridge-snowmelt.webp",
         "/assets/images/pis--photo-dege-peak-sunset.webp",
         "/assets/images/pis--photo-ohanapecosh.webp",
         "/assets/images/pis--photo-olympic-coast.webp",
+        "/assets/images/pis--photo-guide-house.webp",
         "/assets/images/pis--photo-mount-shuksan.webp",
         "/assets/images/pis--stopgap-trail-whiteboard.webp",
         "/assets/images/pis--stopgap-trail-easels.webp",
@@ -5395,11 +5398,14 @@
         ],
         [
           "/assets/images/pis--photo-pebble-creek.webp",
-          "/assets/images/pis--photo-dege-peak-sunset.webp",
-          "/assets/images/pis--photo-ohanapecosh.webp",
-          "/assets/images/pis--photo-olympic-coast.webp"
+          "/assets/images/pis--photo-near-panorama-point.webp",
+          "/assets/images/pis--photo-mazama-ridge-snowmelt.webp",
+          "/assets/images/pis--photo-dege-peak-sunset.webp"
         ],
         [
+          "/assets/images/pis--photo-ohanapecosh.webp",
+          "/assets/images/pis--photo-olympic-coast.webp",
+          "/assets/images/pis--photo-guide-house.webp",
           "/assets/images/pis--photo-mount-shuksan.webp"
         ],
         [
